@@ -5,8 +5,8 @@
   <Util_GenerateSite.root.singleSitePartRules.slateRef>
     <rulesStrings>
       <li>root(priority=1,sitePart==ClimateAdjuster)->這有一台可以將氣溫改變[temperatureOffset]度的(*Threat)氣候調節器(/Threat)</li>
-      <li>root(priority=1,sitePart==PsychicDroner)->這有一台對[affectedGender]性起效的(*Threat)心靈干擾器(/Threat)</li>
-      <li>root(priority=1,sitePart==PsychicSuppressor)->這有一台對[affectedGender]性起效的(*Threat)心靈抑制器(/Threat)</li>
+      <li>root(priority=1,sitePart==PsychicDroner)->這有一台對[affectedGender]起效的(*Threat)心靈干擾器(/Threat)</li>
+      <li>root(priority=1,sitePart==PsychicSuppressor)->這有一台對[affectedGender]起效的(*Threat)心靈抑制器(/Threat)</li>
       <li>root(priority=1,sitePart==WeatherController)->這有一台會將整個區域的天氣改變為[weather_label]的(*Threat)天氣控制器(/Threat)</li>
       <li>root(priority=1,sitePart==SmokeSpewer)->這個地區有一台不斷噴射煙霧的(*Threat)煙霧產生器(/Threat)</li>
       <li>root(priority=1,sitePart==SunBlocker)->(*Threat)遮陽器(/Threat)讓整個地區都處於陰影之下</li>
