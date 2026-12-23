@@ -42,9 +42,9 @@
   <LetterRoyalTitleDisabledWorkTag>{PAWN_pronoun}不願意做以下的工作類型:\n{1}</LetterRoyalTitleDisabledWorkTag>
 
   <!-- EN: {PAWN_pronoun} can now use this recreation: -->
-  <LetterRoyalTitleEnabledJoyKind>{PAWN_pronoun}需要此娛樂活動:</LetterRoyalTitleEnabledJoyKind>
+  <LetterRoyalTitleEnabledJoyKind>{PAWN_pronoun}現在可以進行以下娛樂活動:</LetterRoyalTitleEnabledJoyKind>
   <!-- EN: This title forbids using this recreation: -->
-  <LetterRoyalTitleDisabledJoyKind>{PAWN_pronoun}拒絕此娛樂活動:</LetterRoyalTitleDisabledJoyKind>
+  <LetterRoyalTitleDisabledJoyKind>此頭銜禁止進行以下娛樂活動:</LetterRoyalTitleDisabledJoyKind>
 
   <!-- EN: {PAWN_pronoun} is allowed to use these implants:{1} -->
   <LetterRoyalTitleAllowedImplants>{PAWN_pronoun}被允許使用以下植入物:{1}</LetterRoyalTitleAllowedImplants>
@@ -78,7 +78,7 @@
   <!-- EN: Heir lost -->
   <LetterTitleHeirLostLabel>繼承者死了</LetterTitleHeirLostLabel>
   <!-- EN: {HEIR_nameFull} has died, leaving {HOLDER_labelShort} with no heir for the title received from {FACTION_name}. You can contact {FACTION_name} through a comms console to designate a new heir. -->
-  <LetterTitleHeirLost>{HEIR_nameFull}死亡，{HOLDER_labelShort}沒有繼承自{FACTION_name}的頭銜。你可以透過通訊台與{FACTION_name}聯系，以指定新的繼承人。</LetterTitleHeirLost>
+  <LetterTitleHeirLost>{HEIR_nameFull}死亡，{HOLDER_labelShort}從{FACTION_name}獲得的頭銜現在沒有繼承人了。你可以透過通訊台與{FACTION_name}聯系，以指定新的繼承人。</LetterTitleHeirLost>
   <!-- EN: The title of {TITLE} cannot be inherited. -->
   <LetterRoyalTitleCantBeInherited>{TITLE}的頭銜無法繼承。</LetterRoyalTitleCantBeInherited>
 
@@ -100,7 +100,7 @@
   <!-- EN: Lawbreaker: {PAWN_labelShort} -->
   <LetterLawViolationDetectedLabel>違法者:{PAWN_labelShort}</LetterLawViolationDetectedLabel>
   <!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
-  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name}檢測到{PAWN_labelShort}被非法使用:{CULPRIT}(detection chance{CHANCE}).\n\n根據{FACTION_name}的法律，只有擁有{TITLE}頭銜的人才能使用{CULPRIT}。\n\n作為懲罰，與你的派系關係下降了{GOODWILL}。</LetterLawViolationDetectedForbiddenThingUse>
+  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name}偵測到{PAWN_labelShort}非法使用了{CULPRIT}（偵測機率{CHANCE}）。\n\n根據{FACTION_name}的法律，只有擁有{TITLE}頭銜的人才能使用{CULPRIT}。\n\n作為懲罰，與你的派系關係下降了{GOODWILL}。</LetterLawViolationDetectedForbiddenThingUse>
 
   <!-- Wild decree mental break -->
   <!-- EN: Wild decree -->

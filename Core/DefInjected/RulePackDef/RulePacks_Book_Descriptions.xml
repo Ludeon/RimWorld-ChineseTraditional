@@ -231,12 +231,12 @@
     <li>opponent->[protagHis]惡毒[PersonFamily]</li>
     <li>opponent->[protagHis]環境的社會規範</li>
     <li>seeks->尋求</li>
-    <li>seeks->尋找一個宇宙可以</li>
+    <li>seeks->在全宇宙尋找</li>
     <li>seeks->試圖去找</li>
     <li>seeks->探索[protagHim]自己並跨越世界去找</li>
     <li>seeks->拼命尋找</li>
     <li>seeks->努力尋找</li>
-    <li>seeks->尋找一處土地可以</li>
+    <li>seeks->踏遍大地尋找</li>
     <li>seeks->追捕</li>
     <li>seeks->刻意追求</li>
     <li>seeks->竭盡全力去尋找</li>
@@ -337,7 +337,7 @@
     <li>storySource->夢想發明突破性的東西</li>
     <li>storySource->與神話生物的聯繫</li>
     <li>storySource->對特定風景的熱愛</li>
-    <li>storySource->成為知名人士的願望[PersonJob]</li>
+    <li>storySource->成為知名[PersonJob]的志向</li>
     <li>storySource->與社交焦慮作鬥爭</li>
     <li>storySource->渴望超越地平線的冒險</li>
     <li>storySource->與機器人伴侶建立聯繫</li>
@@ -372,7 +372,7 @@
     <li>decentDesc->有趣且引人入勝</li>
     <li>decentDesc->專注於一個有趣的想法</li>
     <li>decentDesc->時不時有些幽默</li>
-    <li>decentDesc->某些部位的抓握</li>
+    <li>decentDesc->部分段落引人入勝</li>
     <li>decentDesc->原創而古怪</li>
     <li>decentDesc->吸引特定類型的讀者</li>
     <li>decentExtra->但有一些明顯的劇情漏洞</li>
@@ -392,7 +392,7 @@
     <li>awfulDesc->充滿了情節漏洞和通用角色</li>
     <li>awfulDesc->以作者自我插入的角色為主</li>
     <li>awfulDesc->奇怪但不原創</li>
-    <li>awfulDesc->太遠太長</li>
+    <li>awfulDesc->實在、實在太長了</li>
     <li>awfulExtra->而且文筆極度不連貫</li>
     <li>awfulExtra->並且非常難以遵循</li>
     <li>awfulExtra->並且無法建構一個連貫的情節</li>
@@ -1154,12 +1154,12 @@
     <li>author_story->[author_storyname][calltoadventure]</li>
     <li>author_storyname(p=3)->[ANYPAWN_nameFull]</li>
     <li>author_storyname->未署名的[authorTitle]</li>
-    <li>author_intent->從小就對[subject]的知識如飢似渴，並對[ANYPAWN_possessive]家鄉的每個人都提出了質疑</li>
+    <li>author_intent->從小就對[subject]的知識如飢似渴，在[ANYPAWN_possessive]家鄉逢人就打聽</li>
     <li>author_intent->夢想復興[subject]並在庫恩[worldname]領導科學革命</li>
-    <li>author_intent->做了[subject][ANYPAWN_possessive]一生的工作</li>
+    <li>author_intent->把[subject]當作[ANYPAWN_possessive]畢生志業</li>
     <li>author_intent->在一本[physical_adjective]書中分享了對[subject]的[ANYPAWN_possessive]觀點，寫於[written_when]</li>
     <li>author_intent->知道沒有什麼比研究[subject]更好的事情了，並在[written_when]留下了這個圖紙</li>
-    <li>author_intent->在[ANYPAWN_possessive]母親的[physical_adjective]研究中發現了[subject]的秘密</li>
+    <li>author_intent->在[ANYPAWN_possessive]母親[physical_adjective]的書房中偶然發現了[subject]的秘密</li>
     <li>author_intent->小時候得了重病，但利用時間學習[subject]</li>
     <li>author_intent->希望世界了解[subject]並且在[written_when]創造了這個圖紙</li>
     <li>author_intent->需要銀河系知道[subject]</li>
@@ -1188,7 +1188,7 @@
     <li>calltoadventure->被委託以[ANYPAWN_possessive][subject]知識，自己建立一個新的殖民地</li>
     <li>calltoadventure->的哥哥過世了，家族中剩下[ANYPAWN_objective]為[subject]專家</li>
     <li>calltoadventure->了解到一個專注於[subject]的廢棄閃耀世界殖民地</li>
-    <li>calltoadventure->當一艘太陽巡洋艦被[feudalworld]海盜捕獲時，它正在其中。作為[subject]專家，他們高價贖回了他</li>
+    <li>calltoadventure->搭乘的太陽巡洋艦被[feudalworld]海盜擄獲。由於是[subject]專家，海盜開出高額贖金</li>
     <li>calltoadventure->被風吹到了[deadworld]死亡世界，在那裡[ANYPAWN_pronoun]了解了[subject]</li>
     <li>calltoadventure->在一個損壞的機械裝置中發現了一個關於[subject]的資料檔案並從中學習</li>
     <li>calltoadventure->跟著一隻泥鼴人進入它的洞穴，它在那裡教授[ANYPAWN_objective]關於[subject]的知識</li>
@@ -1237,7 +1237,7 @@
     <li>digression_subject->[indworld]窮人的短暫生命</li>
     <li>digression_subject->在[worldname]戰爭後的都市世界中高地廢墟拾荒者的適應力</li>
     <li>digression_subject->在[coreworld]中富裕的破天大樓進行中性胺貿易</li>
-    <li>aftermath->這些頁面僅傳達[author]的故事</li>
+    <li>aftermath->書頁中再也沒有關於[author]生平的記述</li>
     <li>aftermath->另一張[note]寫著[author]最後一次被看到時正在前往[deathworld]</li>
     <li>aftermath->這裡的頁面被撕掉了</li>
     <li>aftermath->頁面上佈滿了棕色污漬</li>
@@ -1288,11 +1288,11 @@
     <li>physical_yet_statement(quality[less_than]2)->[negative_physical_statement1]。另外，[negative_physical_statement2]</li>
     <li>negative_physical_statement->[negative_physical_statement1]</li>
     <li>negative_physical_statement->[negative_physical_statement2]</li>
-    <li>negative_physical_statement1->鋸齒狀的淚痕破壞了牛皮封面</li>
+    <li>negative_physical_statement1->鋸齒狀的裂口破壞了小牛皮封面</li>
     <li>negative_physical_statement1->[author]的一名學生在前頁簽名</li>
     <li>negative_physical_statement1->上面覆蓋著一層酸味的膿液</li>
     <li>negative_physical_statement2->腐爛的封面黏著讀者的手</li>
-    <li>negative_physical_statement2->蛆蟲在傻瓜蓋下安了家，打開書時蒼蠅飛了出去</li>
+    <li>negative_physical_statement2->蛆蟲在紙頁底下安了家，一翻開書蒼蠅便飛了出來</li>
     <li>negative_physical_statement2->這些紙張似乎寫在破碎的羊皮紙上</li>
     <li>negative_physical_statement2->紙張被紅色墨水浸透</li>
     <li>positive_physical_statement->[positive_physical_statement1]</li>
@@ -1301,10 +1301,10 @@
     <li>positive_physical_statement1->這些紙張由薄塑鋼衍生物製造而成</li>
     <li>positive_physical_statement1->每一頁都由彈性的鑽石形結構組成</li>
     <li>positive_physical_statement1->摸起來很溫暖</li>
-    <li>positive_physical_statement2->它帶有受人尊敬的核心世界出版社的風箏標誌——[coreworld]圖紙</li>
+    <li>positive_physical_statement2->它帶有受人尊敬的核心世界出版社的認證標章——[coreworld]圖紙</li>
     <li>positive_physical_statement2->頁面的邊緣仍未被切割</li>
     <li>positive_physical_statement2->半貴重塑膠表面閃閃發光</li>
-    <li>otherwordly_nonphys_desc->拿著[author]的圖紙時，房間在游泳</li>
+    <li>otherwordly_nonphys_desc->拿著[author]的圖紙時，只覺天旋地轉</li>
     <li>otherwordly_nonphys_desc->單是看著圖紙就讓讀者的頭昏腦脹</li>
     <li>otherwordly_nonphys_desc->看著圖紙，符文似乎在讀者的眼角移動</li>
     <li>otherwordly_nonphys_desc->竊竊私語瀰漫在[author]的圖紙周圍的區域</li>
@@ -1358,7 +1358,7 @@
     <li>author->工匠</li>
     <li>anAuthorDesc(p=2)->一個</li>
     <li>anAuthorDesc->一個年輕的</li>
-    <li>anAuthorDesc->一個舊的</li>
+    <li>anAuthorDesc->一個年邁的</li>
     <li>anAuthorDesc->一個受驚的</li>
     <li>anAuthorDesc->一個悲傷的</li>
     <li>anAuthorDesc->一個年老的</li>
@@ -1606,7 +1606,7 @@
     <li>physical_adjective->古老的</li>
     <li>physical_adjective->油膩的</li>
     <li>physical_adjective->溫暖的</li>
-    <li>physical_adjective->無知的</li>
+    <li>physical_adjective->笨重粗陋的</li>
     <li>physical_adjective->木製的</li>
     <li>physical_adjective->多刺的</li>
     <li>physical_adjective->燒焦的</li>

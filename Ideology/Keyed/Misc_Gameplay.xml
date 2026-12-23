@@ -303,9 +303,9 @@
   <!-- EN: For slave use -->
   <ForSlaveUse>給奴隸使用</ForSlaveUse>
   <!-- EN: If you sell someone to any faction besides their own, they become slaves. -->
-  <SellingAsSlave>如果你向某人販賣不屬於他的派系的人，他們會變成奴隸。</SellingAsSlave>
+  <SellingAsSlave>如果你把某人賣給他所屬派系以外的派系，他會變成奴隸。</SellingAsSlave>
   <!-- EN: If you sell someone to their own faction, they are ransomed and not enslaved. -->
-  <SellingAsRansom>如果你向某人販賣本來屬於他的派系的人，他們即被贖回，而不是變成奴隸。</SellingAsRansom>
+  <SellingAsRansom>如果你把某人賣回他自己的派系，他會被贖回，而不是變成奴隸。</SellingAsRansom>
 
   <!-- EN: We are {0} -->
   <MemeGoodwillImpact_Player>我們是{0}</MemeGoodwillImpact_Player>
@@ -492,7 +492,7 @@
   <!-- EN: {0} hours every day -->
   <HoursEveryDay>每天{0}小時</HoursEveryDay>
   <!-- EN: {0} hours every other day -->
-  <HoursEveryOtherDay>其後每天{0}小時</HoursEveryOtherDay>
+  <HoursEveryOtherDay>每兩天{0}小時</HoursEveryOtherDay>
   <!-- EN: {DRYAD_labelPlural} produce {RESOURCES} every {DURATION}. -->
   <DryadProducesResourcesDesc>{DRYAD_labelPlural}每{DURATION}生產{RESOURCES}。</DryadProducesResourcesDesc>
   <!-- EN: {ANIMAL_nameDef} is connected to {MASTER_nameDef} through {ANIMAL_possessive} Gauranlen tree. {ANIMAL_possessive} master cannot be changed. -->
@@ -516,11 +516,11 @@
   <!-- EN: Target outdoors and night-time -->
   <TargetNightOutdoors>戶外目標和夜晚</TargetNightOutdoors>
   <!-- EN: Target indoors and dark -->
-  <TargetDarkIndoors>戶外目標和昏暗</TargetDarkIndoors>
+  <TargetDarkIndoors>室內目標和昏暗</TargetDarkIndoors>
   <!-- EN: Target outdoors and daytime -->
   <TargetDayOutdoors>戶外目標和日間</TargetDayOutdoors>
   <!-- EN: Target indoors and lit -->
-  <TargetLitIndoors>戶外目標和明亮</TargetLitIndoors>  
+  <TargetLitIndoors>室內目標和明亮</TargetLitIndoors>  
   <!-- EN: Charging -->
   <RechargeableCharging>充能中</RechargeableCharging>
   <!-- EN: Ready -->

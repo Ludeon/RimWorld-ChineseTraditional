@@ -25,7 +25,7 @@
   <!-- EN: Reconnect -->
   <CommandTryReconnectLabel>重新連接</CommandTryReconnectLabel>
   <!-- EN: Try to connect to a different power net within my connection radius. This is useful if I'm connected to an unpowered net but there is a powered net nearby. -->
-  <CommandTryReconnectDesc>嘗試連接半徑內的其他電網。如果附近有通電、未通電的電網可以連結，將會很有用。</CommandTryReconnectDesc>
+  <CommandTryReconnectDesc>嘗試連接半徑內的其他電網。如果我目前連到的是未通電的電網，但附近有通電的電網，這會很有用。</CommandTryReconnectDesc>
 
   <!-- EN: Gather spot -->
   <CommandGatherSpotToggleLabel>聚集點</CommandGatherSpotToggleLabel>
@@ -116,7 +116,7 @@
   <!-- EN: Toggle this plan's visibility.\n\nRight-click to hide or unhide all zones. -->
   <CommandHidePlanDesc>隱藏或顯示此計畫。\n\n右鍵點擊可以隱藏或顯示全部區域。</CommandHidePlanDesc>
   <!-- EN: Hide/unhide this zone.\n\nRight-click to hide or unhide all zones. -->
-  <CommandHideZoneDesc>顯示/隱藏這個區域。</CommandHideZoneDesc>
+  <CommandHideZoneDesc>顯示/隱藏這個區域。\n\n按右鍵可以顯示或隱藏所有區域。</CommandHideZoneDesc>
   
   <!-- EN: Show all zones -->
   <ShowAllZones>顯示所有區域</ShowAllZones>
@@ -193,7 +193,7 @@
   <!-- EN: Stops force-attacking and allows the turret to fire as it wishes. -->
   <CommandStopForceAttackDesc>停止強制攻擊，改成砲塔自由開火。</CommandStopForceAttackDesc>
   <!-- EN: Not currently force-attacking. -->
-  <CommandStopAttackFailNotForceAttacking>停止強制攻擊目標。</CommandStopAttackFailNotForceAttacking>
+  <CommandStopAttackFailNotForceAttacking>目前沒有在強制攻擊。</CommandStopAttackFailNotForceAttacking>
   <!-- EN: Extract shell -->
   <CommandExtractShell>退出砲彈</CommandExtractShell>
   <!-- EN: Unloads the current shell so it can be replaced with different ammunition. -->
@@ -241,7 +241,7 @@
   <!-- EN: Reset -->
   <CommandResetTemp>重置</CommandResetTemp>
   <!-- EN: Reset the target temperature to room temperature. -->
-  <CommandResetTempDesc>重置目標溫度。</CommandResetTempDesc>
+  <CommandResetTempDesc>將目標溫度重置為室溫。</CommandResetTempDesc>
   <!-- EN: Raise the target temperature. -->
   <CommandRaiseTempDesc>上升目標溫度</CommandRaiseTempDesc>
   <!-- EN: Lower the target temperature. -->

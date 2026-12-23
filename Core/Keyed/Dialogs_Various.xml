@@ -56,7 +56,7 @@
   <!-- EN: An error occurred while loading game assets. See error log for more information. -->
   <ErrorWhileLoadingAssets>載入元件時發生錯誤。查看錯誤紀錄以獲得更多訊息。</ErrorWhileLoadingAssets>
   <!-- EN: The game is currently running with custom mods - they may or may not cause these problems. -->
-  <ErrorWhileLoadingAssets_ModsInfo>遊戲正以預設模組運行中，這有可能，也有可能不是導致這些問題的原因。</ErrorWhileLoadingAssets_ModsInfo>
+  <ErrorWhileLoadingAssets_ModsInfo>遊戲目前載入了自訂模組，這有可能是（也有可能不是）導致這些問題的原因。</ErrorWhileLoadingAssets_ModsInfo>
   <!-- EN: Error while generating a map -->
   <ErrorWhileGeneratingMapTitle>生成地圖時發生錯誤。</ErrorWhileGeneratingMapTitle>
   <!-- EN: An error occurred while generating a new map. See error log for more information. -->
@@ -70,13 +70,13 @@
   <!-- EN: The mod list has changed. The game will now restart automatically. -->
   <ModsChanged>模組設定已更動，遊戲將自動重啟。</ModsChanged>
   <!-- EN: Something went wrong while restarting the game. The game can't fully unload modified code from deactivated mods, so code from deactivated mods may still be active.\n\nIt's recommended that you quit and restart the game now to load all mods cleanly. -->
-  <FailedToRestart>遊戲無法完全卸除由模組導入的程式碼，因此來自某些已停用的模組的程式碼可能會繼續生效。\n\n我們建議你重新啟動遊戲，並停用所有使用中的模組後再次進行遊戲。</FailedToRestart>
+  <FailedToRestart>重新啟動遊戲時發生問題。遊戲無法完全卸除已停用模組修改過的程式碼，因此這些程式碼可能仍在生效。\n\n建議你立即離開並重新啟動遊戲，以便乾淨地載入所有模組。</FailedToRestart>
   <!-- EN: Restarting -->
   <Restarting>重新啟動中</Restarting>
   
   <!-- Missing Steam -->
   <!-- EN: Could not initialize Steam API. Possible causes:\n\n-Steam is not running.\n-Launched from outside Steam without steam_appid.txt in place.\n-Running with different privileges than Steam client (e.g. "as administrator").\n\nIn most cases, rebooting your computer will fix this problem.\n\nYou can play anyway, but no Steam stats will be recorded and Steam features won't be available. -->
-  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未運行。\n-外部Steam在沒有steam_appid.txt的狀態下運行。\n-以與Steam不同的權限運行(例如以系統管理員權限運行)。\n\n此Steam版的遊戲需要Steam才能運行，遊戲即將關閉。</SteamClientMissing>
+  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未運行。\n-外部Steam在沒有steam_appid.txt的狀態下運行。\n-以與Steam不同的權限運行(例如以系統管理員權限運行)。\n\n多數情況下，重新啟動電腦即可解決。\n\n你仍可繼續遊玩，但不會記錄Steam統計資料，也無法使用Steam功能。</SteamClientMissing>
   
   <!-- Long events -->
   <!-- EN: Initializing interface -->
@@ -234,7 +234,7 @@
 
   <!-- Confirm permanently disable dev mode -->
   <!-- EN: Do you really want to permanently disable development mode on this computer?\n\nThis option is for people who want a pure play experience without the temptation to use development tools to gain advantage in normal play.\n\nDevelopment mode can be re-enabled, but doing so requires manually editing configuration files. You'll need to search the Internet to find out how. -->
-  <ConfirmPermanentlyDisableDevMode>你確定要在這台電腦上永久禁用開發者模式嗎？</ConfirmPermanentlyDisableDevMode>
+  <ConfirmPermanentlyDisableDevMode>你確定要在這台電腦上永久停用開發者模式嗎？\n\n此選項適合想要純粹遊玩體驗、不想受誘惑而在正常遊戲中使用開發工具取得優勢的玩家。\n\n開發者模式仍可重新啟用，但必須手動編輯設定檔，方法需要自行上網搜尋。</ConfirmPermanentlyDisableDevMode>
 
   <!-- Confirm reset learning helper -->
   <!-- EN: Are you sure you want to reset the learning helper?\n\nAll records of which concepts have been learned will be erased and the system will teach everything from scratch. -->
@@ -256,7 +256,7 @@
   <!-- EN: Warning: You will be landing in winter. It may be hard or nearly impossible to survive. If you are not intending to face an extreme challenge, choose a different season. -->
   <MapWinterWarning>警告︰你將會在冬天著陸。這將會難以、甚至不可能生存。如果你並非打算進行極端挑戰，請選擇其他季節。</MapWinterWarning>
   <!-- EN: The game is designed to play on medium map sizes. These sizes provide plenty of space!\n\nLarge map sizes don't just degrade performance - they actually break the game design. The AI will make stupid decisions, and game balance will be badly affected in various ways. These sizes are included for tradition and testing reasons only, please do not use them without a specific reason. -->
-  <MapSizePerformanceWarning>警告：在大地圖下遊戲性能可能會有所下降。巨大尺寸沒有經過測試，幾乎可以肯定將會無法順暢遊玩。</MapSizePerformanceWarning>
+  <MapSizePerformanceWarning>本遊戲是為中型地圖設計的，這些尺寸已提供充足的空間！\n\n大型地圖不只會降低效能，還會破壞遊戲設計：AI會做出愚蠢的決定，遊戲平衡也會在多方面嚴重受損。這些尺寸僅因傳統與測試用途而保留，若無特定理由請勿使用。</MapSizePerformanceWarning>
   <!-- EN: Map size -->
   <MapSize>地圖大小</MapSize>
   <!-- EN: {0}x{0} ({1} cells) -->
@@ -429,7 +429,7 @@
   <!-- EN: Light requirement -->
   <LightRequirement>光線需求</LightRequirement>
   <!-- EN: Attributes -->
-  <Attributes>來源</Attributes>
+  <Attributes>屬性</Attributes>
   <!-- EN: Lifespan -->
   <LifeSpan>壽命</LifeSpan>
   <!-- EN: Nutrition -->
@@ -623,7 +623,7 @@
   
   <!-- Trade -->
   <!-- EN: Positive numbers buy.\nNegative numbers sell. -->
-  <PositiveBuysNegativeSells>買入。\n賣出。</PositiveBuysNegativeSells>
+  <PositiveBuysNegativeSells>正數為買入。\n負數為賣出。</PositiveBuysNegativeSells>
   <!-- EN: Price you pay to buy this. -->
   <BuyPriceDesc>購買此貨物的價格。</BuyPriceDesc>
   <!-- EN: Price you receive for selling this. -->
@@ -851,7 +851,7 @@
   <!-- EN: None -->
   <TilesPerDayImmobileShort>無</TilesPerDayImmobileShort>
   <!-- EN: Movement speed depends on carried mass, ridden animals, and terrain movement difficulty. -->
-  <CaravanMovementSpeedTip>移動速度取決於全部人類和動物的平均速度、負重量、地形移動的困難度。</CaravanMovementSpeedTip>
+  <CaravanMovementSpeedTip>移動速度取決於負重量、騎乘的動物，以及地形通行難易度。</CaravanMovementSpeedTip>
   <!-- EN: Animals will be able to graze -->
   <AnimalsWillBeAbleToGraze>動物可以放牧</AnimalsWillBeAbleToGraze>
   <!-- EN: Animals can graze -->
@@ -863,7 +863,7 @@
   <!-- EN: ({0}) -->
   <CantGrazeBecauseOfBiome>({0})</CantGrazeBecauseOfBiome>
   <!-- EN: (too cold for {0} more days) -->
-  <CantGrazeBecauseOfTemp>({0}天後將變冷)</CantGrazeBecauseOfTemp>
+  <CantGrazeBecauseOfTemp>(天氣過冷，還會再持續{0}天)</CantGrazeBecauseOfTemp>
   <!-- EN: Total nutrition -->
   <TotalNutrition>總營養值</TotalNutrition>
   <!-- EN: Not moving -->
@@ -1163,7 +1163,7 @@
   
   <!-- Cleanup translation files -->
   <!-- EN: Are you sure you want to cleanup all translation files for language {0}?\n\nThis will:\n  - Add placeholders for missing keyed translations, def-injected translations, and backstories\n  - Add or update comments containing the original, untranslated text\n  - Move all keyed and def-injected translations to the appropriate XML files\n  - Apply automatic formatting to all XML files\n  - Update back-compatible def names\n  - Remove all existing XML comments (except in full-list injections)\n\nNon-XML files will not be removed or modified.\n\nRemember to restart the game after modifying the language files before running this tool in order to reload all data.\n\nMake sure to back up all translation files before using this tool. -->
-  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯文件？\n\n這將會：\n  - 為keyed、def-injected和backstories添加佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯文件至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既存的XML文件(除非在輸入清單內)\n\n非XML文件將不被移除或修改。\n\n修改語言文件後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對文件已經進行備份。</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯文件？\n\n這將會：\n  - 為keyed、def-injected和backstories添加佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯文件至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既有的XML註解(完整清單注入內的註解除外)\n\n非XML文件將不被移除或修改。\n\n修改語言文件後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對文件已經進行備份。</ConfirmCleanupTranslationFiles>
   <!-- EN: Yes, I have a backup -->
   <ConfirmCleanupTranslationFiles_Confirm>是，我已經備份</ConfirmCleanupTranslationFiles_Confirm>
 

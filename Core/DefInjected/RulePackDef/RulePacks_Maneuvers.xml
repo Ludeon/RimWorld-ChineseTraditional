@@ -36,7 +36,7 @@
   <Maneuver_Bite.rulePack.rulesStrings>
     <li>damaged_inf->咬</li>
     <li>damaged_inf->咬</li>
-    <li>damaged_inf->啃</li>
+    <li>damaged_inf(p=0.5)->啃</li>
     <li>damaged_past->咬傷</li>
     <li>damaged_past->咬傷</li>
     <li>damaged_past->咬傷</li>
@@ -62,6 +62,8 @@
     <li>destroyed_suffix->徹底</li>
     <li>destroyed_suffix->徹底</li>
     <li>destroyed_suffix->完全</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->徹底</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->完全</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->徹底</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->完全</li>
   </Maneuver_Bite.rulePack.rulesStrings>
@@ -179,7 +181,7 @@
     <li>woundname->傷口</li>
     <li>woundname(p=0.3)->裂縫</li>
     <li>flavortext_situation(RECIPIENT_flesh!=Mechanoid)->留下鮮血直冒的[woundname]</li>
-    <li>flavortext_situation->留下怵目驚心的[woundName]</li>
+    <li>flavortext_situation->留下怵目驚心的[woundname]</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->傷口深可見骨</li>
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->使得內部的機件外露</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->留下了血淋淋的[woundname]</li>

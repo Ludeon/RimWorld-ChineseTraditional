@@ -99,7 +99,7 @@
   <!-- EN: {0} was formerly part of your faction. -->
   <PawnWasFormerlyColonist>{0}曾經是你的派系成員。</PawnWasFormerlyColonist>
   <!-- EN: You previously hosted {0}. -->
-  <PawnWasFormerlyLodger>你先前主辦過{0}。</PawnWasFormerlyLodger>
+  <PawnWasFormerlyLodger>你先前接待過{0}。</PawnWasFormerlyLodger>
   <!-- EN: {1_labelShort} has these relationships with your colonists: -->
   <PawnHasTheseRelationshipsWithColonists>{1_labelShort}與你的殖民者有以下關係：</PawnHasTheseRelationshipsWithColonists>
 
@@ -143,7 +143,7 @@
   <!-- EN: New {1}: {0} -->
   <LetterLeaderChangedLabel>新{1}：{0}</LetterLeaderChangedLabel>
   <!-- EN: {OLDLEADER_nameFull} is no longer {1} of {0}. -->
-  <LetterLeaderChanged>{OLDLEADER_nameFull}不再是{1}的{0}。</LetterLeaderChanged>
+  <LetterLeaderChanged>{OLDLEADER_nameFull}不再是{0}的{1}。</LetterLeaderChanged>
 
   <!-- EN: The new {0} is {NEWLEADER_nameFull}. -->
   <LetterNewLeader>新任{0}是{NEWLEADER_nameFull}。</LetterNewLeader>
@@ -200,7 +200,7 @@
   <!-- EN: {PAWN_nameDef} has a relationship with a colonist. {PAWN_pronoun} is {RELATIVE_labelShort}'s {1}. -->
   <RelationshipAppendedLetterTextColonist>{PAWN_nameDef}是一名殖民者的親友。{PAWN_pronoun}是{RELATIVE_labelShort}的{1}。</RelationshipAppendedLetterTextColonist>
   <!-- EN: {PAWN_nameDef} has a relationship with one of your prisoners. {PAWN_pronoun} is {RELATIVE_labelShort}'s {1}. -->
-  <RelationshipAppendedLetterTextPrisoner>{PAWN_nameDef}是一名殖民者的親友。{PAWN_pronoun}是{RELATIVE_labelShort}的{1}。</RelationshipAppendedLetterTextPrisoner>
+  <RelationshipAppendedLetterTextPrisoner>{PAWN_nameDef}與你的一名俘虜有親友關係。{PAWN_pronoun}是{RELATIVE_labelShort}的{1}。</RelationshipAppendedLetterTextPrisoner>
 
   <!-- Attempt romance / propose interaction -->
   <!-- EN: Affair -->
@@ -214,7 +214,7 @@
   <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are no longer in a relationship. -->
   <LetterNoLongerLovers>{PAWN1_labelShort}和{PAWN2_labelShort}分手了。</LetterNoLongerLovers>
   <!-- EN: {PAWN_labelShort} will change {PAWN_possessive} last name back to {PAWN_possessive} birth name. -->
-  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort}會將{PAWN_possessive}姓氏改回{PAWN_possessive}姓氏。</LetterNoLongerLovers_BackToBirthName>
+  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort}會將{PAWN_possessive}姓氏改回原本的姓氏。</LetterNoLongerLovers_BackToBirthName>
   <!-- EN: Breakup -->
   <LetterLabelBreakup>分手</LetterLabelBreakup>
   <!-- EN: Marriage is on! -->
@@ -334,7 +334,7 @@
   <!-- EN: Peace talks backfire -->
   <LetterLabelPeaceTalks_Backfire>適得其反的和平會談</LetterLabelPeaceTalks_Backfire>
   <!-- EN: The talks have backfired. Despite trading some pleasantries, the delegates made no progress on substantive issues, and multiple statements were interpreted as insults.\n\nRelations with {0}: {1}. -->
-  <LetterPeaceTalks_Backfire>適得其反的會談。儘管過程中都是些客套話，雙方代表在實際問題上沒有進展，而且大部份的說明被誤會。\n\n與{0}的關係：{1}。</LetterPeaceTalks_Backfire>
+  <LetterPeaceTalks_Backfire>適得其反的會談。儘管過程中都是些客套話，雙方代表在實際問題上沒有進展，而且多次發言被解讀為侮辱。\n\n與{0}的關係：{1}。</LetterPeaceTalks_Backfire>
   <!-- EN: Peace talks flounder -->
   <LetterLabelPeaceTalks_TalksFlounder>不知所措的和平會談</LetterLabelPeaceTalks_TalksFlounder>
   <!-- EN: The talks floundered. Delegates managed to communicate clearly and with basic respect, but were not able to make progress on any genuine issues.\n\nRelations with {0} remain unchanged. -->

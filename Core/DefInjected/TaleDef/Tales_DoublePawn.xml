@@ -125,7 +125,7 @@
   -->
   <ExecutedPrisoner.rulePack.rulesStrings>
     <li>tale_noun->[EXECUTIONER_nameDef]正在處決[PRISONER_nameDef]</li>
-    <li>tale_noun->[PRISONER_nameDef]將被處決[EXECUTIONER_nameDef]</li>
+    <li>tale_noun->[PRISONER_nameDef]被[EXECUTIONER_nameDef]處決</li>
     <li>tale_noun->[PRISONER_nameDef]的處刑</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]處決了[PRISONER_nameFull]</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]了結了[PRISONER_nameFull]的性命</li>
@@ -150,7 +150,7 @@
     <li>desc_sentence->[PRISONER_nameDef]正在顫抖和扭動。</li>
     <li>desc_sentence->[PRISONER_nameDef]看起來完全釋懷了。</li>
     <li>desc_sentence->[PRISONER_nameDef]闔上雙眼，似乎在向某種超越一切的力量乞求。</li>
-    <li>desc_sentence->[PRISONER_nameDef]擺出一副無所謂的態度。</li>
+    <li>desc_sentence->[PRISONER_nameDef]一臉不屈。</li>
   </ExecutedPrisoner.rulePack.rulesStrings>
   
   <!-- EN: animal hunted -->
@@ -171,11 +171,11 @@
   -->
   <Hunted.rulePack.rulesStrings>
     <li>tale_noun->[HUNTER_nameDef]正在狩獵[PREY_nameDef]</li>
-    <li>tale_noun->[PREY_nameDef]正被狩獵[HUNTER_nameDef]</li>
+    <li>tale_noun->[PREY_nameDef]正被[HUNTER_nameDef]狩獵</li>
     <li>tale_noun->[HUNTER_nameDef]狩獵成功</li>
-    <li>image->[circumstance_group]被[HUNTER_nameFull]狩獵了</li>
-    <li>image->[HUNTER_nameFull]趁[circumstance_group]從遠處悄悄接近[PREY_nameFull]</li>
-    <li>image->[HUNTER_nameFull]趁[circumstance_group]狩獵了[PREY_nameFull]</li>
+    <li>image->[HUNTER_nameFull][circumstance_group]狩獵[PREY_nameFull]</li>
+    <li>image->[PREY_nameFull][circumstance_group]遭[HUNTER_nameFull]獵殺</li>
+    <li>image->[HUNTER_nameFull][circumstance_group]從遠處悄悄接近[PREY_nameFull]</li>
     <li>circumstance_phrase->[PREY_nameDef]放鬆警惕時</li>
     <li>circumstance_phrase->[PREY_nameDef]遷徙時</li>
     <li>circumstance_phrase->[PREY_nameDef]覓食時</li>
@@ -223,7 +223,7 @@
     <li>circumstance_phrase->渾身沾滿血跡和沙塵</li>
     <li>desc_sentence->[VICTIM_nameDef]看起來完全釋懷了。</li>
     <li>desc_sentence->[VICTIM_nameDef]闔上雙眼，似乎在向某種超越一切的力量乞求。</li>
-    <li>desc_sentence->[VICTIM_nameDef]擺出一副無所謂的態度。</li>
+    <li>desc_sentence->[VICTIM_nameDef]一臉不屈。</li>
     <li>desc_sentence->[VICTIM_nameDef]恐懼而且憤怒的嘶吼著。</li>
     <li>desc_sentence->[VICTIM_nameDef]看上去疲憊不堪。</li>
     <li>desc_sentence->[VICTIM_nameDef]渾身傷痕。</li>
@@ -264,11 +264,11 @@
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]殺了</li>
     <li>tale_noun->[KILLER_nameDef]出手殺死[VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]之死</li>
-    <li>image->[VICTIM_nameFull]being killed by[KILLER_nameFull][circumstance_group]</li>
-    <li>image->[KILLER_nameFull]killing[VICTIM_nameFull][circumstance_group]</li>
-    <li>image->[KILLER_nameFull]ending[VICTIM_nameFull]'s life[circumstance_group]</li>
-    <li>image->[KILLER_nameFull]brutally murdering[VICTIM_nameFull][circumstance_group]</li>
-    <li>image->[VICTIM_nameFull]being killed[circumstance_group]</li>
+    <li>image->[VICTIM_nameFull][circumstance_group]被[KILLER_nameFull]殺死</li>
+    <li>image->[KILLER_nameFull][circumstance_group]殺死[VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull][circumstance_group]了結[VICTIM_nameFull]的性命</li>
+    <li>image->[KILLER_nameFull][circumstance_group]殘忍地謀殺[VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull][circumstance_group]被殺害</li>
     <li>circumstance_phrase->毫無悲憫地</li>
     <li>circumstance_phrase->冷酷地</li>
     <li>circumstance_phrase->憤怒而激動地</li>
@@ -360,7 +360,7 @@
     <li>tale_noun->[SELLER_nameDef]將[PRISONER_nameDef]賣為奴隸</li>
     <li>tale_noun->[PRISONER_nameDef]被[SELLER_nameDef]賣為奴隸</li>
     <li>image->[TRADER_nameFull][circumstance_group]從[SELLER_nameFull]手上買下了[PRISONER_nameFull]</li>
-    <li>image->[SELLER_nameFull]selling[PRISONER_nameFull]to[TRADER_nameFull][circumstance_group]</li>
+    <li>image->[SELLER_nameFull][circumstance_group]把[PRISONER_nameFull]賣給[TRADER_nameFull]</li>
     <li>circumstance_phrase->在其他殖民者的反對之下</li>
     <li>circumstance_phrase->在[SELLER_nameDef]點著[TRADER_possessive]錢的同時</li>
     <li>circumstance_phrase->在[PRISONER_nameDef]悲傷的嗚咽聲中</li>
@@ -373,7 +373,7 @@
     <li>desc_sentence->[PRISONER_nameDef]盯著[SELLER_nameDef]，心中謀畫著一場復仇。</li>
     <li>desc_sentence->[PRISONER_nameDef]不禁痛哭。</li>
     <li>desc_sentence->[PRISONER_nameDef]啐了[SELLER_nameDef]一臉口水。</li>
-    <li>desc_sentence->[PRISONER_nameDef]躺在地上耍賴。</li>
+    <li>desc_sentence->[PRISONER_nameDef]彷彿要癱軟融進地裡。</li>
     <li>desc_sentence->[SELLER_nameDef]將連接[PRISONER_nameDef]的鐵鍊渡到[TRADER_nameDef]的手中。</li>
     <li>desc_sentence->絕望的氣氛瀰漫在空氣當中。</li>
   </SoldPrisoner.rulePack.rulesStrings>
@@ -507,7 +507,7 @@
     <li>desc_sentence->[TRAINER_nameDef]正作勢揮舞著拳頭。</li>
     <li>desc_sentence->[TRAINER_nameDef]皺起[TRAINER_possessive]眉頭。</li>
     <li>desc_sentence->[ANIMAL_nameDef]看起來充滿困惑。</li>
-    <li>desc_sentence->[ANIMAL_nameDef]有一把在[ANIMAL_possessive]口中。</li>
+    <li>desc_sentence->[ANIMAL_nameDef]的嘴裡叼著一把武器。</li>
     <li>desc_sentence->[ANIMAL_nameDef]正在努力的發出咕嚕聲。</li>
     <li>desc_sentence->[TRAINER_nameDef]正挫折的搖頭。</li>
     <li>desc_sentence->[ANIMAL_nameDef]害怕得瑟瑟發抖。</li>

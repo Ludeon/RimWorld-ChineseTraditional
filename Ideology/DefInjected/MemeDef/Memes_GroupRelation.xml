@@ -109,7 +109,7 @@
   <!-- EN: loyalist -->
   <Loyalist.label>赤誠者</Loyalist.label>
   <!-- EN: We stand for our own before others. -->
-  <Loyalist.description>我們只會自己而戰而不為別人</Loyalist.description>
+  <Loyalist.description>我們先挺自己人，再顧外人。</Loyalist.description>
   <!-- EN:
     <li>creation(tag=meme_Loyalist)        ->[deity0_name] admonished the good peoples to fight only those who fought without just cause.</li>
     <li>episode(uses=1,tag=meme_Loyalist)  ->A war with the unbelievers followed. One of the believers, [believer_nameFull], seeking advantage, invited the heathens inside the land of [deity0_name], and [deity0_name] became furious at [believer_possessive] betrayal, and struck [believer_objective] down ten thousand times.</li>
@@ -214,11 +214,11 @@
     <li>animistProphecy(tag=meme_Supremacist) ->[itIsSaid] that a new order will be created when one supreme ruler commands all of humanity.</li>
   -->
   <Supremacist.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Supremacist)        ->在[place_summary][place_name]的人們總是爭論不休，而[deity0_name]對這雜亂無章感到的厭倦，並任免[memberNamePlural]作為全權統治者。</li>
+    <li>creation(tag=meme_Supremacist)        ->在[place_summary][place_name]的人們總是爭論不休，而[deity0_name]對這雜亂無章感到厭倦，便任命[memberNamePlural]作為全權統治者。</li>
     <li>episode(uses=1,tag=meme_Supremacist)  ->忠誠的信徒向異教徒發起了聖戰，而[deity0_name]言道：「以吾之名，征戰四方，眾生叩拜，方得安泰。」</li>
     <li>intro(tag=meme_Supremacist)           ->位在[place_summary][place_name]的人民信奉著[deity0_name]，[deity0_pronoun]知道他們是[memeConcept]的絕佳代言人，並授意這些信徒要統治其他所有人。</li>
     <li>conflict(tag=meme_Supremacist)        ->一位[foeLeader]通過了法案，禁止[memberNamePlural]躍昇為[place_name]統治階級。</li>
-    <li>founderJoin(tag=meme_Supremacist)     ->一個名叫[founderName]的勇士用[place_massWeapon]摧毀了[place_community]。[deity0_name]看到[founderName]是如此的冷酷無情因而任免[founder_objective]作為全人類的全權統治者。</li>
+    <li>founderJoin(tag=meme_Supremacist)     ->一個名叫[founderName]的勇士用[place_massWeapon]摧毀了[place_community]。[deity0_name]看到[founderName]是如此的冷酷無情因而膏立[founder_objective]作為全人類的全權統治者。</li>
     <li>victory(tag=meme_Supremacist)         ->[founderName]用[place_massWeapon]摧毀了[place_name]的首都，殺死了[foeLeader]。[founder_pronoun]奪走了[founder_possessive]土地並成為[place_name]的統治者——乃至宇宙各處的統治者。</li>
     <li>setup(tag=meme_Supremacist)           ->[founderName]組織了遍布整塊土地的軍隊宣揚[founder_possessive]力量與榮耀， 並將不願意追隨的人全納入[founder_possessive]統治之下。</li>
     <li>story(uses=1,tag=meme_Supremacist)    ->[founderName]命令所有外鄉人服從，而當第一座城市拒絕之時，[founder_pronoun]用了[place_massWeapon]殺死了其中所有的人民。</li>

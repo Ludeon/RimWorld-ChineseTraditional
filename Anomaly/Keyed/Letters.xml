@@ -73,13 +73,13 @@
   <!-- EN: Additionally, the process has cured {0_nameDef} of the following ailments: -->
   <ChronophagyInvokerCuredDiseases>另外，此過程治癒了{0_nameDef}以下的疾病：</ChronophagyInvokerCuredDiseases>
   <!-- EN: and is now {0} years old -->
-  <ChronophagyCurrentAge>現在已經{0}幾歲了</ChronophagyCurrentAge>
+  <ChronophagyCurrentAge>現在{0}歲</ChronophagyCurrentAge>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone impacted by {RITUAL_definite} will be happier but work slower. -->
   <PleasurePulseCompleteText>{0_nameDef}已完成{RITUAL_definite}儀式。在接下來的{1}，每個受到{RITUAL_definite}影響的人都會更快樂，但工作速度會變慢。</PleasurePulseCompleteText>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone who heard the pulse will work faster but be more irritable. -->
-  <NeurosisPulseCompleteText>{0_nameDef}已完成{RITUAL_definite}儀式。接下來{1}，每個聽到脈搏的人都會工作得更快，但會更加煩躁。</NeurosisPulseCompleteText>
+  <NeurosisPulseCompleteText>{0_nameDef}已完成{RITUAL_definite}儀式。接下來{1}，每個聽到脈衝的人都會工作得更快，但會更加煩躁。</NeurosisPulseCompleteText>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. Thick red droplets have begun to fall from the sky. Keep everyone indoors to prevent them from being driven berserk. -->
   <BloodRainCompleteText>{0_nameDef}已完成{RITUAL_definite}儀式。濃稠的紅色水滴開始從天而降。讓所有人都待在室內，以免他們被逼瘋。</BloodRainCompleteText>
@@ -158,9 +158,9 @@
   <!-- EN: {PAWN_nameDef} has reappeared. -->
   <VoidNodeReturnedMessage>{PAWN_nameDef}重新出現了。</VoidNodeReturnedMessage>
   <!-- EN: {PAWN_nameDef} has reappeared.\n\n{PAWN_pronoun} looks withered by the inhuman thought-patterns of the void. All traces of humanity have left {PAWN_possessive} eyes.\n\n{PAWN_nameDef}'s mind and body are now permanently linked to the dark void of inhuman rage. Powered by this new connection, {PAWN_nameDef} no longer feels tethered to mortal needs like comfort or sleep. {PAWN_pronoun} has gained the ability to induce terror in others using the power of the void.\n\nThe monolith is awakened. It hums louder with {PAWN_nameDef}'s reappearance, a reminder that its connection to the void has been opened and made permanent. -->
-  <EmbracedVoidText>{PAWN_nameDef}重新出現了。\n\n{PAWN_pronoun}看起來被虛空中非人的思維折磨的面容枯槁。{PAWN_possessive}眼中已經看不出人性的痕跡。\n\n{PAWN_nameDef}的心靈與身體和非人之怒的黑暗虛空永久相連。在這種新連結的力量下，{PAWN_nameDef}不再被食物或睡眠等凡人需求所束縛。{PAWN_pronoun}獲得了利用虛空之力在他人身上引發恐懼的能力。\n\n巨石柱被喚醒了。隨著{PAWN_nameDef}再次出現，它發出了更響亮的嗡鳴聲，提醒著它與虛空的連結已經被永久打開。</EmbracedVoidText>
+  <EmbracedVoidText>{PAWN_nameDef}重新出現了。\n\n{PAWN_pronoun}看起來被虛空中非人的思維折磨的面容枯槁。{PAWN_possessive}眼中已經看不出人性的痕跡。\n\n{PAWN_nameDef}的心靈與身體和非人之怒的黑暗虛空永久相連。在這種新連結的力量下，{PAWN_nameDef}不再被舒適或睡眠等凡人需求所束縛。{PAWN_pronoun}獲得了利用虛空之力在他人身上引發恐懼的能力。\n\n巨石柱被喚醒了。隨著{PAWN_nameDef}再次出現，它發出了更響亮的嗡鳴聲，提醒著它與虛空的連結已經被永久打開。</EmbracedVoidText>
   <!-- EN: {PAWN_nameDef} has reappeared. {PAWN_pronoun} is weary from {PAWN_possessive} efforts, but otherwise healthy.\n\nBy closing the channel to the void, {PAWN_nameDef} has stopped any more unnatural phenomena from entering our world. Hostile entities in the area have all fallen to the ground, lifeless.\n\nTales of {PAWN_possessive} heroism are sure to spread far and wide. -->
-  <DisruptedLinkText>{PAWN_nameDef}重新出現了。{PAWN_pronoun}對{PAWN_possessive}付出感到厭倦，但在其他方面都很健康。\n\n透過關閉通往虛空的通道，{PAWN_nameDef}阻止了更多非自然現象進入我們的世界。區域中的敵對實體紛紛倒下了，毫無生氣。\n\n{PAWN_possessive}英雄事蹟一定會廣為流傳。</DisruptedLinkText>
+  <DisruptedLinkText>{PAWN_nameDef}重新出現了。{PAWN_pronoun}因{PAWN_possessive}付出而疲憊，但在其他方面都很健康。\n\n透過關閉通往虛空的通道，{PAWN_nameDef}阻止了更多非自然現象進入我們的世界。區域中的敵對實體紛紛倒下了，毫無生氣。\n\n{PAWN_possessive}英雄事蹟一定會廣為流傳。</DisruptedLinkText>
   <!-- EN: fleshcrafting -->
   <RewardFleshcraftingAbility>血肉製造</RewardFleshcraftingAbility>
   <!-- EN: slaughter -->
@@ -178,7 +178,7 @@
   <!-- EN: Frenzied animals -->
   <FrenziedAnimalsLabel>狂熱動物</FrenziedAnimalsLabel>
   <!-- EN: A pack of man-hunting {0} have entered the area! They've been attracted by your ritual. They will roam the region hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out or fight them. -->
-  <FrenziedAnimalsText>一群獵殺人類的{0}進入此區域。牠們被你的儀式給逼瘋。牠們會在此徘徊，獵殺任何人形生物。\n\n除非看到有人進門去，否則牠們不會攻擊門。待在室內是安全的選擇。牠們也不會去攻擊未運作的砲塔，請關掉砲塔電源以避免被破壞。\n\n{0}將會在一、兩天內離開區域。你可以躲起來、等牠們離開、或跟牠們戰鬥。</FrenziedAnimalsText>
+  <FrenziedAnimalsText>一群獵殺人類的{0}進入此區域。牠們是被你的儀式吸引來的。牠們會在此徘徊，獵殺任何人形生物。\n\n除非看到有人進門去，否則牠們不會攻擊門。待在室內是安全的選擇。牠們也不會去攻擊未運作的砲塔，請關掉砲塔電源以避免被破壞。\n\n{0}將會在一、兩天內離開區域。你可以躲起來、等牠們離開、或跟牠們戰鬥。</FrenziedAnimalsText>
 
   <!-- Ghouls -->
   <!-- EN: Ghoul betrayal -->
@@ -262,7 +262,7 @@
   <!-- EN: The nociosphere's energy pattern has begun to shift and adapt. Within 10 days, it will no longer respond to suppression.\n\nThe nociosphere will activate if not suppressed. -->
   <NociosphereBecomingUnstableText>苦痛球體的能量模式已經開始轉變和適應。10天內，它將不再對抑制作出反應。\n\n如果沒有被抑制，苦痛球體會被啟動。</NociosphereBecomingUnstableText> 
   <!-- EN: Dispose of the nociosphere by sending it to attack a large hostile force. Once its onslaught is complete, it will permanently depart. -->
-  <NociosphereBecomingUnstableTextExtraSendable>透過派出苦痛球體攻擊敵方威脅來對其造成傷害。派出後，苦痛球體會在短時間內獵殺任何生物。</NociosphereBecomingUnstableTextExtraSendable>
+  <NociosphereBecomingUnstableTextExtraSendable>通過派遣苦痛球體攻擊大型敵對勢力來處理它。一旦完成攻擊，它就會永久離開。</NociosphereBecomingUnstableTextExtraSendable>
   <!-- EN: Study the nociosphere to find a way to dispose of it. -->
   <NociosphereBecomingUnstableTextExtraNotSendable>研究苦痛球體，找出處理它的方法。</NociosphereBecomingUnstableTextExtraNotSendable>
   <!-- EN: Nociosphere unstable -->
@@ -289,6 +289,6 @@
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nPlace a psychic ritual spot to perform the void provocation ritual. -->
   <VoidCuriosityText_Researched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究項目，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n放置一個心靈儀式地點來執行虛空挑釁儀式。</VoidCuriosityText_Researched>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nResearch void provocation, then place a psychic ritual spot to perform the ritual. -->
-  <VoidCuriosityText_NotResearched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究項目，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n虛空挑釁，接著放置一個心靈儀式地點來執行儀式。</VoidCuriosityText_NotResearched>
+  <VoidCuriosityText_NotResearched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究項目，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n研究虛空挑釁，接著放置一個心靈儀式地點來執行儀式。</VoidCuriosityText_NotResearched>
 
 </LanguageData>

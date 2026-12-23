@@ -16,17 +16,18 @@
     <li>died(SUBJECT_flesh==Mechanoid)->lost power</li>
   -->
   <Transition_Died.rulePack.rulesStrings>
-    <li>die(p=2)->死亡</li>
-    <li>die->失去性命</li>
-    <li>die->喪命</li>
-    <li>die(subject_flesh!=Mechanoid,p=0.5)->因[SUBJECT_possessive]傷而死</li>
-    <li>die(subject_flesh==Mechanoid,p=0.5)->停止運作</li>
-    <li>die(subject_flesh==Mechanoid,p=0.5)->失去功能</li>
-    <li>died(p=2)->死亡</li>
-    <li>died->喪命</li>
-    <li>died(subject_flesh!=Mechanoid)->失去性命</li>
-    <li>died(subject_flesh==Mechanoid)->停止運作</li>
-    <li>died(subject_flesh==Mechanoid)->失去功能</li>
+    <li>die(SUBJECT_flesh!=Mechanoid,p=2)->死亡</li>
+    <li>die(SUBJECT_flesh!=Mechanoid)->喪命</li>
+    <li>die(SUBJECT_flesh!=Mechanoid)->失去性命</li>
+    <li>die(SUBJECT_flesh==Mechanoid)->停止運作</li>
+    <li>die(SUBJECT_flesh==Mechanoid)->失去功能</li>
+    <li>die(SUBJECT_flesh==Mechanoid)->斷電</li>
+    <li>died(SUBJECT_flesh!=Mechanoid,p=2)->死亡</li>
+    <li>died(SUBJECT_flesh!=Mechanoid)->喪命</li>
+    <li>died(SUBJECT_flesh!=Mechanoid)->失去性命</li>
+    <li>died(SUBJECT_flesh==Mechanoid)->停止運作</li>
+    <li>died(SUBJECT_flesh==Mechanoid)->失去功能</li>
+    <li>died(SUBJECT_flesh==Mechanoid)->斷電</li>
   </Transition_Died.rulePack.rulesStrings>
   
   <!-- EN:
@@ -59,33 +60,33 @@
     <li>everywhere->far and wide</li>
   -->
   <Transition_DiedExplosive.rulePack.rulesStrings>
-    <li>die(p=3)->被炸死在[flavor]中</li>
-    <li>die(p=3)->被炸得[flavorsuffix]</li>
-    <li>die->被炸死在[flavor]中</li>
-    <li>die->被炸得[flavorsuffix]</li>
-    <li>die->被炸死在[flavor]中</li>
-    <li>die->被炸得[flavorsuffix]</li>
-    <li>died(p=3)->被炸死在[flavor]中</li>
-    <li>died->被炸死在[flavor]中</li>
-    <li>died->被炸死在[flavor]中</li>
-    <li>flavor->一團[color]色的[fireball]</li>
-    <li>flavor->一團[fireball]</li>
-    <li>flavor->一團[fireball]</li>
-    <li>flavor->一團[fireball]</li>
-    <li>flavor(p=4)->一團[fireball]</li>
-    <li>flavorsuffix->[pieces][everywhere]</li>
-    <li>flavorsuffix(subject_flesh!=Mechanoid,p=2)->血肉糢糊</li>
-    <li>flavorsuffix(subject_flesh!=Mechanoid)->粉身碎骨</li>
-    <li>flavorsuffix->只剩下地面的彈坑</li>
-    <li>flavorsuffix->只剩下地面的彈坑</li>
-    <li>fireball->火球</li>
+    <li>die(p=3)->[flavor]被炸死</li>
+    <li>die(p=3)->被炸死[flavorsuffix]</li>
+    <li>die->[flavor]被爆破致死</li>
+    <li>die->被爆破致死[flavorsuffix]</li>
+    <li>die->[flavor]被炸飛</li>
+    <li>die->被炸得四分五裂[flavorsuffix]</li>
+    <li>died(p=3)->[flavor]被炸死</li>
+    <li>died->[flavor]被爆破致死</li>
+    <li>died->[flavor]被炸得四分五裂</li>
+    <li>flavor(p=0.2)->在一團化學[fireball]中</li>
+    <li>flavor->在一團[Color]色的[fireball]中</li>
+    <li>flavor->在一團[AdjectiveLarge]的[fireball]中</li>
+    <li>flavor(p=4)->在一團[fireball]中</li>
+    <li>flavor(p=4)-></li>
+    <li>flavorsuffix->，[pieces][everywhere]</li>
+    <li>flavorsuffix(SUBJECT_flesh!=Mechanoid,p=2)->，[Gore][everywhere]</li>
+    <li>flavorsuffix(SUBJECT_flesh!=Mechanoid)->，只剩下一小堆[Gore]</li>
+    <li>flavorsuffix->，只留下一個小彈坑</li>
+    <li>flavorsuffix(p=4)-></li>
+    <li>fireball(p=3)->火球</li>
     <li>fireball->大火</li>
-    <li>fireball->火光</li>
-    <li>fireball->爆炸</li>
-    <li>pieces->血肉</li>
-    <li>pieces->屍塊</li>
+    <li>fireball->衝擊波</li>
+    <li>fireball->烈焰</li>
+    <li>pieces->碎塊</li>
+    <li>pieces->碎片</li>
     <li>everywhere->四散</li>
-    <li>everywhere->遍布</li>
+    <li>everywhere->飛得到處都是</li>
   </Transition_DiedExplosive.rulePack.rulesStrings>
   
   <!-- EN:
@@ -138,33 +139,32 @@
   <Transition_Downed.rulePack.rulesStrings>
     <li>r_logentry->[CULPRITHEDIFF_labelNoun]讓[SUBJECT_definite][collapsemeta]。</li>
     <li>r_logentry->[CULPRITHEDIFF_labelNounPretty]的[CULPRITHEDIFF_labelNoun]導致[SUBJECT_definite][collapsemeta]。</li>
-    <li>r_logentry->[duetoa][CULPRITHEDIFF_labelNoun]，[SUBJECT_definite][collapsedmeta]。</li>
+    <li>r_logentry->[CULPRITHEDIFF_labelNoun]使得[SUBJECT_definite][collapsemeta]。</li>
+    <li>r_logentry->[CULPRITHEDIFF_labelNounPretty]的[CULPRITHEDIFF_labelNoun]使得[SUBJECT_definite][collapsemeta]。</li>
+    <li>r_logentry->[SUBJECT_definite][duetoa][CULPRITHEDIFF_labelNoun]而[collapsedmeta]。</li>
     <li>r_logentry->[SUBJECT_definite][duetoa][CULPRITHEDIFF_labelNounPretty]的[CULPRITHEDIFF_labelNoun]而[collapsedmeta]。</li>
     <li>r_logentry(p=0.1)->[SUBJECT_definite][collapsedmeta]。</li>
     <li>collapse->倒下</li>
     <li>collapse->倒地</li>
-    <li>collapse->不支倒地</li>
-    <li>collapse(subject_flesh!=Mechanoid)->昏倒</li>
-    <li>collapse(subject_flesh==Mechanoid)->當機</li>
-    <li>collapse(subject_flesh==Mechanoid)->失去反應</li>
-    <li>collapse(subject_flesh==Mechanoid)->故障</li>
+    <li>collapse(SUBJECT_flesh!=Mechanoid)->昏倒</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)->當機</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)->故障</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)->失去主電源</li>
     <li>collapsed->倒下</li>
     <li>collapsed->倒地</li>
-    <li>collapsed->不支倒地</li>
-    <li>collapsed(subject_flesh!=Mechanoid)->昏倒</li>
-    <li>collapsed(subject_flesh==Mechanoid)->當機</li>
-    <li>collapsed(subject_flesh==Mechanoid)->失去反應</li>
-    <li>collapsed(subject_flesh==Mechanoid)->故障</li>
-    <li>helplessly->失去意識</li>
-    <li>helplessly(subject_flesh!=Mechanoid)->筋疲力竭</li>
-    <li>helplessly(subject_flesh!=Mechanoid)->筋疲力竭</li>
-    <li>helplessly(subject_flesh!=Mechanoid)->不堪負荷</li>
-    <li>helplessly(subject_flesh!=Mechanoid)->不堪負荷</li>
-    <li>helplessly(subject_flesh==Mechanoid)->系統崩潰</li>
+    <li>collapsed(SUBJECT_flesh!=Mechanoid)->昏倒</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)->當機</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)->故障</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)->失去主電源</li>
+    <li>helplessly->無助地</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)->昏迷地</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)->虛弱地</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)->無力地</li>
+    <li>helplessly(SUBJECT_flesh==Mechanoid)->失控地</li>
     <li>collapsemeta->[collapse]了</li>
-    <li>collapsemeta(p=0.5)->[helplessly]而[collapse]了</li>
+    <li>collapsemeta(p=0.5)->[helplessly][collapse]了</li>
     <li>collapsedmeta->[collapsed]了</li>
-    <li>collapsedmeta(p=0.5)->[helplessly]而[collapse]了</li>
+    <li>collapsedmeta(p=0.5)->[helplessly][collapsed]了</li>
   </Transition_Downed.rulePack.rulesStrings>
   
   <!-- EN:

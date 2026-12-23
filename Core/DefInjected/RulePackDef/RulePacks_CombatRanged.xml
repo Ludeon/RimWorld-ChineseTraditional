@@ -218,7 +218,7 @@
   -->
   <Combat_RangedDeflect.rulePack.rulesStrings>
     <li>r_logentry->[INITIATOR_definite]的[projectile][damaged_past]了[RECIPIENT_definite]的[damaged_target][deflected_result]。</li>
-    <li>r_logentry(p=2)->[INITIATOR_definite]的[projectile][missed][ORIGINALTARGET_definite]and[damaged_past]了[RECIPIENT_definite][damaged_target_possessive_opt][deflected_result]。</li>
+    <li>r_logentry(p=2)->[INITIATOR_definite]的[projectile][missed][ORIGINALTARGET_definite]，卻[damaged_past]了[RECIPIENT_definite][damaged_target_possessive_opt][deflected_result]。</li>
     <li>r_logentry->[RECIPIENT_definite][damaged_target_possessive_opt]被[INITIATOR_definite]的[projectile][damaged_past]了[deflected_result]。</li>
     <li>r_logentry(p=0.2)->[INITIATOR_definite]用[projectile]攻擊[RECIPIENT_definite][damaged_target_possessive_opt][deflected_result]。</li>
     <li>r_logentry(p=0.2)->[INITIATOR_definite]的[projectile]攻擊了[RECIPIENT_definite][damaged_target_possessive_opt][deflected_result]。</li>
@@ -227,7 +227,7 @@
     <li>r_logentry(p=0.2)->[INITIATOR_definite]原本要用[projectile]攻擊[ORIGINALTARGET_definite]卻打中了[RECIPIENT_definite][damaged_target_possessive_opt][deflected_result]。</li>
     <li>projectile(p=0.05)->子彈</li>
     <li>damaged_target_possessive_opt-></li>
-    <li>damaged_target_possessive_opt(recipient_part_damaged0_outside==True)->的[RECIPIENT_part_damaged0_label]</li>
+    <li>damaged_target_possessive_opt(recipient_part_damaged0_outside==True)->的[recipient_part_damaged0_label]</li>
     <li>deflected_result->，[adverb_deflected]</li>
     <li>deflected_result->，[deflected_consequence]</li>
     <li>adverb_deflected_opt(p=4)-></li>
@@ -272,44 +272,33 @@
     <li>verb_shot(p=0.2)->discharged</li>
   -->
   <Combat_RangedFire.rulePack.rulesStrings>
-    <li>r_logentry->[INITIATOR_definite]用[INITIATOR_possessive][WEAPON_label][shotadverb]的對[RECIPIENT_definite][shotat]。</li>
-    <li>r_logentry->[INITIATOR_definite]以[WEAPON_label]射擊[RECIPIENT_definite]。</li>
-    <li>r_logentry->[INITIATOR_definite]對[RECIPIENT_definite][shotat]。</li>
-    <li>r_logentry->[INITIATOR_definite]朝[RECIPIENT_definite][shot_a][projectile]。</li>
-    <li>r_logentry(recipient_missing==True)->[INITIATOR_definite][shot_a][projectile]。</li>
-    <li>r_logentry(recipient_missing==True)->[INITIATOR_definite]用[WEAPON_label][shot]。</li>
-    <li>shot_a->[shotadverb]的射了一發</li>
-    <li>shot_a(p=2)->射了一發</li>
-    <li>shot(p=2)->[shotverb]</li>
-    <li>shot->[shotadverb]的[shotverb]</li>
-    <li>shotat->[aburst]猛射</li>
-    <li>shotat->開火</li>
-    <li>shotat(p=0.5)->猛射</li>
-    <li>shotat(p=0.3)->猛射</li>
-    <li>shotat(p=0.2)->開火</li>
-    <li>shotat->[aburst]猛射</li>
+    <li>r_logentry->[INITIATOR_definite]用[INITIATOR_possessive][WEAPON_label][shotat][RECIPIENT_definite]。</li>
+    <li>r_logentry->[INITIATOR_definite]以[INITIATOR_possessive][WEAPON_label]向[RECIPIENT_definite][shot]。</li>
+    <li>r_logentry->[INITIATOR_definite][shotat][RECIPIENT_definite]。</li>
+    <li>r_logentry->[INITIATOR_definite]朝[RECIPIENT_definite][shot_a][projectile][burst]。</li>
+    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite][shot_a][projectile]。</li>
+    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite]以[INITIATOR_possessive][WEAPON_label][shot]。</li>
+    <li>shot_a(p=2)->射出了</li>
+    <li>shot_a->[skillAdv]射出了</li>
+    <li>shot(p=2)->[verb_shot]</li>
+    <li>shot->[skillAdv][verb_shot]</li>
     <li>shotat->[aburst]射擊</li>
-    <li>shotat(p=0.5)->開火</li>
-    <li>shotat(p=0.3)->開火</li>
+    <li>shotat->[skillAdv][aburst]射擊</li>
+    <li>shotat(p=0.5)->試圖[aburst]射擊</li>
+    <li>shotat(p=0.3)->開槍射擊</li>
+    <li>shotat(p=0.2)->[skillAdv]開槍射擊</li>
+    <li>shotat->[aburst]開火射擊</li>
+    <li>shotat->[aburst][skillAdv]開火射擊</li>
+    <li>shotat(p=0.5)->瞄準後[aburst]射擊</li>
+    <li>shotat(p=0.5)->[skillAdv]瞄準後[aburst]射擊</li>
+    <li>shotat(p=0.3)->開火射擊</li>
     <li>aburst-></li>
-    <li>aburst(burst==True,p=3)->一陣</li>
+    <li>aburst(BURST==True,p=3)->一陣</li>
     <li>burst-></li>
-    <li>burst(burst==True,p=3)->一陣</li>
-    <li>shotverb->開火</li>
-    <li>shotverb->射擊</li>
-    <li>shotverb->射擊</li>
-    <li>shotadverb->謹慎</li>
-    <li>shotadverb->快速</li>
-    <li>shotadverb->準確</li>
-    <li>shotadverb->精準</li>
-    <li>shotadverb(initiator_flesh!=Mechanoid)->小心翼翼</li>
-    <li>shotadverb->精準</li>
-    <li>shotadverb(initiator_flesh!=Mechanoid)->慎重</li>
-    <li>shotadjective->謹慎</li>
-    <li>shotadjective->快速</li>
-    <li>shotadjective->準確</li>
-    <li>shotadjective->精準</li>
-    <li>shotadjective(initiator_flesh!=Mechanoid)->慎重</li>
+    <li>burst(BURST==True,p=3)->彈幕</li>
+    <li>verb_shot->射擊</li>
+    <li>verb_shot->開火</li>
+    <li>verb_shot(p=0.2)->發射</li>
   </Combat_RangedFire.rulePack.rulesStrings>
   
   <!-- EN:
@@ -353,14 +342,14 @@
     <li>adverb_threw->迅速的</li>
     <li>adverb_threw->精準的</li>
     <li>adverb_threw->精確的</li>
-    <li>adverb_threw(initiator_flesh!=Mechanoid)->小心翼翼的</li>
+    <li>adverb_threw(INITIATOR_flesh!=Mechanoid)->小心翼翼的</li>
     <li>adverb_threw->精準的</li>
-    <li>adverb_threw(initiator_flesh!=Mechanoid)->細心的</li>
+    <li>adverb_threw(INITIATOR_flesh!=Mechanoid)->細心的</li>
     <li>adjective_threw->小心的</li>
     <li>adjective_threw->迅速的</li>
     <li>adjective_threw->精準的</li>
     <li>adjective_threw->精確的</li>
-    <li>adjective_threw(initiator_flesh!=Mechanoid)->小心翼翼的</li>
+    <li>adjective_threw(INITIATOR_flesh!=Mechanoid)->小心翼翼的</li>
   </Combat_RangedFire_Thrown.rulePack.rulesStrings>
   
   <!-- EN:
@@ -416,32 +405,40 @@
     <li>missed(p=2)->以很大的距離錯過了</li>
     <li>missed->射偏了</li>
     <li>missed->射向了空中</li>
-    <li>missed->值直射到天上</li>
+    <li>missed->直直射到天上</li>
     <li>missed->挖地瓜了</li>
     <li>missed->打在地上後不知彈到何處了</li>
     <li>missed->在地上打出一個小坑</li>
-    <li>missed(p=0.2)->以幾釐米之差錯過[ORIGINALTARGET_definite]</li>
+    <li>missed(p=0.2)->以幾公釐之差錯過[ORIGINALTARGET_definite]</li>
     <li>missed->以幾公分之差錯過[ORIGINALTARGET_definite]</li>
-    <li>missed->以一公尺之差錯過[ORIGINALTARGET_definite]</li>
-    <li>missed->失手了</li>
+    <li>missed->以1公尺之差錯過[ORIGINALTARGET_definite]</li>
+    <li>missed->被吹偏了方向</li>
     <li>missing->錯過了</li>
     <li>missing->以些微之差錯過了</li>
     <li>missing->以很大的距離錯過了</li>
     <li>missing->射偏了</li>
     <li>missing->射向了空中</li>
-    <li>missing->值直射到天上</li>
+    <li>missing->直直射到天上</li>
     <li>missing->挖地瓜了</li>
     <li>missing->打在地上後不知彈到何處了</li>
     <li>missing->在地上打出一個小坑</li>
-    <li>missing(p=0.2)->以幾釐米之差錯過[ORIGINALTARGET_definite]</li>
+    <li>missing(p=0.2)->以幾公釐之差錯過[ORIGINALTARGET_definite]</li>
     <li>missing->以幾公分之差錯過[ORIGINALTARGET_definite]</li>
-    <li>missing->以一公尺之差錯過[ORIGINALTARGET_definite]</li>
-    <li>missing->失手了</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True)->在最後一刻跳開</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True)->在躲避時摔了一跤</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True)->臥倒在地</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)->躲進一塊掩體後面</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)->躲進一塊掩體後面</li>
+    <li>missing->以1公尺之差錯過[ORIGINALTARGET_definite]</li>
+    <li>missing->被吹偏了方向</li>
+    <li>avoidance(ORIGINALTARGET_mobile==True,p=2)->在最後[moment][moved]到一旁</li>
+    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)->[ducked]到[COVER_definite]後面</li>
+    <li>moved->閃</li>
+    <li>moved->跳</li>
+    <li>moved->彈</li>
+    <li>moved->躲</li>
+    <li>moment->一刻</li>
+    <li>moment->一秒</li>
+    <li>moment->瞬間</li>
+    <li>ducked->躲</li>
+    <li>ducked->蹲</li>
+    <li>ducked->彎身躲</li>
+    <li>ducked->藏</li>
   </Combat_RangedMiss.rulePack.rulesStrings>
   
 </LanguageData>

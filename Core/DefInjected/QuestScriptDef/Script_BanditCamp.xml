@@ -25,12 +25,21 @@
     <li>bandit->Brigand</li>
   -->
   <OpportunitySite_BanditCamp.questNameRules.rulesStrings>
-    <li>questName->[asker_nameDef]的營地獎勵</li>
-    <li>questName->[enemyFaction_pawnsPlural]的營地</li>
-    <li>questName->土匪營地</li>
-    <li>questName->襲擊者營地</li>
-    <li>questName->摧毀營地</li>
-    <li>questName->幫助[asker_nameDef]</li>
+    <li>questName->那座[bandit][camp]</li>
+    <li>questName->[bandit][camp]</li>
+    <li>questName->[asker_nameDef]與[camp]</li>
+    <li>camp->營地</li>
+    <li>camp->哨站</li>
+    <li>camp->巢穴</li>
+    <li>camp->據點</li>
+    <li>bandit->土匪</li>
+    <li>bandit->襲擊者</li>
+    <li>bandit->不法之徒</li>
+    <li>bandit->亡命之徒</li>
+    <li>bandit->逃犯</li>
+    <li>bandit->掠奪者</li>
+    <li>bandit->強盜</li>
+    <li>bandit->匪徒</li>
   </OpportunitySite_BanditCamp.questNameRules.rulesStrings>
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>任務失效：[resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>

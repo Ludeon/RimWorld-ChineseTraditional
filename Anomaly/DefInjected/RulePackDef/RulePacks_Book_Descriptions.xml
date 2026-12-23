@@ -381,7 +381,7 @@
     <li>tellsAStoryOf->編年史 </li>
     <li>tellsAStoryOf->描繪</li>
     <li>tellsAStoryOf->揭開</li>
-    <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_pronoun]遇上[shared][entities]的經驗</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_pronoun]與[entities]共同的經歷</li>
     <li>experiencesWithMonsters->[tellsAStoryOf]在偏遠地帶的[TerrainFeature]探索秘密邪教的基地</li>
     <li>experiencesWithMonsters->[tellsAStoryOf]追尋神秘的黃金立方體</li>
     <li>experiencesWithMonsters->[tellsAStoryOf]由邪教的高等奴僕引導的深度冥想</li>
@@ -398,9 +398,9 @@
     <li>experiencesWithMonsters->[tellsAStoryOf] [ANYPAWN_possessive]對抓住的[entity]進行殘酷實驗</li>
     <li>experiencesWithMonsters->[tellsAStoryOf] [ANYPAWN_possessive]不斷看見幻象，[vision]</li>
     <li>vision->數個黑暗人形深入[ANYPAWN_possessive]的心智，並奪走了[ANYPAWN_possessive]記憶</li>
-    <li>vision->[ANYPAWN_pronoun]被[ANYPAWN_objective]追逐著，不論[ANYPAWN_pronoun]逃了多遠都無法擺脫</li>
+    <li>vision->[ANYPAWN_pronoun]被自己追逐著，不論[ANYPAWN_pronoun]逃了多遠都無法擺脫</li>
     <li>vision->[ANYPAWN_pronoun]被一個[entity]撕碎</li>
-    <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_possessive][findings][objectove]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_possessive][findings][objective]</li>
     <li>findings->經驗，是</li>
     <li>findings->研究，是</li>
     <li>findings->故事，是</li>
@@ -531,7 +531,7 @@
     <li>decentDesc->細節豐富，但缺乏解釋</li>
     <li>decentDesc->缺了一些頁數</li>
     <li>decentDesc->雖然實用，但作者只關注自己的利益</li>
-    <li>decentDesc->充滿有用資訊，但</li>
+    <li>decentDesc->儘管有作者的扭曲與偏見，仍充滿有用資訊</li>
     <li>decentDesc->至少投入了很多努力</li>
     <li>decentDesc->雖然不太實用，但讀起來很有趣</li>
     <li>decentDesc->想法引人入勝，但得費力理解</li>

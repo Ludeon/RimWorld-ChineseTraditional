@@ -45,7 +45,7 @@
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>流浪者加入：{PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>一位名叫{PAWN_nameDef}的{PAWN_title}來到這裡，想要加入殖民地。</LetterWandererJoins>
+  <LetterWandererJoins>一位名叫{PAWN_nameDef}的{PAWN_title}來到這裡，想要加入殖民地。\n\n[PAWN_pronoun]願意貢獻一己之力，但不會自行離去，聲稱已無處可去。你可以拒絕{PAWN_objective}並將{PAWN_objective}打發走，不過殖民者會因為趕走需要幫助的人而感到不安。</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>貨艙</LetterLabelCargoPodCrash>
@@ -115,7 +115,7 @@
   <!-- EN: Psychic drone level: {0} -->
   <PsychicDroneLevel>心靈干擾等級：{0}</PsychicDroneLevel>
   <!-- EN: Drone intensifies -->
-  <LetterLabelPsychicDroneLevelIncreased>心靈干擾</LetterLabelPsychicDroneLevelIncreased>
+  <LetterLabelPsychicDroneLevelIncreased>心靈干擾增強</LetterLabelPsychicDroneLevelIncreased>
   <!-- EN: The crashed ship part is now emanating a more powerful kind of psychic drone. Every {0} humanlike in the area now feels more disturbed, terrified, and paranoid. -->
   <LetterPsychicDroneLevelIncreased>星艦碎片正在發出強大的心靈干擾。區域裡的所有{0}人類都感到不安、恐慌、焦慮。</LetterPsychicDroneLevelIncreased>
   
@@ -167,7 +167,7 @@
   <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
   <RansomDemand>{1}透過無線電聯繫你。他們挾持了{PAWN_labelShort}要勒索贖金。\n\n你要支付{2}白銀，他們才肯放{PAWN_objective}回來。</RansomDemand>
   <!-- EN: Accept -->
-  <RansomDemand_Accept>勒索贖金</RansomDemand_Accept>
+  <RansomDemand_Accept>接受</RansomDemand_Accept>
   <!-- EN: Reject -->
   <RansomDemand_Reject>拒絕支付</RansomDemand_Reject>
   
