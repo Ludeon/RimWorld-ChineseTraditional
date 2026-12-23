@@ -336,6 +336,24 @@
   <Incompatible>不相容</Incompatible>
   <!-- EN: Tag as translation -->
   <TagAsTranslation>使用translation標籤</TagAsTranslation>
+  <!-- EN: Build asset pack -->
+  <UploadBuildAssetPack>建置資源包</UploadBuildAssetPack>
+  <!-- EN: Packs textures and sounds into an asset pack in each load folder before uploading, to improve download and load times. Untick this to upload the mod folder as it is. -->
+  <UploadBuildAssetPackTip>上傳前將各載入資料夾中的紋理和音效打包成資源包，以縮短下載和載入時間。取消勾選則直接上傳原本的模組資料夾。</UploadBuildAssetPackTip>
+  <!-- EN: Don't upload source textures -->
+  <UploadSkipSourceTextures>不上傳原始紋理</UploadSkipSourceTextures>
+  <!-- EN: Skips uploading the original image and sound files that were included in asset packs. Leave this unticked if you need compatibility with RimWorld 1.6 or earlier. -->
+  <UploadSkipSourceTexturesTip>不上傳已收錄至資源包的原始圖片和音效檔案。如果需要相容邊緣世界1.6或更早的版本，請不要勾選。</UploadSkipSourceTexturesTip>
+  <!-- EN: Baking asset packs -->
+  <BakingModAssetPacks>正在建置資源包</BakingModAssetPacks>
+  <!-- EN: Baking asset packs for {0} -->
+  <BakingModAssetPacksFor>正在建置{0}的資源包</BakingModAssetPacksFor>
+  <!-- EN: Baking the asset packs for {0} failed, the mod was not uploaded: -->
+  <ModAssetPackBakeFailed>{0}的資源包建置失敗，模組未上傳：</ModAssetPackBakeFailed>
+  <!-- EN: Preparing upload -->
+  <PreparingWorkshopUpload>正在準備上傳</PreparingWorkshopUpload>
+  <!-- EN: Preparing {0} for upload failed, the mod was not uploaded: -->
+  <WorkshopUploadStagingFailed>{0}的上傳準備作業失敗，模組未上傳：</WorkshopUploadStagingFailed>
   <!-- EN: Too many (max {0}):  -->
   <TooMany>超過限制(最大值{0})：</TooMany>
   <!-- EN: Can be updated on Workshop, since you are the author. -->
