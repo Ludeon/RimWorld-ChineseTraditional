@@ -20,7 +20,9 @@
   <!-- EN: {NUMCULPRITS} colonists need deathrest -->
   <AlertLowDeathrestPawns>{NUMCULPRITS}名殖民者需要絕息</AlertLowDeathrestPawns>
   <!-- EN: A colonist has not deathrested for a long time. If they go too long without deathrest, they will suffer from deathrest exhaustion.\n\nTo deathrest, select the colonist then right-click on their assigned bed or deathrest casket.\n\nThese people need deathrest:\n{CULPRITS} -->
-  <AlertLowDeathrestDesc>一名殖民者太久沒有絕息了。如果他們一直不絕息的話，他們會他們會陷入絕息虛弱。\n\n要進行絕息，選取殖民者，然後右鍵點擊分配給他們的床或絕息棺材。\n\以下人士需要絕息：\n{CULPRITS}</AlertLowDeathrestDesc>
+  <AlertLowDeathrestDesc>一名殖民者太久沒有絕息了。如果他們一直不絕息的話，他們會陷入絕息虛弱。\n\n要進行絕息，選取殖民者，然後右鍵點擊分配給他們的床或絕息棺材。\n\n以下人士需要絕息：\n{CULPRITS}</AlertLowDeathrestDesc>
+  <!-- EN: A colonist has not deathrested for a long time. If they go too long without deathrest, they will suffer from deathrest exhaustion.\n\nTo deathrest, select the colonist then press the left trigger button on their assigned bed or deathrest casket.\n\nThese people need deathrest:\n{CULPRITS} -->
+  <AlertLowDeathrestDescController>一名殖民者太久沒有絕息了。如果他們一直不絕息的話，他們會陷入絕息虛弱。\n\n要進行絕息，選取殖民者，然後對分配給他們的床或絕息棺材按下左扳機鍵。\n\n以下人士需要絕息：\n{CULPRITS}</AlertLowDeathrestDescController>
 
   <!-- EN: Low hemogen -->
   <AlertLowHemogen>血原量低</AlertLowHemogen>
@@ -31,6 +33,8 @@
   <AlertRechargerFull>充電站已滿</AlertRechargerFull>
   <!-- EN: Some mech recharger(s) are storing their maximum number of toxic wastepacks. Mechs can't use these chargers until the toxic wastepacks are hauled away.\n\nSelect a colonist and right-click a recharger to unload it. -->
   <AlertRechargerFullDesc>一些機械充電站的廢料包存量已滿。機械族無法使用這些充電站，直至廢料包被移走。\n\n選取殖民者並右鍵點擊充電站，把廢料包拿走。</AlertRechargerFullDesc>
+  <!-- EN: Some mech recharger(s) are storing their maximum number of toxic wastepacks. Mechs can't use these chargers until the toxic wastepacks are hauled away.\n\nSelect a colonist and press the left trigger button on a recharger to unload it. -->
+  <AlertRechargerFullDescController>一些機械充電站的廢料包存量已滿。機械族無法使用這些充電站，直到廢料包被移走。\n\n選取殖民者並對充電站按下左扳機鍵，把廢料包拿走。</AlertRechargerFullDescController>
 
   <!-- EN: Need mech rechargers -->
   <AlertNeedMechChargers>需要機械充電站</AlertNeedMechChargers>

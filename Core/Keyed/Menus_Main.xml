@@ -151,7 +151,7 @@
 
   <!-- Mods config -->
   <!-- EN: Open Steam Workshop -->
-  <OpenSteamWorkshop>開啟Steam創意工坊</OpenSteamWorkshop>
+  <OpenSteamWorkshop>開啟Steam工作坊</OpenSteamWorkshop>
   <!-- EN: Get mods from forum -->
   <GetModsFromForum>前往論壇取得更多模組</GetModsFromForum>
   <!-- EN: Open mods data folder -->
@@ -227,13 +227,13 @@
   <!-- EN: Workshop page -->
   <WorkshopPage>Workshop頁面</WorkshopPage>
   <!-- EN: Upload to Steam Workshop -->
-  <UploadToSteamWorkshop>上傳至Steam創意工坊</UploadToSteamWorkshop>
+  <UploadToSteamWorkshop>上傳至Steam工作坊</UploadToSteamWorkshop>
   <!-- EN: Update on Steam Workshop -->
-  <UpdateOnSteamWorkshop>更新至Steam創意工坊</UpdateOnSteamWorkshop>
+  <UpdateOnSteamWorkshop>更新至Steam工作坊</UpdateOnSteamWorkshop>
   <!-- EN: Upload already in progress. -->
   <UploadAlreadyInProgress>正在上傳。</UploadAlreadyInProgress>
   <!-- EN: Workshop submission failed.\n\nReason: {0} -->
-  <WorkshopSubmissionFailed>創意工坊提交失敗\n\原因：{0}</WorkshopSubmissionFailed>
+  <WorkshopSubmissionFailed>工作坊提交失敗\n\原因：{0}</WorkshopSubmissionFailed>
   <!-- EN: Successfully uploaded {0}. -->
   <WorkshopUploadSucceeded>成功上載{0}</WorkshopUploadSucceeded>
   <!-- EN: Downloading -->
@@ -309,7 +309,7 @@
   <!-- EN: Custom -->
   <ScenariosCustom>自訂腳本</ScenariosCustom>
   <!-- EN: Steam Workshop -->
-  <ScenariosSteamWorkshop>Steam創意工坊</ScenariosSteamWorkshop>
+  <ScenariosSteamWorkshop>Steam工作坊</ScenariosSteamWorkshop>
   <!-- EN: Scenario editor -->
   <ScenarioEditor>腳本編輯器</ScenarioEditor>
   <!-- EN: Delete -->
@@ -329,17 +329,35 @@
   <!-- EN: All text fields must be filled. -->
   <TextFieldsMustBeFilled>所有文本不可空白。</TextFieldsMustBeFilled>
   <!-- EN: Are you sure you want to upload this to the Steam Workshop?\n\nYou must agree to the Steam Workshop terms of service. Find the full terms here:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement -->
-  <ConfirmSteamWorkshopUpload>確定要上傳至Steam創意工坊？\n\n你必須同意Steam創意工坊的條款，前往下列網址檢視條款內容：\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
+  <ConfirmSteamWorkshopUpload>確定要上傳至Steam工作坊？\n\n你必須同意Steam工作坊的條款，前往下列網址檢視條款內容：\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
   <!-- EN: Obviously you should only upload content that you created yourself.\n\nDid you create this content yourself? -->
   <ConfirmContentAuthor>你所上傳的內容必須是你自己的作品。\n\n你確定這個項目是屬於你的創作嗎？</ConfirmContentAuthor>
   <!-- EN: Incompatible -->
   <Incompatible>不相容</Incompatible>
   <!-- EN: Tag as translation -->
   <TagAsTranslation>使用translation標籤</TagAsTranslation>
+  <!-- EN: Build asset pack -->
+  <UploadBuildAssetPack>建置資源包</UploadBuildAssetPack>
+  <!-- EN: Packs textures and sounds into an asset pack in each load folder before uploading, to improve download and load times. Untick this to upload the mod folder as it is. -->
+  <UploadBuildAssetPackTip>上傳前將各載入資料夾中的紋理和音效打包成資源包，以縮短下載和載入時間。取消勾選則直接上傳原本的模組資料夾。</UploadBuildAssetPackTip>
+  <!-- EN: Don't upload source textures -->
+  <UploadSkipSourceTextures>不上傳原始紋理</UploadSkipSourceTextures>
+  <!-- EN: Skips uploading the original image and sound files that were included in asset packs. Leave this unticked if you need compatibility with RimWorld 1.6 or earlier. -->
+  <UploadSkipSourceTexturesTip>不上傳已收錄至資源包的原始圖片和音效檔案。如果需要相容邊緣世界1.6或更早的版本，請不要勾選。</UploadSkipSourceTexturesTip>
+  <!-- EN: Baking asset packs -->
+  <BakingModAssetPacks>正在建置資源包</BakingModAssetPacks>
+  <!-- EN: Baking asset packs for {0} -->
+  <BakingModAssetPacksFor>正在建置{0}的資源包</BakingModAssetPacksFor>
+  <!-- EN: Baking the asset packs for {0} failed, the mod was not uploaded: -->
+  <ModAssetPackBakeFailed>{0}的資源包建置失敗，模組未上傳：</ModAssetPackBakeFailed>
+  <!-- EN: Preparing upload -->
+  <PreparingWorkshopUpload>正在準備上傳</PreparingWorkshopUpload>
+  <!-- EN: Preparing {0} for upload failed, the mod was not uploaded: -->
+  <WorkshopUploadStagingFailed>{0}的上傳準備作業失敗，模組未上傳：</WorkshopUploadStagingFailed>
   <!-- EN: Too many (max {0}):  -->
   <TooMany>超過限制(最大值{0})：</TooMany>
   <!-- EN: Can be updated on Workshop, since you are the author. -->
-  <CanBeUpdatedOnWorkshop>因為你是作者，所以能夠更新創意工坊。</CanBeUpdatedOnWorkshop>
+  <CanBeUpdatedOnWorkshop>因為你是作者，所以能夠更新工作坊。</CanBeUpdatedOnWorkshop>
   <!-- EN: This scenario has been edited.\n\nDo you want to save it before proceeding? -->
   <ScenarioChangedSavePrompt>此腳本已編輯\n\n是否要在繼續之前保存它？</ScenarioChangedSavePrompt>
   
@@ -763,12 +781,5 @@
   <FactionsDisabledWarning>沒有其他派系，襲擊、貿易和任務就不會正常發生。</FactionsDisabledWarning>
   <!-- EN: Cannot be removed for this scenario. -->
   <FactionRemovalDisabled>無法從此腳本移除。</FactionRemovalDisabled>
-
-  <!-- UNUSED -->
-  <Forums>論壇</Forums>
-  <TynansTwitter>Tynan的Twitter</TynansTwitter>
-  <RecommendedFactionCount>派系數量超過{0}可能會使遊戲出現問題。</RecommendedFactionCount>
-  <Current>現在</Current>
-  <ResetFactionsToDefault>恢復預設值</ResetFactionsToDefault>
 
 </LanguageData>
