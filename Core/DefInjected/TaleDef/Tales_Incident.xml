@@ -589,7 +589,7 @@
     <li>desc_sentence->[PAWN_nameDef]揮舞一把[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷而倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]一邊[defender_circumstance]一邊用[PAWN_possessive][Weapon]進行反擊。</li>
-    <li>desc_sentence->[PAWN_nameDef]站在建築物上[defender_circumstance]。</li>
+    <li>desc_sentence->[PAWN_nameDef]如高樓般昂然挺立，[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
     <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
@@ -597,7 +597,7 @@
     <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
     <li>defender_circumstance->充滿信心的大吼</li>
     <li>defender_circumstance->替同伴加油打氣</li>
-    <li>defender_circumstance->對敵人做出羞辱的手示</li>
+    <li>defender_circumstance->對敵人做出羞辱的手勢</li>
     <li>defender_circumstance->對敵人展現自己的肌肉</li>
   </Raid.rulePack.rulesStrings>
   
@@ -636,7 +636,7 @@
     <li>defender_circumstance->flexing [PAWN_possessive] muscles</li>
   -->
   <ShipPartCrash.rulePack.rulesStrings>
-    <li>tale_noun->一塊古老的星艦殘骸墜落到了[PAWN_nameDef]的[Community]</li>
+    <li>tale_noun->一塊古老的星艦殘骸墜落在[PAWN_nameDef]的[Community]附近</li>
     <li>tale_noun->一塊古老的星艦殘骸墜落到了[PAWN_nameDef]的[Community]附近</li>
     <li>tale_noun->一塊受損的星艦碎片降落在[PAWN_nameDef]的[Community]附近</li>
     <li>image->一隊[Mechanoid][circumstance_phrase]</li>
@@ -655,7 +655,7 @@
     <li>desc_sentence->[PAWN_nameDef]揮舞一把[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]一邊[defender_circumstance]一邊用[PAWN_possessive][Weapon]進行反擊。</li>
-    <li>desc_sentence->[PAWN_nameDef]站在建築物上[defender_circumstance]。</li>
+    <li>desc_sentence->[PAWN_nameDef]如高樓般昂然挺立，[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
     <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
@@ -664,7 +664,7 @@
     <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
     <li>defender_circumstance->充滿信心的大吼</li>
     <li>defender_circumstance->替同伴加油打氣</li>
-    <li>defender_circumstance->對敵人做出羞辱的手示</li>
+    <li>defender_circumstance->對敵人做出羞辱的手勢</li>
     <li>defender_circumstance->對敵人展現自己的肌肉</li>
   </ShipPartCrash.rulePack.rulesStrings>
   
@@ -791,11 +791,11 @@
   <ToxicFallout.rulePack.rulesStrings>
     <li>tale_noun->毒霧瀰漫在[PAWN_nameDef]的[Community]四周</li>
     <li>tale_noun->[PAWN_nameDef]的[Community]周圍的大氣瀰漫著高濃度的毒霧</li>
-    <li>image->不詳之氣瀰漫在天空中，[circumstance_group]</li>
+    <li>image->不祥之氣瀰漫在天空中，[circumstance_group]</li>
     <li>image->空氣變得凝重，[circumstance_group]</li>
     <li>image->地面發出淡淡的綠光，[circumstance_group]</li>
     <li>image->原野上滿是死去的植物，[circumstance_group]</li>
-    <li>image->[Quantity_adjphrase]做墳墓樹立在原野上，[circumstance_group]</li>
+    <li>image->[Quantity_adjphrase]座墳墓豎立在原野上，[circumstance_group]</li>
     <li>circumstance_phrase->視野所及之處了無生機</li>
     <li>circumstance_phrase->處處充滿著簡直令人窒息的綠色濃霧</li>
     <li>circumstance_phrase->彷彿末日降臨</li>

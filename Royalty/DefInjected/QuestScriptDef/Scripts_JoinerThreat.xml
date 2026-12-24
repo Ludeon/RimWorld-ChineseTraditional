@@ -36,7 +36,7 @@
     <li>condDesc(gameCondition==ColdSnap)->如果[joiner_pronoun]加入你，將會襲來一場持續[gameConditionDuration_duration]的非正常寒流，衛星系統自動重置後將會恢複正常。</li>
     <li>hidingFrom(gameCondition==WeatherController)->一顆故障的天氣控制衛星</li>
     <li>condDesc(gameCondition==WeatherController)->如果[joiner_pronoun]加入你，天氣將會強制變為[forcedWeather_label]並持續[gameConditionDuration_duration]，衛星系統自動重置後將會恢複正常。</li>
-    <li>hidingFrom(gameCondition==PsychicDrone)->一台被[joiner_pronoun]冒犯的複仇機器</li>
+    <li>hidingFrom(gameCondition==PsychicDrone)->一台被[joiner_pronoun]冒犯的復仇機器</li>
     <li>condDesc(gameCondition==PsychicDrone)->如果[joiner_pronoun]加入你，機器意志將會把一台干擾電波發射器調整為[psychicDroneLevel]級強度，並在[gameConditionDuration_duration]內持續向[map_definite]發射心靈干擾，這將會使所有的[psychicDroneGender]殖民者情緒低落。</li>
     <li>hidingFrom(gameCondition==PsychicSuppression)->一台被[joiner_pronoun]喚醒的敵對機器</li>
     <li>condDesc(gameCondition==PsychicSuppression)->如果[joiner_pronoun]加入你，機器意志將會[gameConditionDuration_duration]內持續向[map_definite]發射心靈抑制波，這將會使所有[psychicSuppressorGender]殖民者的意識混亂。</li>
@@ -147,7 +147,7 @@
   <!-- EN: {BASELABEL} chasing [joiner_nameDef] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelChasingRaid.slateRef>{BASELABEL}追逐[joiner_nameDef]</ThreatReward_MysteryThreat_Joiner.LetterLabelChasingRaid.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_pronoun] was supposed to marry the child of [enemyFaction_leader_nameFull], leader of [enemyFaction_name]. [joiner_pronoun] became drunk before the ceremony and vomited on the altar - a flagrant insult towards [enemyFaction_leader_nameDef]'s whole family.\n    \n[enemyFaction_leader_nameDef] swore to seek revenge on [joiner_nameDef] and all those associated with [joiner_objective], and sent [enemyFaction_pawnsPlural] to carry out the task.\n    \n{BASETEXT} -->
-  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>[joiner_nameDef]已經向我們承認[joiner_pronoun]是逃出來的。\n    \n[joiner_pronoun]本來應該和[enemyFaction_name]首領[enemyFaction_leader_nameFull]的孩子結婚。[joiner_pronoun]在婚禮開始前醉酒並且嘔吐在了儀式祭壇上，這一行為被認為是[enemyFaction_leader_nameDef]整個家族的奇恥大辱。\n    \n[enemyFaction_leader_nameDef]發誓將要報複[joiner_nameDef]和所有與[joiner_objective]有關的人，並且已經派出[enemyFaction_pawnsPlural]來執行這項任務。\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>
+  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>[joiner_nameDef]已經向我們承認[joiner_pronoun]是逃出來的。\n    \n[joiner_pronoun]本來應該和[enemyFaction_name]首領[enemyFaction_leader_nameFull]的孩子結婚。[joiner_pronoun]在婚禮開始前醉酒並且嘔吐在了儀式祭壇上，這一行為被認為是[enemyFaction_leader_nameDef]整個家族的奇恥大辱。\n    \n[enemyFaction_leader_nameDef]發誓將要報復[joiner_nameDef]和所有與[joiner_objective]有關的人，並且已經派出[enemyFaction_pawnsPlural]來執行這項任務。\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>
   <!-- EN: {BASELABEL}: Chasing [joiner_nameDef] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelChasingInfestation.slateRef>{BASELABEL}：追逐[joiner_nameDef]</ThreatReward_MysteryThreat_Joiner.LetterLabelChasingInfestation.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_nameDef], greedy for the pleasures and money insect jelly can bring, intended to destroy a massive insect hive using poison. [joiner_pronoun] failed, but was doused in insect threat pheromones. Insects have been hunting [joiner_objective] ever since. Now they've launched their final attack.\n    \n{BASETEXT} -->

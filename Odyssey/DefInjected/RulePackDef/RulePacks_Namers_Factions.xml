@@ -41,16 +41,16 @@
     <li>r_name->[spaceAdj]打撈者</li>
     <li>r_name->[spaceAdj]拾荒者</li>
     <li>r_name->[spaceAdj][AnimalBadass]</li>
-    <li>r_name->The[spaceAdj][AnimalBadass]s</li>
-    <li>r_name->The [spaceAdj][Enemy]s</li>
-    <li>r_name->The [spaceNoun][Enemy]s</li>
-    <li>r_name->The [spaceNoun][groupname]</li>
-    <li>r_name->The [spaceAdj][groupname]</li>
-    <li>r_name->The [ColorBadass][spaceNoun]</li>
-    <li>r_name->The [AdjectiveBadass][spaceNoun]</li>
-    <li>r_name->The [ColorBadass][spaceCollectiveNoun]</li>
-    <li>r_name->The [AdjectiveBadass][spaceCollectiveNoun]</li>
-    <li>r_name->The [spaceNoun]s of [ConceptBadass]</li>
+    <li>r_name->[spaceAdj][AnimalBadass]</li>
+    <li>r_name->[spaceAdj][Enemy]</li>
+    <li>r_name->[spaceNoun][Enemy]</li>
+    <li>r_name->[spaceNoun][groupname]</li>
+    <li>r_name->[spaceAdj][groupname]</li>
+    <li>r_name->[ColorBadass][spaceNoun]</li>
+    <li>r_name->[AdjectiveBadass][spaceNoun]</li>
+    <li>r_name->[ColorBadass][spaceCollectiveNoun]</li>
+    <li>r_name->[AdjectiveBadass][spaceCollectiveNoun]</li>
+    <li>r_name->[ConceptBadass]之[spaceNoun]</li>
     <li>r_name(p=2)->[NamePerson]的[spaceNoun]們</li>
     <li>r_name(p=2)->[NamePerson]的[spaceCollectiveNoun]</li>
     <li>r_name(p=2)->[NamePerson]的[spaceAdj][spaceCollectiveNoun]</li>
@@ -64,7 +64,7 @@
     <li>spaceNoun->彗星</li>
     <li>spaceNoun->小行星</li>
     <li>spaceNoun->月蝕</li>
-    <li>spaceCollectiveNoun->共和國</li>
+    <li>spaceCollectiveNoun->大艦隊</li>
     <li>spaceCollectiveNoun->艦隊</li>
     <li>spaceCollectiveNoun->小艦隊</li>
     <li>spaceCollectiveNoun->艦隊</li>

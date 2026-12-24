@@ -60,7 +60,7 @@
   <!-- EN: Build sandbags here -->
   <BuildSandbags.onMapInstruction>將沙包建造在此</BuildSandbags.onMapInstruction>
   <!-- EN: Please build sandbags in the highlighted area. -->
-  <BuildSandbags.rejectInputMessage>請等待沙包完工。</BuildSandbags.rejectInputMessage>
+  <BuildSandbags.rejectInputMessage>請在標示區域建造沙包。</BuildSandbags.rejectInputMessage>
   <!-- EN: Great! You've now got a basic colony running! Eventually, enemies will raid your colony. It's time to prepare for that.\n\nSelect the SANDBAGS designator and drag the sandbags out at the designated area. -->
   <BuildSandbags.text>太棒了！你的殖民地已經步上軌道了。很快的將會有海賊襲來，是時候做些準備了。\n\n使用「沙包」工具於提示位置建造沙包。</BuildSandbags.text>
   
@@ -86,7 +86,7 @@
   <!-- EN: Please choose a temperate forest (light green color) site with no landmarks, no mixed biomes, and no hills. -->
   <ChooseLandingSite.rejectInputMessage>請選擇溫帶森林地點(淺綠色)，且沒有地標、混合生態系或山丘。</ChooseLandingSite.rejectInputMessage>
   <!-- EN: Here you choose your starting site.\n\nClick a temperate forest (light green) with no brown hills. Then click NEXT.\n\nOptionally, you can use the TERRAIN tab to view information about the selected tile. -->
-  <ChooseLandingSite.text>在這裡，你可以選擇你將降落的地點。\n\n在這顆星球上有許許多多的生態系，但現在，讓我們先從較容易生存的開始。\n\n選擇一個地形平坦的溫帶森林，然後點擊「繼續」。</ChooseLandingSite.text>
+  <ChooseLandingSite.text>在這裡，你可以選擇起始地點。\n\n點選一塊沒有棕色丘陵的溫帶森林（淺綠色），然後點擊「繼續」。\n\n你也可以使用地表分頁查看所選地塊的資訊。</ChooseLandingSite.text>
   
   <!-- EN: Please choose a storyteller in the Options menu to end the tutorial. -->
   <ChooseStoryteller.rejectInputMessage>請選擇故事敘述者以切換至正常遊戲並結束遊戲教學。</ChooseStoryteller.rejectInputMessage>
@@ -226,6 +226,6 @@
   <!-- EN: Please allow your starting items. -->
   <UnforbidStartingResources.rejectInputMessage>請解鎖你的開局物資。</UnforbidStartingResources.rejectInputMessage>
   <!-- EN: To allow your colonists to bring your items to the stockpile, you must remove the items' "forbidden" designation.\n\n1. Clicking your starting items to select them.\n2. Click the ALLOW toggle button to allow them.\n\n(Pro tip: Double-click an item to select all on screen of the same type.)\n\nAlternatively, you can:\n1. Click ARCHITECT.\n2. Click ORDERS.\n3. Click ALLOW.\n4. Drag out a shape covering all forbidden items to allow them. -->
-  <UnforbidStartingResources.text>要讓你的殖民者將東西運送到儲存區，你必須取消物品的禁止互動狀態。\n\n1. 選取你的開局物資。\n2. 點擊「切換禁止互動」取消禁止互動狀態。\n\n(小技巧：快速連點兩下可以選取畫面中所有同類型的物件。) </UnforbidStartingResources.text>
+  <UnforbidStartingResources.text>要讓你的殖民者將物品運送到儲存區，你必須解除物品的「禁用」狀態。\n\n1. 點擊開局物資以選取它們。\n2. 點擊「可用」切換按鈕。\n\n(小技巧：快速連點兩下可以選取畫面中所有同類型的物件。)\n\n你也可以：\n1. 點擊「建築」。\n2. 點擊「命令」。\n3. 點擊「解除禁用」。\n4. 拖曳框選所有被禁用的物品。</UnforbidStartingResources.text>
   
 </LanguageData>

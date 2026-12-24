@@ -43,9 +43,9 @@
   <Downed.rulePack.rulesStrings>
     <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label]給打傷了</li>
-    <li>tale_noun->[VICTIM_nameDef]的[wound_name_present]</li>
+    <li>tale_noun->[VICTIM_nameDef]倒下</li>
     <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
     <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
     <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
@@ -317,10 +317,10 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <KilledCapacity.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>image->[KILLER_nameFull]用[with_weapon_optional][cap_removal][VICTIM_nameFull]的[CAPACITY_label]</li>
-    <li>image->[KILLER_nameFull]用[with_weapon_optional][cap_removal]他們的[CAPACITY_label]，[wound_name_present][VICTIM_nameFull]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][cap_removal][VICTIM_nameFull]的[CAPACITY_label]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][cap_removal][VICTIM_possessive][CAPACITY_label]，[wound_name_present][VICTIM_nameFull]</li>
     <li>cap_removal->破壞了</li>
     <li>cap_removal->破壞了</li>
     <li>cap_removal->摧毀了</li>
@@ -386,8 +386,8 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <KilledLongRange.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef]從遠處[wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]從遠處[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]從遠處[wound_name_present]</li>
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present]</li>
     <li>image->[KILLER_nameFull][with_weapon_optional]瞄準了[VICTIM_nameFull]</li>
@@ -462,13 +462,13 @@
     <li>desc_sentence->[KILLER_nameDef] is glowing with a heroic aura.</li>
   -->
   <KilledMajorThreat.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]粗暴地[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
     <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺死了</li>
@@ -489,8 +489,8 @@
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[VICTIM_nameDef]和[KILLER_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[VICTIM_nameDef]聳立在[KILLER_nameDef]身上。</li>
-    <li>desc_sentence->[VICTIM_nameDef]舉大的身體應聲倒地。</li>
+    <li>desc_sentence->[VICTIM_nameDef]的屍體高高矗立在[KILLER_nameDef]面前。</li>
+    <li>desc_sentence->[VICTIM_nameDef]巨大的屍體橫臥在[TerrainFeature]上。</li>
     <li>desc_sentence->[VICTIM_nameDef]的眼神只剩下空洞。</li>
     <li>desc_sentence->[KILLER_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
@@ -541,13 +541,13 @@
     <li>desc_sentence->[KILLER_nameDef] wears a feral expression.</li>
   -->
   <KilledMelee.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]粗暴地[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
     <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺死了</li>
@@ -718,14 +718,14 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <Wounded.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label]給打傷了</li>
-    <li>tale_noun->[VICTIM_nameDef]的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
+    <li>tale_noun->[VICTIM_nameDef]受傷</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]粗暴地[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
     <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->打傷了</li>
     <li>wound_name_past->打傷了</li>

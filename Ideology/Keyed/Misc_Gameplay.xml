@@ -102,7 +102,7 @@
   <!-- EN: {PAWN_nameDef}'s favorite color. Having more than 60% of {PAWN_possessive} apparel in this color, or the color of {PAWN_possessive} ideoligion, will make {PAWN_objective} slightly happier. -->
   <FavoriteColorPickerTip>{PAWN_nameDef}的喜愛顏色。在{PAWN_possessive}服裝擁有多於 60% 這種顏色或理念顏色會使{PAWN_objective}稍更高興。</FavoriteColorPickerTip>
   <!-- EN: {PAWN_nameDef}'s ideoligion color. Having more than 60% of {PAWN_possessive} apparel in this color, or {PAWN_possessive} favorite color, will make {PAWN_objective} slightly happier. -->
-  <IdeoColorPickerTip>{PAWN_nameDef}的理念顏色。在{PAWN_possessive}服裝擁有多於 60% 這種顏色或理念顏色會使{PAWN_objective}稍更高興。</IdeoColorPickerTip>
+  <IdeoColorPickerTip>{PAWN_nameDef}的理念顏色。若{PAWN_possessive}衣物有超過60%是此顏色或{PAWN_pronoun}最喜歡的顏色，{PAWN_objective}會稍微開心一些。</IdeoColorPickerTip>
   <!-- EN: Configure your faction's ideoligion -->
   <ConfigureIdeoligion>設定你的派系理念</ConfigureIdeoligion>
   <!-- EN: Not enough dye. -->
@@ -288,7 +288,7 @@
   <!-- EN: expectations -->
   <Expectations>期望</Expectations>
   <!-- EN: Repeating a ritual within {0} days reduces its quality. {1} days have passed since the last ritual, so the current quality reduction is {2}. This penalty will fall to zero {3} days from now. -->
-  <RitualRepeatPenaltyTip>{0}內重複同一儀式會降低其表現。自上次儀式起已過了{1}天，因此目前表現減益是{2}。此懲罰會在現在起計{3}天後歸零。</RitualRepeatPenaltyTip>
+  <RitualRepeatPenaltyTip>{0}天內重複同一儀式會降低其品質。自上次儀式起已過了{1}天，因此目前的品質減益是{2}。此懲罰會在{3}天後歸零。</RitualRepeatPenaltyTip>
   <!-- EN: For best quality, start the {0} at {1}. -->
   <RitualOutcomeCompTip_RitualTargetDefsPart1>將{0}在{1}開始會有最佳效果。</RitualOutcomeCompTip_RitualTargetDefsPart1>
   <!-- EN: Currently, the {0} is being started at {1_labelShortIndef}. -->

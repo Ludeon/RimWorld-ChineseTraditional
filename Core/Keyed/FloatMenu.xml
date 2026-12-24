@@ -36,15 +36,15 @@
   <!-- EN: Cannot hit target -->
   <CannotHitTarget>無法擊中目標</CannotHitTarget>
   <!-- EN: {1_labelShort} is incapable of violence -->
-  <IsIncapableOfViolenceLower>{1_labelShort}反對暴力</IsIncapableOfViolenceLower>
+  <IsIncapableOfViolenceLower>{1_labelShort}無法進行暴力相關行為</IsIncapableOfViolenceLower>
   <!-- EN: incapable of violence -->
-  <IncapableOfViolenceLower>反對暴力</IncapableOfViolenceLower>
+  <IncapableOfViolenceLower>無法進行暴力相關行為</IncapableOfViolenceLower>
   <!-- EN: {0_labelShort} is incapable of shooting -->
   <IsIncapableOfShootingLower>{0_labelShort}無法射擊。</IsIncapableOfShootingLower>
   <!-- EN: {1_labelShort} is not drafted -->
   <IsNotDraftedLower>{1_labelShort}未受徵召</IsNotDraftedLower>
   <!-- EN: cannot order characters you do not control -->
-  <CannotOrderNonControlledLower>無法命令失控的角色</CannotOrderNonControlledLower>
+  <CannotOrderNonControlledLower>無法命令不受你控制的角色</CannotOrderNonControlledLower>
   <!-- EN: cannot attack -->
   <CannotAttack>無法攻擊</CannotAttack>
   <!-- EN: cannot attack self -->
@@ -169,7 +169,7 @@
   <!-- EN: tree marked for extraction -->
   <TreeMarkedForExtraction>樹木已被標記移植了。</TreeMarkedForExtraction>
   <!-- EN: angers faction -->
-  <AngersFaction>憤怒的派系</AngersFaction>
+  <AngersFaction>會激怒派系</AngersFaction>
   <!-- EN: no body part -->
   <InstallImplantNoBodyPart>沒有身體部位</InstallImplantNoBodyPart>
   <!-- EN: not a colonist -->
@@ -295,7 +295,7 @@
   <!-- EN: Cannot equip {0} -->
   <CannotEquip>無法裝備{0}</CannotEquip>
   <!-- EN: Cannot man {1_labelShort} -->
-  <CannotManThing>無法裝備{1_labelShort}</CannotManThing>
+  <CannotManThing>無法操控{1_labelShort}</CannotManThing>
   
   <!-- EN: Force wear {1_labelShort} -->
   <ForceWear>穿上{1_labelShort}</ForceWear>
@@ -487,7 +487,7 @@
   <WillNever>永不執行{0}</WillNever>
 
   <!-- EN: Not assigned to {0} -->
-  <CannotPrioritizeNotAssignedToWorkType>無法優先進行當前任務：並未指派為{0}</CannotPrioritizeNotAssignedToWorkType>
+  <CannotPrioritizeNotAssignedToWorkType>未被指派{0}</CannotPrioritizeNotAssignedToWorkType>
   <!-- EN: not assigned -->
   <NotAssigned>未被指派</NotAssigned>
   <!-- EN: not assigned to {0} -->

@@ -220,7 +220,7 @@
   <!-- EN: Paint floor... -->
   <DesignatorPaintFloor>粉刷地板...</DesignatorPaintFloor>
   <!-- EN: Designate floors to be painted using dye from tinctoria plants, which you can grow. Only certain floors can be painted. -->
-  <DesignatorPaintFloorDesc>指定要粉刷的地板，需要使用來自七色花的染料，可以種植出來。只有某些建築可以被粉刷。</DesignatorPaintFloorDesc>
+  <DesignatorPaintFloorDesc>指定要粉刷的地板，需要使用來自七色花的染料，可以種植出來。只有某些地板可以被粉刷。</DesignatorPaintFloorDesc>
 
   <!-- EN: Remove paint -->
   <DesignatorRemovePaint>去除油漆</DesignatorRemovePaint>
@@ -264,7 +264,7 @@
 
   <!-- Failure messages -->
   <!-- EN: Unchosen material -->
-  <UnchosenStuff>無法選擇的素材</UnchosenStuff>
+  <UnchosenStuff>尚未選擇材料</UnchosenStuff>
   <!-- EN: Too close to map edge. -->
   <TooCloseToMapEdge>離地圖邊緣過近。</TooCloseToMapEdge>
   <!-- EN: Out of bounds. -->
@@ -300,15 +300,15 @@
   <!-- EN: Space already occupied. -->
   <SpaceAlreadyOccupied>空間已被占用。</SpaceAlreadyOccupied>
   <!-- EN: Space being smoothed. -->
-  <SpaceBeingSmoothed>地面已經拋光。</SpaceBeingSmoothed>
+  <SpaceBeingSmoothed>該處正在拋光中。</SpaceBeingSmoothed>
   <!-- EN: Must target a removable floor. -->
   <TerrainMustBeRemovable>必須指定可拆除的地板。</TerrainMustBeRemovable>
   <!-- EN: The waterwheel must be on moving water. -->
   <MustBeOnMovingWater>水車必須建造於流動水域之上。</MustBeOnMovingWater>
   <!-- EN: Interaction spot will overlap with the interaction spot of {1_labelShort}. -->
-  <InteractionSpotWillOverlap>活動區會與{1_labelShort}的活動區重疊。</InteractionSpotWillOverlap>
+  <InteractionSpotWillOverlap>互動點會與{1_labelShort}的互動點重疊。</InteractionSpotWillOverlap>
   <!-- EN: Interaction spot overlaps with the interaction spot of {1_labelShort}. -->
-  <InteractionSpotOverlaps>活動區會與{1_labelShort}的活動區重疊。</InteractionSpotOverlaps>
+  <InteractionSpotOverlaps>互動點會與{1_labelShort}的互動點重疊。</InteractionSpotOverlaps>
   <!-- EN: Cannot place monument over: {0}. -->
   <CannotPlaceMonumentOver>紀念碑不能放置在此建築物上:{0}。</CannotPlaceMonumentOver>
   <!-- EN: Cannot build on: {0}. -->

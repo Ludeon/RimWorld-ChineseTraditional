@@ -32,8 +32,8 @@
   <AteRawHumanlikeMeat.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]生吃人肉</li>
     <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一名同伴</li>
-    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一支人類手臂[circumstance_group]</li>
-    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著血淋淋的人肉[circumstance_group]</li>
+    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一支人類手臂</li>
+    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著血淋淋的人肉</li>
     <li>eat_gerund->啃蝕</li>
     <li>eat_gerund->啃蝕</li>
     <li>eat_gerund->咀嚼</li>
@@ -52,7 +52,7 @@
     <li>desc_sentence->[PAWN_nameDef]的腳下是成灘的血和肉屑。</li>
     <li>desc_sentence->[PAWN_nameDef]站在一大灘血泊中。</li>
     <li>desc_sentence->[PAWN_nameDef]用著不懷好意的眼神打量著身邊的其他人。</li>
-    <li>desc_sentence->那肉正在閃閃發光，看上去十分。多汁</li>
+    <li>desc_sentence->那肉正在閃閃發光，看上去十分多汁。</li>
     <li>desc_sentence->肉塊灑滿了[PAWN_nameDef]的身體。</li>
   </AteRawHumanlikeMeat.rulePack.rulesStrings>
   
@@ -153,10 +153,10 @@
   <Drunk.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]爛醉如泥</li>
     <li>tale_noun->[PAWN_nameDef]酩酊大醉</li>
-    <li>image->[PAWN_nameFull]喝開了，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]歪著[PAWN_possessive]頭，然後又繼續喝酒，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]醉醺醺地東倒西歪，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]仰頭猛灌烈酒，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]貪婪的抱著一支支酒瓶，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]醉倒在地，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]正在豪飲，[circumstance_group]</li>
     <li>circumstance_phrase->完全沈浸進了自己的世界中</li>
     <li>circumstance_phrase->意識不清了</li>
     <li>circumstance_phrase->同時質疑著自己的存在。</li>
@@ -169,7 +169,7 @@
     <li>circumstance_phrase->試圖脫下衣服</li>
     <li>circumstance_phrase->將自己的手指放進嘴裡吸吮著</li>
     <li>circumstance_phrase->同時忍住嘔吐</li>
-    <li>circumstance_phrase->不被全世界關心</li>
+    <li>circumstance_phrase->一副無憂無慮的樣子</li>
     <li>circumstance_phrase->眼神充滿放蕩</li>
     <li>circumstance_phrase->在幻覺中看見過去的自己</li>
     <li>desc_sentence->[PAWN_pronoun]似乎完全沒有意識到周圍的情況。</li>
@@ -452,7 +452,7 @@
     <li>tale_noun->[PAWN_nameDef]的嘔吐</li>
     <li>image->[PAWN_nameFull]將嘔吐物灑了一地，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]身上沾染著乾掉的嘔吐物，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在地上打滾，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]彎著腰對地上乾嘔，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]跪倒在地嘔吐著，[circumstance_group]</li>
     <li>circumstance_phrase->表情十分痛苦</li>
     <li>circumstance_phrase->羞得無地自容</li>
@@ -504,21 +504,21 @@
     <li>nude_action->四處走動</li>
     <li>nude_action->四處嬉戲</li>
     <li>nude_action->四處移動</li>
-    <li>nude_action->四處行動、</li>
+    <li>nude_action->四處行走</li>
     <li>nude_action->展示[PAWN_possessive]「傢伙」</li>
     <li>nude_action->四處漫步</li>
     <li>nude_action->踮起腳尖</li>
     <li>nude_action->四處遊走</li>
-    <li>nude_action->做著自己的事</li>
+    <li>nude_action->四處勘查</li>
     <li>circumstance_phrase->心情平靜</li>
     <li>circumstance_phrase->心中毫無羞愧</li>
     <li>circumstance_phrase->無視眾人的目光</li>
     <li>circumstance_phrase->沒什麼特別的理由</li>
     <li>circumstance_phrase->附近的動物困惑的看著</li>
-    <li>desc_sentence->[PAWN_nameDef]藉由這種方式明顯變得更自信了。</li>
+    <li>desc_sentence->[PAWN_nameDef]明顯起了生理反應。</li>
     <li>desc_sentence->[PAWN_nameDef]被不知哪裡來的水分所覆蓋。</li>
     <li>desc_sentence->[PAWN_nameDef]不由自主的大口喘氣。</li>
-    <li>desc_sentence->[PAWN_nameDef]撫摸著身上的毛髮。</li>
+    <li>desc_sentence->[PAWN_nameDef]正撫弄著一叢灌木。</li>
   </WalkedNaked.rulePack.rulesStrings>
   
   <!-- EN: on fire -->
@@ -547,11 +547,11 @@
     <li>tale_noun->[PAWN_nameDef]著火了</li>
     <li>image->[PAWN_nameFull][circumstance_group]慘遭火吻</li>
     <li>image->[PAWN_nameFull][circumstance_group]被火焰吞噬</li>
-    <li>image->[PAWN_nameFull][circumstance_group]兩膝貴地，雙手抱頭，試圖撲滅身上的火焰</li>
+    <li>image->[PAWN_nameFull][circumstance_group]兩膝跪地，雙手抱頭，試圖撲滅身上的火焰</li>
     <li>image->[PAWN_nameFull][circumstance_group]在地上打滾，試圖撲滅身上的火焰</li>
     <li>circumstance_phrase->在眾目睽睽下</li>
-    <li>circumstance_phrase->幾乎體無完膚地</li>
-    <li>circumstance_phrase->在眾人的目光下</li>
+    <li>circumstance_phrase->幾乎全裸地</li>
+    <li>circumstance_phrase->全神貫注地</li>
     <li>desc_sentence->[PAWN_possessive]體表明顯可見燒焦。</li>
     <li>desc_sentence->[PAWN_possessive]眼神充滿恐慌。</li>
     <li>desc_sentence->[PAWN_possessive]眼神空洞。</li>
@@ -559,9 +559,9 @@
     <li>desc_sentence->火焰就快吞噬到[PAWN_possessive]頭部了。</li>
     <li>desc_sentence->一圈火焰環繞著[PAWN_possessive]臉。</li>
     <li>desc_sentence->[PAWN_pronoun]瘋狂的笑著。</li>
-    <li>desc_sentence->[PAWN_pronoun]似乎救不了自己。</li>
+    <li>desc_sentence->[PAWN_pronoun]似乎逐漸失去自我。</li>
     <li>desc_sentence->一陣煙霧從[PAWN_objective]身上冒出。</li>
-    <li>desc_sentence->[PAWN_pronoun]幾乎被烤熟了。</li>
+    <li>desc_sentence->[PAWN_pronoun]被描繪得宛如一具屍體。</li>
   </WasOnFire.rulePack.rulesStrings>
   
 </LanguageData>

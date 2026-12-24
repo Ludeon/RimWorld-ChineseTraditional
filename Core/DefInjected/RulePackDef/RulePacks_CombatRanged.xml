@@ -45,14 +45,14 @@
     <li>prefix->[INITIATOR_definite]的[WEAPON_label]</li>
     <li>r_logentry->[prefix][injured]了[RECIPIENT_definite]。</li>
     <li>r_logentry->[prefix][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
-    <li>r_logentry->[prefix][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets][adverb_flavortext]。</li>
-    <li>r_logentry->[prefix][adverb_flavortext][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
+    <li>r_logentry->[prefix][strikeAdv][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
+    <li>r_logentry->[prefix][strikeAdv][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
     <li>r_logentry->[prefix][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]並且[damaged_past]了[RECIPIENT_possessive][damaged_targets]。</li>
     <li>r_logentry(recipient_part_destroyed_count==0)->[prefix][damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix][damaged_past]了[RECIPIENT_definite]的[damaged_targets][adverb_flavortext]。</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix][adverb_flavortext][damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix][strikeAdv][damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix][strikeAdv][damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>
     <li>r_logentry->[RECIPIENT_definite]被[INITIATOR_definite][damaged_past]了。</li>
-    <li>r_logentry->[RECIPIENT_definite]被[INITIATOR_definite][adverb_flavortext][damaged_past]了。</li>
+    <li>r_logentry->[RECIPIENT_definite]被[INITIATOR_definite][strikeAdv][damaged_past]了。</li>
     <li>r_logentry->[RECIPIENT_definite]被[damaged_past]了。</li>
     <li>r_logentry(p=0.001)->[RECIPIENT_definite]被捲進爆炸之中。</li>
     <li>r_logentry(p=0.001)->[RECIPIENT_definite]被爆炸所吞噬。</li>
@@ -135,11 +135,9 @@
   <Combat_RangedDamage.rulePack.rulesStrings>
     <li>r_logentry->[INITIATOR_definite]的[projectile][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
     <li>r_logentry->[INITIATOR_definite]的[projectile]把[RECIPIENT_definite]的[destroyed_targets][destroyed_past][destroyed_suffix]。</li>
-    <li>r_logentry->[INITIATOR_definite]的[projectile][expertly][destroyed_past]了[RECIPIENT_definite]的[destroyed_targets]。</li>
     <li>r_logentry(p=2)->[INITIATOR_definite]的[projectile][missed][ORIGINALTARGET_definite]而[destroyed_past][RECIPIENT_definite]的[destroyed_targets]。</li>
     <li>r_logentry(p=2)->[INITIATOR_definite]的[projectile][missed][ORIGINALTARGET_definite]而[destroyed_present][RECIPIENT_definite]的[destroyed_targets]。</li>
     <li>r_logentry->[RECIPIENT_definite]的[destroyed_targets]被[INITIATOR_definite]的[projectile][destroyed_past]。</li>
-    <li>r_logentry->[RECIPIENT_definite]的[destroyed_targets]被[INITIATOR_definite]的[expert][projectile][destroyed_past]。</li>
     <li>r_logentry->[RECIPIENT_definite]的[destroyed_targets]被[INITIATOR_definite]的[projectile][destroyed_past][destroyed_suffix]。</li>
     <li>r_logentry(recipient_part_destroyed_count==0)->[INITIATOR_definite]的[projectile][damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>
     <li>r_logentry(recipient_part_destroyed_count==0,p=2)->[INITIATOR_definite]的[projectile][missed][ORIGINALTARGET_definite]而[damaged_past]了[RECIPIENT_definite]的[damaged_targets]。</li>

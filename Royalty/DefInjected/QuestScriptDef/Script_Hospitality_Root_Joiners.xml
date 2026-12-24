@@ -85,7 +85,7 @@
     <li>goodwillForMood(goodwillRewardForMood==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef][appreciateAppreciates]優質的住所。如果你將[theirHisHer]的平均心情保持在50%以上，你將獲得[asker_faction_name]的友好度。</li>
     <li>goodwillForMood-></li>
     <li>questDescription(askerIsNull==true,lodgersCount==1)->名為[lodgers0_nameFull]的[lodgers0_title]， 希望你在[map_definite]保護[lodgers0_objective][shuttleDelayTicks_duration]。 [allLodgerInfo][threatsInfo1][commonDescEnding]\n\n[joinerEnding]</li>
-    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[lodgers0_nameDef]不久前因[wrongAct]而被通緝。只要[lodgers0_pronoun]在這裡，[enemyFaction_pawnsPlural]會來到[lodgers0_objective]尋求報複。\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[lodgers0_nameDef]不久前因[wrongAct]而被通緝。只要[lodgers0_pronoun]在這裡，[enemyFaction_pawnsPlural]會來到[lodgers0_objective]尋求報復。\n[enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsSingleHuman][enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersSingleHuman][enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==false)-></li>
@@ -178,12 +178,12 @@
     <li>lodgerIndef(asker_factionLeader==True,lodgersCount>=2)->盟友們</li>
     <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1,p=3)->一個[asker_royalTitleInCurrentFaction]</li>
     <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_label]</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個上級貴族</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個中級貴族</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個下級貴族</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->上級貴族們</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->中級貴族們</li>
-    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->下級貴族們</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個皇族</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個貴族</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->一個權貴</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->皇族們</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->貴族們</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->權貴們</li>
   </Hospitality_Joiners.questNameRules.rulesStrings>
   
 </LanguageData>

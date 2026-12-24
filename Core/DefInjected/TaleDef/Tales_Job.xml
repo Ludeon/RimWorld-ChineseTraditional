@@ -216,7 +216,7 @@
     <li>image->[PAWN_nameFull]躺進了休眠艙，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]開啟一具空的休眠艙，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]將自己封印進了休眠艙，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]從透過艙門看著這個他即將告別的世界，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]透過艙門看著這個即將告別的世界，[circumstance_group]</li>
     <li>circumstance_phrase->心中帶著一點緊張</li>
     <li>circumstance_phrase->陷入了沉思</li>
     <li>circumstance_phrase->凝視著遠方</li>
@@ -502,7 +502,7 @@
   -->
   <Prayed.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]正在祈禱</li>
-    <li>tale_noun->[PAWN_nameDef]正向某古神秘力量禱告</li>
+    <li>tale_noun->[PAWN_nameDef]正向某股神秘力量禱告</li>
     <li>image->[PAWN_nameFull]望著遠處，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]閉上眼睛，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]雙手合十，[circumstance_group]</li>
@@ -588,7 +588,7 @@
     <li>desc_sentence->[STRIPPED_nameDef]明顯很激動。</li>
     <li>desc_sentence->[STRIPPED_nameDef]被不知哪裡來的水分所覆蓋。</li>
     <li>desc_sentence->[STRIPPED_nameDef]不由自主的大口喘氣。</li>
-    <li>desc_sentence->[STRIPPED_nameDef]撫摸著身上的毛髮。</li>
+    <li>desc_sentence->[STRIPPED_nameDef]正撫弄著一叢灌木。</li>
     <li>desc_sentence->[STRIPPED_nameDef]的臉上充滿著滿足。</li>
   </Stripped.rulePack.rulesStrings>
   
@@ -617,9 +617,9 @@
   <VisitedGrave.rulePack.rulesStrings>
     <li>tale_noun->[VISITOR_nameDef]前來拜訪[CORPSE_nameDef]的墓</li>
     <li>tale_noun->[VISITOR_nameDef]前來拜訪[CORPSE_nameDef]的墓</li>
-    <li>image->[DIGGER_nameFull]站在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
-    <li>image->[DIGGER_nameFull]坐在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
-    <li>image->[DIGGER_nameFull]靠在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
+    <li>image->[VISITOR_nameFull]站在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
+    <li>image->[VISITOR_nameFull]坐在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
+    <li>image->[VISITOR_nameFull]靠在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
     <li>image->[VISITOR_nameFull]讀著[CORPSE_nameFull]的墳墓上的題字[circumstance_group]</li>
     <li>image->[VISITOR_nameFull]看著[CORPSE_nameFull]的墳墓上的圖畫[circumstance_group]</li>
     <li>circumstance_phrase->表情十分凝重</li>
@@ -629,9 +629,9 @@
     <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
     <li>desc_sentence->遠方，一座[Community]被覆蓋在白雪之中。</li>
     <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[DIGGER_nameDef]身旁。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[DIGGER_nameDef]身旁。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[VISITOR_nameDef]身旁。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著憂愁的神情看著現場。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著憂愁的神情站在[VISITOR_nameDef]身旁。</li>
     <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在現場附近休息。</li>
   </VisitedGrave.rulePack.rulesStrings>
   

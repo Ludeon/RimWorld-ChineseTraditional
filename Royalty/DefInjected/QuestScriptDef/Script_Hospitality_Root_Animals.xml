@@ -61,13 +61,13 @@
     <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsSingleAnimal][enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersSingleAnimal][enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==false)-></li>
-    <li>questDescription(askerIsNull==true,lodgersCount>=2)->一個動物保護組織希望你能夠在[map_definite]照顧[lodgersCount][shuttleDelayTicks_duration][lodgersLabelPlural]。[healthInfo][threatsInfo2][commonDescEnding]</li>
+    <li>questDescription(askerIsNull==true,lodgersCount>=2)->一個動物保護組織希望你能夠在[map_definite]照顧[lodgersCount]隻[lodgersLabelPlural]，為期[shuttleDelayTicks_duration]。[healthInfo][threatsInfo2][commonDescEnding]</li>
     <li>victim->孩子</li>
     <li>victim->女性</li>
     <li>victim->男性</li>
     <li>victim->[PersonJob]</li>
-    <li>victim(generateThreats==true,threatType==Raids)->[enemyFaction_leaderTitle]在[enemyFaction_name]的朋友</li>
-    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n不幸的是，這些[lodgersLabelPlural]與一名[victim]之死有所牽連。現在，來自[enemyFaction_name]的[enemyFaction_pawnsPlural]將會狩獵他們進行複仇儀式。如果你接納[lodgersLabelPlural]，[enemyGroupsParagraph]</li>
+    <li>victim(generateThreats==true,threatType==Raids)->[enemyFaction_name]的[enemyFaction_leaderTitle]的朋友</li>
+    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n不幸的是，這些[lodgersLabelPlural]與一名[victim]之死有所牽連。現在，來自[enemyFaction_name]的[enemyFaction_pawnsPlural]將會狩獵他們進行復仇儀式。如果你接納[lodgersLabelPlural]，[enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsMultiAnimal][enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersMultiAnimal][enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==false)-></li>

@@ -397,7 +397,7 @@
   <!-- EN: Stopping power -->
   <StoppingPower>攔截力</StoppingPower>
   <!-- EN: Hits from this weapon will stagger targets, slowing their movement for several seconds.\n\nTargets with a body size larger than the stopping power will be unaffected. -->
-  <StoppingPowerExplanation>被此武器擊中會使目標站立不穩，降低他們的移動速度幾秒鐘。體型大的目標不受攔截力的影響。</StoppingPowerExplanation>
+  <StoppingPowerExplanation>被此武器擊中會使目標站立不穩，降低他們的移動速度幾秒鐘。\n\n體型大於攔截力的目標不受影響。</StoppingPowerExplanation>
   <!-- EN: Direct hit chance -->
   <DirectHitChance>直接命中率</DirectHitChance>
   <!-- EN: Miss radius -->
@@ -423,9 +423,9 @@
   <!-- EN: Minimum growing skill to sow -->
   <MinGrowingSkillToSow>最低種植等級</MinGrowingSkillToSow>
   <!-- EN: Fertility requirement -->
-  <FertilityRequirement>種植需求</FertilityRequirement>
+  <FertilityRequirement>肥沃度需求</FertilityRequirement>
   <!-- EN: Fertility sensitivity -->
-  <FertilitySensitivity>肥沃度需求</FertilitySensitivity>
+  <FertilitySensitivity>肥沃度敏感度</FertilitySensitivity>
   <!-- EN: Light requirement -->
   <LightRequirement>光線需求</LightRequirement>
   <!-- EN: Attributes -->
@@ -479,7 +479,7 @@
   <!-- EN: Tameness will never decay for animals of very low wildness. -->
   <TamenessWillNotDecay>野性非常低的動物馴服度永不衰減。</TamenessWillNotDecay>
   <!-- EN: Tameness will never decay for animals that can be kept behind fences. -->
-  <TamenessWillNotDecayFenceBlocked>可以被圍欄關起來的動物，訓練度不會衰減。</TamenessWillNotDecayFenceBlocked>
+  <TamenessWillNotDecayFenceBlocked>可以用圍欄圈住的動物，馴服度不會衰減。</TamenessWillNotDecayFenceBlocked>
   <!-- EN: Time -->
   <TimeRecordsCategory>經歷時間</TimeRecordsCategory>
   <!-- EN: Misc -->
@@ -771,7 +771,7 @@
   <!-- EN: Unlimited -->
   <InfiniteDaysWorthOfFoodInfo>食物充足</InfiniteDaysWorthOfFoodInfo>
   <!-- EN: The approximate number of days before at least one person or animal will be out of food. Different species have different diets, so one may run out of food before others. This value is calculated more accurately after the route is chosen.\n\nAffected by:\n  - Current pawn inventory\n  - Carried food type and amount\n  - Caravan members and their diets\n  - Foraging rate\n  - Whether animals can graze\n  - Time until food rots\n  - Hot weather rots food faster -->
-  <DaysWorthOfFoodTooltip>人或動物沒有食物的情況下可支撐的大約天數。不同的物種有不同的飲食，所以有物種可能會先把食物消耗光。選擇路線後，再做好精心準備。\n\n影響因素：\n - 當前的攜帶貨物\n - 攜帶的食物種類、數量\n - 旅隊人員和他們的飲食\n - 覓食效率\n - 動物是否可以放牧\n - 食物腐爛的時間\n - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
+  <DaysWorthOfFoodTooltip>至少有一個人或動物會斷糧的大約天數。不同的物種有不同的飲食，所以有些可能會先把食物消耗光。選定路線後，計算結果會更準確。\n\n影響因素：\n  - 當前的攜帶貨物\n  - 攜帶的食物種類、數量\n  - 旅隊人員和他們的飲食\n  - 覓食效率\n  - 動物是否可以放牧\n  - 食物腐爛的時間\n  - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
   <!-- EN: (only the first waypoint is taken into account) -->
   <DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(只考慮第一個目的地)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
   <!-- EN: Your caravan only has {0} days worth of food and will become hungry quickly. -->
@@ -945,7 +945,7 @@
   
   <!-- Policies -->
   <!-- EN: Available policies -->
-  <AvailablePolicies>允許計畫</AvailablePolicies>
+  <AvailablePolicies>可用計畫</AvailablePolicies>
   <!-- EN: Unnamed -->
   <UnnamedPolicy>未命名</UnnamedPolicy>
   <!-- EN: New... -->
@@ -1241,7 +1241,7 @@
   <!-- EN: {0_labelShort} must be sick or injured. -->
   <AbilityMustBeSickOrInjured>{0_labelShort}必須是生病或受傷的人。</AbilityMustBeSickOrInjured>
   <!-- EN: {0} can only counsel {1}s. -->
-  <AbilityMustBeSameIdeoCounsel>{0}只能審議{1}。</AbilityMustBeSameIdeoCounsel>
+  <AbilityMustBeSameIdeoCounsel>{0}只能輔導{1}。</AbilityMustBeSameIdeoCounsel>
   <!-- EN: {0_labelShort} is already considered guilty. -->
   <AbilityMustBeNotGuilty>{0_labelShort}已被視為有罪。</AbilityMustBeNotGuilty>
   <!-- EN: Must target a human. -->

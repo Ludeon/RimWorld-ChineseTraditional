@@ -130,7 +130,7 @@
   <!-- EN: hemogen -->
   <Hemogen>血原</Hemogen>
   <!-- EN: Hemogen is a biological energy source derived from compounds in human blood. Baseliner humans produce it endogenously and consume it over time in their own internal balance. Some human xenotypes use it as a kind of fuel for specific abilities, while others must consume it to survive at all. -->
-  <HemogenDesc>血原是一種從人類鮮血提取的生物能源。一般人類能藉由內在平衡自然地產生和消耗血原。一些異種人把它作為驅動特定能力的燃料，而有些異種人而且它才能生存。</HemogenDesc>
+  <HemogenDesc>血原是一種從人類血液中的化合物提取的生物能源。一般人類會在體內自行產生並隨時間消耗血原以維持平衡。有些異種人把它當作驅動特定能力的燃料，另一些異種人則必須攝取它才能生存。</HemogenDesc>
   <!-- EN: deathrest capacity -->
   <DeathrestCapacity>絕息容量</DeathrestCapacity>
   <!-- EN: This determines how many deathrest buildings a person can connect to while deathresting. Each deathrest building confers a specific benefit, so it's better to be able to connect to more of them.\n\nDeathrest capacity can be increased using deathrest capacity serums. These serums can be purchased from traders. -->
@@ -330,7 +330,7 @@
   <!-- EN: The genepacks designated to be loaded into this container. -->
   <GenepacksToLoadDesc>指定裝載至此容器的基因包。</GenepacksToLoadDesc> 
   <!-- EN: Unstored genepacks that are not designated to be loaded into this container. -->
-  <GenepacksIgnoredDesc>拿走沒有指定裝載至此容器的基因包。</GenepacksIgnoredDesc> 
+  <GenepacksIgnoredDesc>尚未入庫且未被指定裝載至此容器的基因包。</GenepacksIgnoredDesc> 
   <!-- EN: Genepacks to load -->
   <GenepacksToLoad>要裝載的基因包</GenepacksToLoad> 
   <!-- EN: Genepacks to ignore -->
@@ -633,7 +633,7 @@
   <!-- EN: babies -->
   <Babies>嬰兒</Babies>
   <!-- EN: feral child -->
-  <FeralChild>孤兒</FeralChild>
+  <FeralChild>野生兒童</FeralChild>
   <!-- EN: Wearable by -->
   <WearableBy>可穿在</WearableBy>
 

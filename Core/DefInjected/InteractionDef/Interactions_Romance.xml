@@ -13,7 +13,7 @@
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]提出分手。</li>
     <li>r_logentry->[INITIATOR_nameDef]要求和[RECIPIENT_nameDef]結束這段關係。</li>
     <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]兩人之間已經不可能了。</li>
-    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]不希望彼此再相見。</li>
+    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]兩人最好各自去和別人交往。</li>
   </Breakup.logRulesInitiator.rulesStrings>
   
   <!-- EN: marriage proposal -->
@@ -26,7 +26,7 @@
   <MarriageProposal.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]求婚。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]承諾下半輩子要一起度過。</li>
-    <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]承諾會一輩子照顧[OTHER_objective]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]，[INITIATOR_pronoun]想與[RECIPIENT_objective]共度一生。</li>
   </MarriageProposal.logRulesInitiator.rulesStrings>
   
   <!-- EN: romance attempt -->
@@ -151,7 +151,7 @@
     <li>romantic_noun->太陽</li>
     <li>romantic_noun->家</li>
     <li>romantic_noun->極光</li>
-    <li>romantic_noun->[TreeType]樹</li>
+    <li>romantic_noun->[TreeType]</li>
     <li>romantic_noun->惹人憐愛</li>
     <li>romantic_noun->令人著迷</li>
   </RomanceAttempt.logRulesInitiator.rulesStrings>
