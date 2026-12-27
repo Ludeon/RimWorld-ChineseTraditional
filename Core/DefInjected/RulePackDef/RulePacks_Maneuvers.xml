@@ -52,20 +52,18 @@
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->在皮膚上留下令人怵目驚心的傷口</li>
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->在外殼上留下令人怵目驚心的傷痕</li>
     <li>destroyed_past->咬下</li>
-    <li>destroyed_past->咬下</li>
-    <li>destroyed_past->咬掉</li>
+    <li>destroyed_past->撕下</li>
     <li>destroyed_past->咬掉</li>
     <li>destroyed_present->咬下</li>
-    <li>destroyed_present->咬下</li>
+    <li>destroyed_present->撕下</li>
     <li>destroyed_present->咬掉</li>
-    <li>destroyed_present->咬掉</li>
-    <li>destroyed_suffix->，咬成碎塊</li>
-    <li>destroyed_suffix->，咬成碎屑</li>
-    <li>destroyed_suffix->，咬成好幾塊</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕成碎片</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕成條狀</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕成凌亂的條狀</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，咬得面目全非</li>
+    <li>destroyed_suffix->，咬[to]碎塊</li>
+    <li>destroyed_suffix->，咬[to]碎屑</li>
+    <li>destroyed_suffix->，咬[to]好幾塊</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕[to]碎片</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕[to]條狀</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕[to]凌亂的條狀</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，咬[to]面目全非的一團</li>
   </Maneuver_Bite.rulePack.rulesStrings>
   
   <!-- EN:
@@ -83,7 +81,7 @@
   -->
   <Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
     <li>r_logentry->[INITIATOR_definite]把[TOOL_label]踢進[RECIPIENT_definite]的眼中。</li>
-    <li>r_logentry(p=0.2)->[INITIATOR_definite]將一把[TOOL_label]踢進[RECIPIENT_definite]的眼中。</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_definite]將一捧[TOOL_label]踢進[RECIPIENT_definite]的眼中。</li>
   </Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
   
   <!-- EN:
@@ -158,10 +156,10 @@
     <li>destroyed_present->戳壞</li>
     <li>destroyed_present->戳壞</li>
     <li>destroyed_present->戳壞</li>
-    <li>destroyed_suffix->，碎成好幾塊</li>
-    <li>destroyed_suffix->，碎成碎屑</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，化為一片血霧</li>
-    <li>destroyed_suffix->，碎成碎片</li>
+    <li>destroyed_suffix->，碎[to]好幾塊</li>
+    <li>destroyed_suffix->，碎[to]碎屑</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，化[to]一片血霧</li>
+    <li>destroyed_suffix->，碎[to]碎片</li>
   </Maneuver_Poke.rulePack.rulesStrings>
   
   <!-- EN:
@@ -180,17 +178,15 @@
   <Maneuver_Scratch.rulePack.rulesStrings>
     <li>woundname->傷口</li>
     <li>woundname(p=0.3)->裂縫</li>
-    <li>flavortext_situation(RECIPIENT_flesh!=Mechanoid)->留下鮮血直冒的[woundname]</li>
-    <li>flavortext_situation->留下怵目驚心的[woundname]</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->傷口深可見骨</li>
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->使得內部的機件外露</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->留下了血淋淋的[woundname]</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->成凌亂的條狀</li>
-    <li>destroyed_suffix->成條狀</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->成凌亂的碎塊</li>
-    <li>destroyed_suffix->成碎塊</li>
-    <li>destroyed_suffix->成碎片</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->成一團血肉</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕[to]凌亂的條狀</li>
+    <li>destroyed_suffix->，撕[to]條狀</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，撕[to]凌亂的碎塊</li>
+    <li>destroyed_suffix->，撕[to]碎塊</li>
+    <li>destroyed_suffix->，撕[to]碎片</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，化[to]一團血肉</li>
   </Maneuver_Scratch.rulePack.rulesStrings>
   
   <!-- EN:
@@ -231,14 +227,14 @@
     <li>damaged_present(deflected!=True)->刮中</li>
     <li>damaged_present->刮中</li>
     <li>destroyed_past->撕裂</li>
-    <li>destroyed_past->抓</li>
-    <li>destroyed_past->抓</li>
-    <li>destroyed_past->刮</li>
-    <li>destroyed_past->刮</li>
+    <li>destroyed_past->抓爛</li>
+    <li>destroyed_past->扯下</li>
+    <li>destroyed_past->扯爛</li>
+    <li>destroyed_past->扯斷</li>
     <li>destroyed_present->撕裂</li>
     <li>destroyed_present->扯下</li>
     <li>destroyed_present->扯壞</li>
-    <li>destroyed_present->廢</li>
+    <li>destroyed_present->撕碎</li>
     <li>destroyed_present->撕開</li>
   </Maneuver_Scratch_Damage.rulePack.rulesStrings>
   
@@ -302,8 +298,6 @@
     <li>damaged_present(deflected!=True)->劃中</li>
     <li>woundname->傷口</li>
     <li>woundname(p=0.3)->刀傷</li>
-    <li>flavortext_situation(RECIPIENT_flesh!=Mechanoid)->留下鮮血直冒的[woundname]</li>
-    <li>flavortext_situation->留下怵目驚心的[woundname]</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->傷口深可見骨</li>
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->使得內部的機件外露</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->留下了血淋淋的[woundname]</li>
@@ -336,12 +330,12 @@
   <Maneuver_Smash.rulePack.rulesStrings>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->留下了一大片瘀傷</li>
     <li>flavortext_consequence->使該部位明顯變形</li>
-    <li>flavortext_consequence->讓[RECIPIENT_objective]都變形了</li>
-    <li>flavortext_consequence->把[RECIPIENT_objective]都打歪了</li>
-    <li>destroyed_suffix->成碎塊</li>
-    <li>destroyed_suffix->成碎屑</li>
-    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->成一片血霧</li>
-    <li>destroyed_suffix->成碎片</li>
+    <li>flavortext_consequence->打得[RECIPIENT_objective]失去平衡</li>
+    <li>flavortext_consequence->將[RECIPIENT_objective]打退到一旁</li>
+    <li>destroyed_suffix->，化[to]碎塊</li>
+    <li>destroyed_suffix->，化[to]碎屑</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->，化[to]一片血霧</li>
+    <li>destroyed_suffix->，化[to]碎片</li>
   </Maneuver_Smash.rulePack.rulesStrings>
   
   <!-- EN:
@@ -368,30 +362,26 @@
     <li>destroyed_present->breaking</li>
   -->
   <Maneuver_Smash_Damage.rulePack.rulesStrings>
-    <li>damaged_inf(p=4)->打</li>
     <li>damaged_inf->打</li>
-    <li>damaged_inf->打</li>
+    <li>damaged_inf->砸</li>
     <li>damaged_inf->敲</li>
-    <li>damaged_inf->敲</li>
-    <li>damaged_past(p=4)->打傷</li>
+    <li>damaged_inf->撞</li>
+    <li>damaged_inf->毆</li>
+    <li>damaged_inf->搥</li>
     <li>damaged_past->打傷</li>
+    <li>damaged_past->砸傷</li>
     <li>damaged_past->敲傷</li>
-    <li>damaged_past->敲傷</li>
+    <li>damaged_past->撞傷</li>
+    <li>damaged_past->擊傷</li>
     <li>damaged_past->搥傷</li>
-    <li>damaged_present->打中</li>
-    <li>damaged_present->打中</li>
+    <li>damaged_present->砸中</li>
     <li>damaged_present->敲中</li>
-    <li>damaged_present(deflected!=True)->敲中</li>
-    <li>damaged_present(deflected!=True)->搥中</li>
+    <li>damaged_present(deflected!=True)->打中</li>
     <li>destroyed_past->打碎</li>
     <li>destroyed_past->擊碎</li>
-    <li>destroyed_past->粉碎</li>
-    <li>destroyed_past->敲破</li>
     <li>destroyed_past->打破</li>
     <li>destroyed_present->打碎</li>
     <li>destroyed_present->擊碎</li>
-    <li>destroyed_present->粉碎</li>
-    <li>destroyed_present->敲破</li>
     <li>destroyed_present->打破</li>
   </Maneuver_Smash_Damage.rulePack.rulesStrings>
   

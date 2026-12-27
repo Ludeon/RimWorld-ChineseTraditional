@@ -214,7 +214,7 @@
   <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are no longer in a relationship. -->
   <LetterNoLongerLovers>{PAWN1_labelShort}和{PAWN2_labelShort}分手了。</LetterNoLongerLovers>
   <!-- EN: {PAWN_labelShort} will change {PAWN_possessive} last name back to {PAWN_possessive} birth name. -->
-  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort}會將{PAWN_possessive}姓氏改回原本的姓氏。</LetterNoLongerLovers_BackToBirthName>
+  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort}會將{PAWN_possessive}姓氏改回{PAWN_possessive}原本的姓氏。</LetterNoLongerLovers_BackToBirthName>
   <!-- EN: Breakup -->
   <LetterLabelBreakup>分手</LetterLabelBreakup>
   <!-- EN: Marriage is on! -->
@@ -224,7 +224,7 @@
   <!-- EN: At some point in the coming days or quadrums, they will have their marriage ceremony and invite all the colonists. Consider placing a marriage spot if you want to control where the ceremony occurs. -->
   <LetterAcceptedProposal>在未來幾天或幾季的某時，他們會邀請所有殖民者參加婚禮。如果你想決定婚禮地點，請設置一個結婚點。</LetterAcceptedProposal>
   <!-- EN: {PAWN_label} will change {PAWN_possessive} last name to {1}. -->
-  <LetterAcceptedProposal_NameChange>{PAWN_labelShort}會將{PAWN_possessive}姓氏改成{1}。</LetterAcceptedProposal_NameChange>
+  <LetterAcceptedProposal_NameChange>{PAWN_label}會將{PAWN_possessive}姓氏改成{1}。</LetterAcceptedProposal_NameChange>
   <!-- EN: {INITIATOR_nameFull} is going to be unhappy about this. -->
   <LetterRejectedProposal>{INITIATOR_nameFull}對此感到難以釋懷。</LetterRejectedProposal>
 
@@ -312,7 +312,7 @@
   <!-- EN: Distant resource scanned -->
   <LetterLabelFoundPreciousLump>遠處資源掃描</LetterLabelFoundPreciousLump>
   <!-- EN: Using your long-range mineral scanner, {WORKER_labelShort} has found a lump of {0} some distance away.\n\nUnfortunately, it won't last - others will mine it first in {1} days if we don't.\n\n{2}. -->
-  <LetterFoundPreciousLump>{WORKER_labelShort}透過長程礦物掃描器，{WORKER_labelShort}在不遠處發現到了{0}。\n\n很不幸地，時間不等人，如果我們沒有去開採，其他人會在{1}天後捷足先登。\n\n{2}。</LetterFoundPreciousLump>
+  <LetterFoundPreciousLump>透過長程礦物掃描器，{WORKER_labelShort}在不遠處發現到了{0}。\n\n很不幸地，時間不等人，如果我們沒有去開採，其他人會在{1}天後捷足先登。\n\n{2}。</LetterFoundPreciousLump>
 
   <!-- Ground penetrating scanner -->
   <!-- EN: Scanned underground -->
@@ -426,7 +426,7 @@
   <!-- EN: {PREDATOR_labelShort} hunting {PREY_definite} -->
   <LetterLabelPredatorHuntingColonist>{PREDATOR_labelShort}正在狩獵{PREY_definite}</LetterLabelPredatorHuntingColonist>
   <!-- EN: {PREDATOR} is hunting {PREY_definite} for food! -->
-  <LetterPredatorHuntingColonist>{PREDATOR_labelShort}將{PREY_definite}當成下一頓飯了！</LetterPredatorHuntingColonist>
+  <LetterPredatorHuntingColonist>{PREDATOR}將{PREY_definite}當成下一頓飯了！</LetterPredatorHuntingColonist>
 
   <!-- Disease -->
   <!-- EN: {0} blocked {1} on -->
@@ -456,7 +456,7 @@
   <!-- EN: While talking with the trader {TRADER_nameDef}, {NEGOTIATOR_nameDef} learned of -->
   <QuestDiscoveredFromTrader>在與商人{TRADER_nameDef}交談的時候，{NEGOTIATOR_nameDef}獲悉</QuestDiscoveredFromTrader>
   <!-- EN: To show {RECEIVER_possessive} gratitude for your charity, the beggar {RECEIVER_nameDef} shared a secret with {GIVER_nameDef}.\n\nYou have learned of -->
-  <QuestDiscoveredFromBeggar>為對你的善行表示感激，乞丐{RECEIVER_nameDef}向你分享了一件關於{GIVER_nameDef}的秘密。\n\n你現在獲悉</QuestDiscoveredFromBeggar>
+  <QuestDiscoveredFromBeggar>為了向你的善行表達{RECEIVER_possessive}感激，乞丐{RECEIVER_nameDef}向{GIVER_nameDef}分享了一件秘密。\n\n你現在獲悉</QuestDiscoveredFromBeggar>
   <!-- EN: You have discovered -->
   <QuestDiscoveredFromDebug>你已發現</QuestDiscoveredFromDebug>
 

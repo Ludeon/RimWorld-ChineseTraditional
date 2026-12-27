@@ -81,8 +81,8 @@
     <li>Shape->錐形</li>
     <li>Shape->線形</li>
     <li>Shape->心型</li>
-    <li>Shape->圓形</li>
     <li>Shape->星形</li>
+    <li>Shape->圓形</li>
     <li>Shape->橢圓形</li>
     <li>AdjectiveAny->[AdjectiveBadass]</li>
     <li>AdjectiveAny->[AdjectiveAngsty]</li>
@@ -96,8 +96,8 @@
     <li>PersonalCharacteristic(p=0.15)->體毛</li>
     <li>PersonalCharacteristic(p=0.15)->如廁習慣</li>
     <li>PersonalCharacteristic(p=0.15)->性能力</li>
-    <li>PersonalCharacteristic(p=0.15)->性經驗</li>
     <li>PersonalCharacteristic(p=0.15)->性癖</li>
+    <li>PersonalCharacteristic(p=0.15)->性經驗</li>
   </GlobalUtility.rulePack.rulesStrings>
   
   <!-- EN:
@@ -160,9 +160,9 @@
     <li>TalkTopicLight->和[Animal]戰鬥</li>
     <li>TalkTopicLight->瘋狂的[Animal]</li>
     <li>TalkTopicLight->[Weapon]</li>
-    <li>TalkTopicLight->操作[Weapon]</li>
-    <li>TalkTopicLight->練習[Weapon]</li>
-    <li>TalkTopicLight->保養[Weapon]</li>
+    <li>TalkTopicLight->使用[Weapon]</li>
+    <li>TalkTopicLight->練習使用[Weapon]</li>
+    <li>TalkTopicLight->[TerrainFeature]</li>
     <li>TalkTopicLight->[NaturalObject]</li>
     <li>TalkTopicLight->[TreeType]</li>
     <li>TalkTopicLight->[PersonJob]</li>
@@ -170,9 +170,9 @@
     <li>TalkTopicLight->敵對的[PersonJob]</li>
     <li>TalkTopicLight->[Enemy]</li>
     <li>TalkTopicLight->與[Enemy]作戰</li>
-    <li>TalkTopicLight->服裝</li>
-    <li>TalkTopicLight->服裝穿著</li>
-    <li>TalkTopicLight->服裝製作</li>
+    <li>TalkTopicLight->[Apparel]</li>
+    <li>TalkTopicLight->穿戴[Apparel]</li>
+    <li>TalkTopicLight->製作[Apparel]</li>
     <li>talktopicheavyfile(p=0.15)->性欲</li>
     <li>talktopicheavyfile(p=0.15)->誘惑</li>
     <li>talktopicheavyfile(p=0.15)->動物的性慾</li>

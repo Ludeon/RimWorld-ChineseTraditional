@@ -117,8 +117,8 @@
     <li>cube_style_group(p=2)->[cubeDescSentence]。[cubeExtraSentence]。</li>
     <li>cube_style_group(p=3)->[cubeDescSentence]。</li>
     <li>cube_style_group-></li>
-    <li>cubeDescSentence(p=3)->[cubeLocation]，[aPawn] [worshipsTheCube]</li>
-    <li>cubeDescSentence(p=3)->[cubeLocation]，[pawnsPlural]在[worshippingTheCube]</li>
+    <li>cubeDescSentence(p=3)->[cubeLocation]，[aPawn][worshipsTheCube]</li>
+    <li>cubeDescSentence(p=3)->[cubeLocation]，[pawnsPlural]正[worshippingTheCube]</li>
     <li>cubeDescSentence->[cubeWork]邀請觀看者開始[worshippingTheCube]</li>
     <li>cubeDescSentence->人形[worshippingTheCube]，以這個[cubeWork]為中心包圍它</li>
     <li>cubeWork->藝品</li>
@@ -135,7 +135,7 @@
     <li>aCube->一個可怕立方體</li>
     <li>aCube->一個漆黑立方體</li>
     <li>cubeLocation->接近中央</li>
-    <li>cubeLocation->立方體每一面</li>
+    <li>cubeLocation->在立方體每一面上</li>
     <li>cubeLocation->在多個面中心</li>
     <li>cubeLocation->在主要人形上方</li>
     <li>cubeLocation->在主要人形底部</li>
@@ -155,7 +155,7 @@
     <li>aPawn->一名閃耀世界領袖</li>
     <li>aPawn->一個抽象人形</li>
     <li>aPawn->一名部落薩滿</li>
-    <li>aPawn->一名帶著兜帽的噬血者</li>
+    <li>aPawn->一名戴著兜帽的噬血者</li>
     <li>aPawn->一名中世紀公主</li>
     <li>aPawn->遠方[Community]的首領</li>
     <li>aPawn->一名揮舞[Weapon]的女性</li>
@@ -164,10 +164,10 @@
     <li>pawnsPlural->一群襲擊者</li>
     <li>pawnsPlural->一群部落住民</li>
     <li>pawnsPlural->一支機械族兵群</li>
-    <li>pawnsPlural->一支宇宙海賊</li>
+    <li>pawnsPlural->一幫宇宙海賊</li>
     <li>pawnsPlural->鄉村農民</li>
-    <li>pawnsPlural->一群[AnimalGroup][Animal]</li>
-    <li>pawnsPlural->一群附近[Community]的群眾</li>
+    <li>pawnsPlural->[AnimalGroup][Animal]</li>
+    <li>pawnsPlural->一群來自附近[Community]的人</li>
     <li>pawnsPlural->[Quantity_adjphrase]人</li>
     <li>worshippingTheCube->膜拜立方體</li>
     <li>worshippingTheCube->向立方體鞠躬</li>
@@ -218,7 +218,7 @@
     <li>cubeEmotion->悠然自得</li>
     <li>cubeEmotion->高興</li>
     <li>cubeEmotion->生氣</li>
-    <li>cubeEmotion->不為所動</li>
+    <li>cubeEmotion->漠然</li>
     <li>cubeEmotion->憤怒</li>
     <li>cubeEmotion->著迷</li>
     <li>cubeEmotion->惱火</li>
@@ -285,7 +285,7 @@
     <li>voidDesc->手臂狀的突起物互相擠壓彼此，像是在自殘。</li>
     <li>voidDesc->從表面突出的針狀物似乎像是要射出來，刺穿在它附近移動的人。</li>
     <li>voidDesc->表面旋轉翻滾，從生物紋理轉變成機械般的鋒利刀刃。</li>
-    <li>voidDesc->看似被巨大壓力擠壓成碎片，卻仍然懸掛在一起。</li>
+    <li>voidDesc->看似以巨力將自己撕扯成碎片，卻不知為何仍連在一起。</li>
     <li>voidDesc->手掌狀的附肢等待著，像是準備伸出展開攻擊。</li>
     <li>voidDesc->一對人形似乎用著蜷曲的鋸齒狀手指刺穿凌虐彼此。</li>
     <li>voidDesc->從尖叫臉部的口中冒出一個複雜的形狀。</li>

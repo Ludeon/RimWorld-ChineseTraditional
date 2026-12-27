@@ -7,9 +7,9 @@
     <li>location(atLandmark==false)->The soldiers are hiding out in an ancient structure.</li>
   -->
   <OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
-    <li>questDescription->[discoveryMethod]了一個臭名昭著的傭兵組織的位置。這些遠古士兵來自星球歷史上一個久被遺忘的時代。他們最近從休眠中醒來，正在該地區引發麻煩。\n\n該組織由[LEADER_nameDef]領導，擁有一件獨特的[WEAPON_quality]武器。該團隊包含：\n\n[mercenaryList]\n\n如果你能俘獲或殺死領導者，你就可以獲得這件獨特的武器。\n\n[location]</li>
-    <li>location(atLandmark==true)->士兵們正在藏匿在[landmarkName]的一個遠古建築中。</li>
-    <li>location(atLandmark==false)->士兵們正在藏匿在一個遠古建築中。</li>
+    <li>questDescription->[discoveryMethod]一個臭名昭著的傭兵組織的位置。這些遠古士兵來自星球歷史上一個久被遺忘的時代。他們最近從休眠中醒來，正在該地區引發麻煩。\n\n該組織由[LEADER_nameDef]領導，擁有一件獨特的[WEAPON_quality]武器。該團隊包含：\n\n[mercenaryList]\n\n如果你能俘獲或殺死領導者，你就可以獲得這件獨特的武器。\n\n[location]</li>
+    <li>location(atLandmark==true)->士兵們正藏匿在[landmarkName]的一個遠古建築中。</li>
+    <li>location(atLandmark==false)->士兵們正藏匿在一個遠古建築中。</li>
   </OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->The [ancient] [mercenaries]</li>
@@ -24,9 +24,10 @@
   -->
   <OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
     <li>questName->[ancient][mercenaries]</li>
+    <li>questName->[ancient][mercenaries]</li>
     <li>ancient->遠古的</li>
     <li>ancient->醒來的</li>
-    <li>ancient->低溫冬眠</li>
+    <li>ancient->休眠的</li>
     <li>mercenaries->傭兵</li>
     <li>mercenaries->士兵</li>
     <li>mercenaries->戰士</li>

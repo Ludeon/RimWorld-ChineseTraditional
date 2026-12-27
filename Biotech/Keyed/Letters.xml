@@ -9,7 +9,7 @@
   <!-- EN: Mechlink installed -->
   <LetterLabelMechlinkInstalled>安裝了機絆</LetterLabelMechlinkInstalled>
   <!-- EN: {PAWN_labelShort} has installed a mechlink! {PAWN_pronoun} is now a mechanitor and can create and control mechanoids.\n\nResearch basic mechtech to get started.\n\n(*SectionTitle)Creating mechs:(/SectionTitle) Your mechanitor can create mechs at a production building called a mech gestator.\n\n(*SectionTitle)About bandwidth:(/SectionTitle) Mechanitors can control as many mechs as their total bandwidth allows. Select {PAWN_labelShort} and look at {PAWN_possessive} 'Bandwidth' readout to see how much bandwidth {PAWN_pronoun} is currently using and how much {PAWN_pronoun} has available. Bandwidth can be increased with certain apparel and by building band node buildings.\n\n(*SectionTitle)About control groups:(/SectionTitle) Mechanitors control mechs in groups. Each control group can be set to one of these modes:\n\n- Work\n- Escort\n- Recharge\n- Dormant self-charge\n\nTo learn more about what each mode does, select the work mode icon on one of {PAWN_labelShort}'s control groups and hover over the different work orders. The maximum number of control groups can be increased with apparel and implants.\n\n(*SectionTitle)About threat calling:(/SectionTitle) Mechanitors can signal ancient leader mechs to attack in order to obtain rare items from them. You must do this to improve your mechanitor past certain limits, but beware the danger. -->
-  <LetterMechlinkInstalled>{PAWN_labelShort}安裝了機絆！{PAWN_pronoun}現在是一名御機使，能夠製造和操控機械族。\n\n研究基礎機械科技即可開始。\n\n(*SectionTitle)製造機械族：(/SectionTitle)你的御機使可以在名為機械培養艙的生產建築製造機械族。\n\n(*SectionTitle)關於頻寬：(/SectionTitle)御機使能控制的機械族數量取決於總頻寬。選取{PAWN_labelShort}並查看{PAWN_possessive}「頻寬」讀數，即可知道{PAWN_pronoun}目前使用與剩餘的頻寬。穿戴特定服裝或建造頻道節點可以增加頻寬。\n\n(*SectionTitle)關於操控組：(/SectionTitle)御機使以分組方式控制機械族。每個操控組可以設定為以下其中一種模式：\n\n- 工作\n- 護送\n- 充能\n- 休眠自充\n\n想了解各模式的作用，請選取{PAWN_labelShort}任一操控組上的工作模式圖示，並將游標移到各項指令上。穿戴服裝與安裝植入物可以增加操控組的上限。\n\n(*SectionTitle)關於招引威脅：(/SectionTitle)御機使可以發出信號引遠古機械司令前來進攻，藉此從它們身上取得稀有物品。要讓御機使突破某些限制就必須這麼做，但務必小心其危險。</LetterMechlinkInstalled>
+  <LetterMechlinkInstalled>{PAWN_labelShort}安裝了機絆！{PAWN_pronoun}現在是一名御機使，能夠製造和操控機械族。\n\n研究基礎機械科技即可開始。\n\n(*SectionTitle)製造機械族：(/SectionTitle)你的御機使可以在名為機械培養艙的生產建築製造機械族。\n\n(*SectionTitle)關於頻寬：(/SectionTitle)御機使能控制的機械族數量取決於總頻寬。選取{PAWN_labelShort}並查看{PAWN_possessive}「頻寬」讀數，即可知道{PAWN_pronoun}目前使用的頻寬，以及{PAWN_pronoun}還剩下多少可用。穿戴特定服裝或建造頻道節點可以增加頻寬。\n\n(*SectionTitle)關於操控組：(/SectionTitle)御機使以分組方式控制機械族。每個操控組可以設定為以下其中一種模式：\n\n- 工作\n- 護送\n- 充能\n- 休眠自充\n\n想了解各模式的作用，請選取{PAWN_labelShort}任一操控組上的工作模式圖示，並將游標移到各項指令上。穿戴服裝與安裝植入物可以增加操控組的上限。\n\n(*SectionTitle)關於招引威脅：(/SectionTitle)御機使可以發出信號引遠古機械司令前來進攻，藉此從它們身上取得稀有物品。要讓御機使突破某些限制就必須這麼做，但務必小心其危險。</LetterMechlinkInstalled>
 
   <!-- EN: This happened because of -->
   <MentalStateReason_Gene>因為</MentalStateReason_Gene>
@@ -130,9 +130,9 @@
   <!-- EN: {0_nameDef} is now old enough to do the following work -->
   <BirthdayBiologicalAgeWorkTypes>{0_nameDef} 現在大到能做以下工作</BirthdayBiologicalAgeWorkTypes>
   <!-- EN: Choose 1 skill for {0_nameDef} to increase {0_possessive} passion for -->
-  <BirthdayPickPassion>為{0_nameDef}提升一項技能的熱情</BirthdayPickPassion>
+  <BirthdayPickPassion>為{0_nameDef}選擇一項技能，提升{0_possessive}熱情</BirthdayPickPassion>
   <!-- EN: Choose {1} skills for {0_nameDef} to increase {0_possessive} passion for -->
-  <BirthdayPickPassions>為{0_nameDef}提升{1}項技能的熱情</BirthdayPickPassions>
+  <BirthdayPickPassions>為{0_nameDef}選擇{1}項技能，提升{0_possessive}熱情</BirthdayPickPassions>
   <!-- EN: Choose a trait for {0_nameDef} to gain -->
   <BirthdayPickTrait>為{0_nameDef}選擇一項新特性</BirthdayPickTrait>
   <!-- EN: When this growth moment happened, {0_nameDef} was at growth tier {1}. Children at higher growth tiers get more trait and passion options to choose from, and more passions overall. Satisfying the learning need helps the child gain growth tiers faster. Growth tiers are reset after each growth moment. -->
@@ -187,7 +187,7 @@
   <!-- EN: Instead, {PAWN_pronoun} has fallen into a regeneration coma. -->
   <LetterTextRegenerationComa>取而代之，{PAWN_pronoun}陷入再生昏迷了。</LetterTextRegenerationComa>
   <!-- EN: Due to the neural shock of traumatic deathrest, {PAWN_nameDef} has lost {XPLOSS} XP in {PAWN_possessive} {SKILL} skill. -->
-  <DeathrestLostSkill>由於創傷性絕息造成的神經休克，{PAWN_nameDef}的{SKILL}技能損失了{XPLOSS}點經驗。</DeathrestLostSkill>
+  <DeathrestLostSkill>由於創傷性絕息造成的神經休克，{PAWN_nameDef}在{PAWN_possessive}{SKILL}技能上損失了{XPLOSS}點經驗。</DeathrestLostSkill>
   <!-- EN: Lethal damage taken. -->
   <DeathrestLethalDamage>受到致命傷害。</DeathrestLethalDamage>
 

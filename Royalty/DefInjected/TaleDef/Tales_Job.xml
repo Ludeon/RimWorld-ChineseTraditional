@@ -22,8 +22,8 @@
     <li>image->[ATTENDER_nameFull]隨著節奏而動，[circumstance_group]</li>
     <li>image->[ATTENDER_nameFull]沉浸在音樂中，[circumstance_group]</li>
     <li>circumstance_phrase->同時伴隨著掌聲</li>
-    <li>desc_sentence->[Quantity_adjphrase][PersonJob]在一旁跳起舞來。</li>
-    <li>desc_sentence->[Quantity_adjphrase][Animal]專注地聽。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]在一旁跳起舞來。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]專注地聽。</li>
   </AttendedConcert.rulePack.rulesStrings>
   
   <!-- EN: held concert -->
@@ -40,13 +40,13 @@
   -->
   <HeldConcert.rulePack.rulesStrings>
     <li>tale_noun->[ORGANIZER_nameDef]正在舉辦一場音樂會</li>
-    <li>image->[ORGANIZER_nameFull]正在演奏[ORGANIZER_possessive]招牌曲目，[circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull]正在演奏自己的招牌曲目，[circumstance_group]</li>
     <li>image->[ORGANIZER_nameFull]正在邀請現場觀眾一起演唱</li>
-    <li>image->[ORGANIZER_nameFull]正在演唱一首熱門歌曲</li>
+    <li>image->[ORGANIZER_nameFull]正在演奏一首振奮人心的歌曲</li>
     <li>image->[ORGANIZER_nameFull]正在進行高難度的表演，[circumstance_group]</li>
     <li>circumstance_phrase->帶著強烈的感情</li>
-    <li>desc_sentence->[Quantity_adjphrase][PersonJob]在一旁欣賞。</li>
-    <li>desc_sentence->[Quantity_adjphrase][Animal]在一旁聆聽。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]在一旁欣賞。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在一旁聆聽。</li>
   </HeldConcert.rulePack.rulesStrings>
   
 </LanguageData>

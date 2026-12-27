@@ -20,9 +20,9 @@
   <ReliquaryPilgrims.questContentRules.rulesStrings>
     <li>pilgrimsArrivedLetterLabel->[factionAdj][pilgrimSingularOrPlural]來訪</li>
     <li>pilgrimsArrivedLetterText->[questDescription]</li>
-    <li>delayedRewardLetterText->[pawns0_nameDef]感謝你讓[pawns0_objective][andFollowers]在[venerateDate]朝拜[relic_name]。作為謝禮，[pawns0_nameDef]正利用運輸艙給你送來以下貢品(價值[rewardsMarketValue_money])︰\n\n[rewards]。</li>
-    <li>pilgrimsLeavingMessage->[pilgrimsLabelSingularOrPlural][hasHave]完成對[relic_name]的朝拜並正在離開。</li>
-    <li>pilgrimsLeftMessage->[pilgrimsLabelSingularOrPlural]離開了地圖。</li>
+    <li>delayedRewardLetterText->[pawns0_nameDef]感謝你讓[pawns0_objective][andFollowers]在[venerateDate]朝拜[relic_name]。作為謝禮，[pawns0_nameDef]正利用運輸艙給你送來以下物品(價值[rewardsMarketValue_money])︰\n\n[rewards]。</li>
+    <li>pilgrimsLeavingMessage->[pilgrimsLabelSingularOrPlural][hasHave]完成對[relic_name]的朝拜，[areIs]正在離開。</li>
+    <li>pilgrimsLeftMessage->[pilgrimsLabelSingularOrPlural][hasHave]離開了地圖。</li>
     <li>areIs(pilgrimCount==1)-></li>
     <li>areIs(pilgrimCount>=2)-></li>
     <li>andFollowers(pilgrimCount==1)-></li>
@@ -63,11 +63,11 @@
     <li>visitSingularOrPlural(pilgrimCount>=2)->visit</li>
   -->
   <ReliquaryPilgrims.questDescriptionRules.rulesStrings>
-    <li>questDescription->[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能確保[pronounSingularOrPlural]朝拜遠古聖物時是安全而且受尊重的，[pronounSingularOrPlural]可能會給予你謝禮。</li>
-    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)->[pilgrimsLabelSingularOrPlural]，一名兒童，為朝拜[relic_name]來訪。\n\n如果你能確保[pronounSingularOrPlural]朝拜遠古聖物時是安全而且受尊重的，[pronounSingularOrPlural]可能會給予你謝禮。</li>
-    <li>questDescription(pilgrimCount>=2,childCount==1,priority=1)->一群帶著一名兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能確保[pronounSingularOrPlural]朝拜遠古聖物時是安全而且受尊重的，[pronounSingularOrPlural]可能會給予你謝禮。</li>
-    <li>questDescription(pilgrimCount>=2,childCount>=2,allChildren==false,priority=1)->一群帶著兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能確保[pronounSingularOrPlural]朝拜遠古聖物時是安全而且受尊重的，[pronounSingularOrPlural]可能會給予你謝禮。</li>
-    <li>questDescription(pilgrimCount>=2,allChildren==true,priority=1)->一群身為兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能確保[pronounSingularOrPlural]朝拜遠古聖物時是安全而且受尊重的，[pronounSingularOrPlural]可能會給予你謝禮。</li>
+    <li>questDescription->[pilgrimsLabelSingularOrPlural][hasHave]為朝拜[relic_name]來訪。\n\n如果你能在[pronounSingularOrPlural][visitSingularOrPlural]朝拜遠古聖物時，確保[pronounSingularOrPlural][isAre]安全並受到尊重，[pronounSingularOrPlural]可能會給予你謝禮。</li>
+    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)->[pilgrimsLabelSingularOrPlural]，一名兒童，[hasHave]為朝拜[relic_name]來訪。\n\n如果你能在[pronounSingularOrPlural][visitSingularOrPlural]朝拜遠古聖物時，確保[pronounSingularOrPlural][isAre]安全並受到尊重，[pronounSingularOrPlural]可能會給予你謝禮。</li>
+    <li>questDescription(pilgrimCount>=2,childCount==1,priority=1)->一群帶著一名兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能在[pronounSingularOrPlural][visitSingularOrPlural]朝拜遠古聖物時，確保[pronounSingularOrPlural][isAre]安全並受到尊重，[pronounSingularOrPlural]可能會給予你謝禮。</li>
+    <li>questDescription(pilgrimCount>=2,childCount>=2,allChildren==false,priority=1)->一群帶著兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能在[pronounSingularOrPlural][visitSingularOrPlural]朝拜遠古聖物時，確保[pronounSingularOrPlural][isAre]安全並受到尊重，[pronounSingularOrPlural]可能會給予你謝禮。</li>
+    <li>questDescription(pilgrimCount>=2,allChildren==true,priority=1)->一群身為兒童的[pilgrimsLabelSingularOrPlural]為朝拜[relic_name]來訪。\n\n如果你能在[pronounSingularOrPlural][visitSingularOrPlural]朝拜遠古聖物時，確保[pronounSingularOrPlural][isAre]安全並受到尊重，[pronounSingularOrPlural]可能會給予你謝禮。</li>
     <li>isAre(pilgrimCount==1)-></li>
     <li>isAre(pilgrimCount>=2)-></li>
     <li>pronounSingularOrPlural(pilgrimCount==1)->[pawns0_pronoun]</li>

@@ -93,15 +93,15 @@
     <li>terrain_word->chain</li>
   -->
   <NamerLandmark_Archipelago.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->[narrative_name] 島</li>
+    <li>r_name(p=0.2)->[narrative_name]島</li>
     <li>terrain_word(p=4)->群島</li>
     <li>terrain_word(p=3)->小島</li>
     <li>terrain_word(p=3)->群島</li>
     <li>terrain_word->礁</li>
     <li>terrain_word->岩石</li>
     <li>terrain_word->小島</li>
-    <li>terrain_word->點</li>
-    <li>terrain_word->鏈</li>
+    <li>terrain_word->岬角</li>
+    <li>terrain_word->島鏈</li>
   </NamerLandmark_Archipelago.rulePack.rulesStrings>
   
   <!-- EN:
@@ -110,7 +110,7 @@
   -->
   <NamerLandmark_Atoll.rulePack.rulesStrings>
     <li>terrain_word->環礁</li>
-    <li>terrain_word->圈</li>
+    <li>terrain_word->環形島</li>
   </NamerLandmark_Atoll.rulePack.rulesStrings>
   
   <!-- EN:
@@ -131,7 +131,7 @@
     <li>terrain_word->cove</li>
   -->
   <NamerLandmark_Bay.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->[narrative_name] 灣</li>
+    <li>r_name(p=0.2)->[narrative_name]灣</li>
     <li>terrain_word(p=6)->海灣</li>
     <li>terrain_word->海灣</li>
     <li>terrain_word->海灣</li>
@@ -150,7 +150,7 @@
     <li>r_name(p=0.2)->[NamePerson]的洞穴</li>
     <li>terrain_word(p=2)->洞窟</li>
     <li>terrain_word->隧道</li>
-    <li>terrain_word->洞穴網絡</li>
+    <li>terrain_word->洞穴網路</li>
     <li>terrain_word->洞窟</li>
   </NamerLandmark_Cavern.rulePack.rulesStrings>
   
@@ -198,7 +198,7 @@
     <li>terrain_word->islet</li>
   -->
   <NamerLandmark_CoastalIsland.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->[narrative_name] 島</li>
+    <li>r_name(p=0.2)->[narrative_name]島</li>
     <li>terrain_word(p=4)->島</li>
     <li>terrain_word(p=2)->小島</li>
     <li>terrain_word->小島</li>
@@ -211,7 +211,7 @@
   -->
   <NamerLandmark_Crevasse.rulePack.rulesStrings>
     <li>terrain_word(p=3)->裂縫</li>
-    <li>terrain_word->斷裂</li>
+    <li>terrain_word->裂口</li>
     <li>terrain_word->裂隙</li>
   </NamerLandmark_Crevasse.rulePack.rulesStrings>
   
@@ -226,7 +226,7 @@
     <li>terrain_word->乾湖</li>
     <li>terrain_word->沙湖</li>
     <li>terrain_word->鹽平原</li>
-    <li>terrain_word->貧瘠的湖</li>
+    <li>terrain_word->荒湖</li>
     <li>terrain_word->沙坑</li>
   </NamerLandmark_DryLake.rulePack.rulesStrings>
   
@@ -260,8 +260,8 @@
   -->
   <NamerLandmark_FrozenRuins.rulePack.rulesStrings>
     <li>r_name(p=0.4)->[ruin_adjective][narrative_name]</li>
-    <li>ruin_adjective->廢墟</li>
-    <li>ruin_adjective->冰封</li>
+    <li>ruin_adjective->荒廢的</li>
+    <li>ruin_adjective->冰封的</li>
     <li>terrain_word(p=2)->冰封廢墟</li>
     <li>terrain_word->冰城</li>
     <li>terrain_word->城市</li>
@@ -296,7 +296,7 @@
     <li>terrain_word->port</li>
   -->
   <NamerLandmark_Harbor.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->港口[NamePerson]</li>
+    <li>r_name(p=0.2)->[NamePerson]港</li>
     <li>terrain_word->港口</li>
     <li>terrain_word->港口</li>
   </NamerLandmark_Harbor.rulePack.rulesStrings>
@@ -352,10 +352,10 @@
     <li>fallen->infested</li>
   -->
   <NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->[fallen][townname_wordgen]</li>
-    <li>r_name(p=0.2)->[townname_wordgen]蜂巢</li>
-    <li>fallen->失落</li>
-    <li>fallen->被侵蝕</li>
+    <li>r_name(p=18)->[fallen][townname_wordgen]</li>
+    <li>r_name(p=18)->[townname_wordgen]蟲巢</li>
+    <li>fallen->失落的</li>
+    <li>fallen->受蟲災肆虐的</li>
   </NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
   
   <!-- EN:
@@ -430,7 +430,7 @@
     <li>r_name(p=0.2)->[narrative_name]角</li>
     <li>r_name(p=0.2)->[narrative_name]海角</li>
     <li>terrain_word(p=5)->半島</li>
-    <li>terrain_word(p=2)->點</li>
+    <li>terrain_word(p=2)->岬角</li>
     <li>terrain_word->岬</li>
     <li>terrain_word->海角</li>
     <li>terrain_word->角</li>
@@ -446,7 +446,7 @@
   <NamerLandmark_Plateau.rulePack.rulesStrings>
     <li>terrain_word->高原</li>
     <li>terrain_word->臺地</li>
-    <li>terrain_word->山脈</li>
+    <li>terrain_word->山</li>
     <li>terrain_word->高地</li>
     <li>terrain_word->孤山</li>
   </NamerLandmark_Plateau.rulePack.rulesStrings>
@@ -461,7 +461,7 @@
     <li>terrain_word(p=4)->池塘</li>
     <li>terrain_word->水坑</li>
     <li>terrain_word->水池</li>
-    <li>terrain_word->水洞</li>
+    <li>terrain_word->水窪</li>
   </NamerLandmark_Pond.rulePack.rulesStrings>
   
   <!-- EN:
@@ -476,7 +476,7 @@
   <NamerLandmark_Ruins.rulePack.rulesStrings>
     <li>r_name(p=0.4)->[ruin_adjective][narrative_name]</li>
     <li>r_name(p=0.2)->[NamePerson]的[story_result]</li>
-    <li>ruin_adjective->廢墟</li>
+    <li>ruin_adjective->荒廢的</li>
     <li>ruin_adjective->破舊的</li>
     <li>terrain_word(p=2)->遺跡</li>
     <li>terrain_word->城市</li>
@@ -509,9 +509,9 @@
   <NamerLandmark_TerraformingScar.rulePack.rulesStrings>
     <li>r_name(p=0.3)->[NamePerson]的[terrain_word]</li>
     <li>r_name(p=0.2)->[NamePerson]的[mistake]</li>
-    <li>r_name(p=0.2)->偉大的[terrain_word]</li>
-    <li>r_name(p=0.1)->陰暗的[terrain_word]</li>
-    <li>r_name(p=0.05)->偉大的[terrain_word]</li>
+    <li>r_name(p=0.2)->[large][terrain_word]</li>
+    <li>r_name(p=0.1)->[dread][terrain_word]</li>
+    <li>r_name(p=0.05)->[terrain_word]</li>
     <li>terrain_word(p=3)->痕跡</li>
     <li>terrain_word->裂谷</li>
     <li>terrain_word->裂縫</li>
@@ -526,7 +526,7 @@
     <li>large->宏偉</li>
     <li>dread->恐懼</li>
     <li>dread->嚴峻</li>
-    <li>dread->卑鄙</li>
+    <li>dread->邪惡</li>
     <li>dread->陰暗</li>
   </NamerLandmark_TerraformingScar.rulePack.rulesStrings>
   
@@ -541,7 +541,7 @@
     <li>r_name(p=0.05)->[NamePerson]的毒藥</li>
     <li>r_name(p=0.05)->[NamePerson]的枯萎病</li>
     <li>r_name(p=0.05)->[NamePerson]的垃圾場</li>
-    <li>terrain_word->有毒的湖泊</li>
+    <li>terrain_word->毒水湖</li>
     <li>terrain_word->毒湖</li>
   </NamerLandmark_ToxicLake.rulePack.rulesStrings>
   
@@ -557,13 +557,13 @@
   -->
   <NamerLandmark_Valley.rulePack.rulesStrings>
     <li>terrain_word(p=4)->山谷</li>
+    <li>terrain_word(p=3)->溝壑</li>
     <li>terrain_word(p=3)->峽谷</li>
-    <li>terrain_word(p=3)->峽谷</li>
-    <li>terrain_word->山谷</li>
-    <li>terrain_word->峽谷</li>
-    <li>terrain_word->峽谷</li>
-    <li>terrain_word->峽谷</li>
-    <li>terrain_word->分隔</li>
+    <li>terrain_word->谷地</li>
+    <li>terrain_word->深谷</li>
+    <li>terrain_word->山峽</li>
+    <li>terrain_word->沖溝</li>
+    <li>terrain_word->分水嶺</li>
   </NamerLandmark_Valley.rulePack.rulesStrings>
   
   <!-- EN:

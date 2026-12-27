@@ -79,7 +79,7 @@
     <li>subject->複雜裁縫</li>
     <li>subject_story->為都市世界的城市居民量身訂製了耐磨服裝</li>
     <li>subject_story->會透過縫紉和給部落裡的孩子們講故事作消閒活動</li>
-    <li>subject_story->學會製作劇團盛大演出時所穿的服裝</li>
+    <li>subject_story->學會製作[ANYPAWN_possessive]劇團盛大演出時所穿的服裝</li>
     <li>subject_gerund->製作各種衣物</li>
   </ComplexClothing.generalRules.rulesStrings>
   
@@ -99,7 +99,7 @@
     <li>subject_story->在木匠大師的指導下學習木雕</li>
     <li>subject_story->獨自建造了一座小木屋小鎮</li>
     <li>subject_story->建立了一間工廠，向路過的商隊銷售優質家具</li>
-    <li>subject_gerund->建築各種家具</li>
+    <li>subject_gerund->製作各種家具</li>
   </ComplexFurniture.generalRules.rulesStrings>
   
   <!-- EN: devilstrand -->
@@ -114,10 +114,10 @@
     <li>subject_gerund->cultivating devilstrand</li>
   -->
   <Devilstrand.generalRules.rulesStrings>
-    <li>subject->培育魔鬼菇</li>
+    <li>subject->魔鬼菇培育</li>
     <li>subject_story->使用魔鬼菇作為天然防火帶</li>
     <li>subject_story->建立了輕易培養魔鬼菇的技術</li>
-    <li>subject_story->迷上了蘑菇並自稱為蘑菇王國的公主</li>
+    <li>subject_story->迷上了蘑菇，並自稱為[ANYPAWN_possessive]蘑菇王國的公主</li>
     <li>subject_gerund->培育魔鬼菇</li>
   </Devilstrand.generalRules.rulesStrings>
   
@@ -135,7 +135,7 @@
     <li>subject_gerund->producing drugs</li>
   -->
   <DrugProduction.generalRules.rulesStrings>
-    <li>subject->生產藥物</li>
+    <li>subject->藥物生產</li>
     <li>subject->藥物合成</li>
     <li>subject_story->在人口稠密的太空邊緣的小行星實驗室工作</li>
     <li>subject_story->學會如何用回收的化學物質製作藥物，導致在監獄裡度過了多年</li>
@@ -156,7 +156,7 @@
     <li>subject_gerund->synthesizing go-juice</li>
   -->
   <GoJuiceProduction.generalRules.rulesStrings>
-    <li>subject->生產能量果飲</li>
+    <li>subject->能量果飲生產</li>
     <li>subject_story->因在團體運動比賽中服用能量果飲而被開除</li>
     <li>subject_story->發現能量果飲大大提高了礦場和伐木場的生產力</li>
     <li>subject_story->出任務時口袋裡一定帶著能量果飲或強力血清</li>
@@ -234,9 +234,9 @@
     <li>subject_gerund->making pemmican</li>
   -->
   <Pemmican.generalRules.rulesStrings>
-    <li>subject->生產乾肉餅</li>
+    <li>subject->乾肉餅生產</li>
     <li>subject_story->在前往行星的尖塔的漫長朝聖過程中掌握了肉餅製作技術</li>
-    <li>subject_story->當一艘客輪在玻璃世界墜毀時，僅靠乾肉餅倖存下來</li>
+    <li>subject_story->在一艘客輪墜毀於玻璃世界後，僅靠乾肉餅倖存下來</li>
     <li>subject_story->向野生部落傳授乾肉餅的製作方法</li>
     <li>subject_gerund->製作乾肉餅</li>
   </Pemmican.generalRules.rulesStrings>
@@ -253,7 +253,7 @@
     <li>subject_gerund->synthesizing penoxycyline</li>
   -->
   <PenoxycylineProduction.generalRules.rulesStrings>
-    <li>subject->生產盤諾沙林</li>
+    <li>subject->盤諾沙林生產</li>
     <li>subject_story->向聯合星球發表有關預防性藥物的演講</li>
     <li>subject_story->因出售「沒有任何作用」的藥物而被當作江湖庸醫趕出黎明瀑布</li>
     <li>subject_story->謹慎地處方盤諾沙林防止瘧疾爆發蔓延</li>
@@ -273,8 +273,8 @@
   -->
   <PlateArmor.generalRules.rulesStrings>
     <li>subject->板甲</li>
-    <li>subject_story->即使政府把[ANYPAWN_possessive]小屋包圍起來，也還能在廢品堆中打造一件板甲</li>
-    <li>subject_story->成為了人稱的綠色鐵匠，他打造的木板甲上面都長滿苔蘚</li>
+    <li>subject_story->在政府包圍[ANYPAWN_possessive]小屋時，用廢品堆打造出一件板甲</li>
+    <li>subject_story->被人稱為綠色鐵匠，打造的木板甲上面都長滿苔蘚</li>
     <li>subject_story->在都市世界中成立了第一個板甲工匠工會</li>
     <li>subject_gerund->打造板甲</li>
   </PlateArmor.generalRules.rulesStrings>
@@ -291,7 +291,7 @@
     <li>subject_gerund->refining psychite</li>
   -->
   <PsychiteRefining.generalRules.rulesStrings>
-    <li>subject->生產迷幻藥物</li>
+    <li>subject->迷幻藥物生產</li>
     <li>subject_story->利用[ANYPAWN_possessive]大學工作掩護[ANYPAWN_possessive]販毒生意</li>
     <li>subject_story->創辦了一個社團，將低劑量的薄片混合到食物中</li>
     <li>subject_story->為Y他命在附近的都市世界合法化而開展活動</li>
@@ -313,7 +313,7 @@
     <li>subject->迷幻草</li>
     <li>subject_story->在邪教世界中加入了一個不長久的迷幻草社團</li>
     <li>subject_story->試著用迷幻草來幫助受創傷的士兵</li>
-    <li>subject_story->當[ANYPAWN_pronoun]掌握權力後，將迷幻草在橫跨多個核心世界的大規模生產合法化</li>
+    <li>subject_story->讓迷幻草得以在多個核心世界合法量產，畢竟當時[ANYPAWN_pronoun]大權在握</li>
     <li>subject_gerund->沖泡百樂茶</li>
   </PsychoidBrewing.generalRules.rulesStrings>
   
@@ -331,7 +331,7 @@
   -->
   <RecurveBow.generalRules.rulesStrings>
     <li>subject->弓箭</li>
-    <li>subject->製箭</li>
+    <li>subject->製弓</li>
     <li>subject_story->花了四天追蹤一隻狂亂的爆炸艾洛普，然後用一支箭殺死了牠</li>
     <li>subject_story->定居在紫杉木林附近，為了獲取完美的造弓材料</li>
     <li>subject_story->將殖民地的孩子培養成獵人兼採集者，每個人都是弓箭大師</li>
@@ -351,7 +351,7 @@
   <Smithing.generalRules.rulesStrings>
     <li>subject->鍛造</li>
     <li>subject_story->定居在中世紀的小村莊並掌握了簡單的金屬工藝</li>
-    <li>subject_story->在閃光世界為文藝再復興公會建造了鐵匠鋪</li>
+    <li>subject_story->在閃耀世界為文藝再復興公會建造了鐵匠鋪</li>
     <li>subject_gerund->鍛造</li>
   </Smithing.generalRules.rulesStrings>
   
@@ -407,7 +407,7 @@
     <li>subject_gerund->synthesizing wake-up</li>
   -->
   <WakeUpProduction.generalRules.rulesStrings>
-    <li>subject->生產醒神劑</li>
+    <li>subject->醒神劑生產</li>
     <li>subject_story->試圖透過醒神劑來克服咖啡因成癮</li>
     <li>subject_story->透過謹慎處方定時的醒神劑治療嗜睡症和夢遊症患者</li>
     <li>subject_story->將一群人遷移到小行星的黑暗面後利用醒神劑來維持他們的生物節律</li>

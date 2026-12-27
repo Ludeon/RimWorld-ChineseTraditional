@@ -443,9 +443,9 @@
   <!-- EN: Unnatural healing -->
   <LetterUnnaturalHealingLabel>不自然治癒</LetterUnnaturalHealingLabel>
   <!-- EN: {CASTER_nameDef} has finished {CASTER_possessive} psychic healing on {PAWN_nameDef}. -->
-  <LetterUnnaturalHealing>{CASTER_nameDef}對{PAWN_nameDef}完成了心靈治癒。</LetterUnnaturalHealing>
+  <LetterUnnaturalHealing>{CASTER_nameDef}對{PAWN_nameDef}完成了{CASTER_possessive}心靈治癒。</LetterUnnaturalHealing>
   <!-- EN: However, something went terribly wrong.\n\n{PAWN_nameDef}'s arm split open as a violent growth emerged from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a fleshy tentacle! -->
-  <LetterUnnaturalHealingTentacle>但卻出了大錯。\n\n{PAWN_nameDef}的手臂因為身體猛烈地生長而裂開。{PAWN_possessive}手臂被肉質的觸手取而代之！</LetterUnnaturalHealingTentacle>
+  <LetterUnnaturalHealingTentacle>但卻出了大錯。\n\n{PAWN_nameDef}的手臂因為{PAWN_possessive}身體猛烈地生長而裂開。{PAWN_possessive}手臂被肉質的觸手取而代之！</LetterUnnaturalHealingTentacle>
   
   <!-- Transmutation ability -->
   <!-- EN: {PAWN_nameDef} has transmuted {ORIGINAL} into {TRANSMUTED}. -->
@@ -777,7 +777,7 @@
   <!-- EN: The psychic flows destabilize and the twisted machinery screams. The swirling void flickers. {PAWN_nameDef} feels it shuddering and collapsing into itself.\n\nThe metallic cavern begins to twist, reshaping like the chamber of a massive heart. Before {PAWN_nameDef} has a chance to scream, {PAWN_pronoun} blinks out of existence.\n\n{PAWN_nameDef} has rejected the void.\n\n{PAWN_possessive} story continues... -->
   <DisruptTheLinkCredits>心靈流向變得不穩，扭曲的機械發出尖叫。轉動的虛空發出閃爍。{PAWN_nameDef}感覺它正在顫抖，並自我塌縮。\n\n金屬洞穴開始扭曲，像巨大的心室一樣重塑。{PAWN_nameDef}還沒來得及尖叫，{PAWN_pronoun}眨眼間就消失了。\n\n{PAWN_nameDef}拒絕了虛空。\n\n{PAWN_possessive}故事繼續...</DisruptTheLinkCredits>
   <!-- EN: {PAWN_nameDef} steps into the void and the black ocean floods into {PAWN_objective}, overwhelming every sense, suffusing every thought in {PAWN_possessive} mind.\n\nThe void node has been refocused away from the world, towards one single person. The void structures scream, then blink out of existence.\n\n{PAWN_nameDef} has embraced the void.\n\n{PAWN_possessive} story continues... -->
-  <EmbraceTheVoidCredits>{PAWN_nameDef}踏入虛空，黑色海洋湧入{PAWN_objective}，充斥著{PAWN_possessive}身體的每個細胞和{PAWN_possessive}每個想法。\n\n虛空節點從整個世界，重新聚焦到一個人身上。虛空結構發出尖叫，然後眨眼間消失。\n\n{PAWN_nameDef}擁抱了虛空。\n\n{PAWN_possessive}故事繼續...</EmbraceTheVoidCredits>
+  <EmbraceTheVoidCredits>{PAWN_nameDef}踏入虛空，黑色海洋湧入{PAWN_objective}，淹沒了每一種感官，充斥著{PAWN_possessive}每個想法。\n\n虛空節點從整個世界，重新聚焦到一個人身上。虛空結構發出尖叫，然後眨眼間消失。\n\n{PAWN_nameDef}擁抱了虛空。\n\n{PAWN_possessive}故事繼續...</EmbraceTheVoidCredits>
   <!-- EN: {PAWN_nameDef} has finished activating {STRUCTURE_definite} -->
   <StructureActivatedMessage>{PAWN_nameDef}完成了啟動{STRUCTURE_definite}</StructureActivatedMessage>
   <!-- EN: Structures activated -->

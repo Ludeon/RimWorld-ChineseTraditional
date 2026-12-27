@@ -169,10 +169,10 @@
   <ArtDescription_Statue.rulePack.rulesStrings>
     <li>r_statue_description->這個雕像[statueDepicts][SUBJECT_nameFull][statueSubjectDesc]。[statueFaceDesc][style_group_statue]</li>
     <li>r_statue_description->一個[statueAdj]雕像展示著[SUBJECT_nameFull][statueSubjectDesc]。[statueFaceDesc][style_group_statue]</li>
-    <li>r_statue_description->一個被[carvedAdverb][carvedVerb]出來的[SUBJECT_nameFull]的雕像。它[statueDepicts][SUBJECT_indefinite][statueSubjectDesc]。[statueFaceDesc][style_group_statue]</li>
+    <li>r_statue_description->一座[carvedAdverb][carvedVerb]的[SUBJECT_nameFull]雕像。它[statueDepicts][SUBJECT_indefinite][statueSubjectDesc]。[statueFaceDesc][style_group_statue]</li>
     <li>r_statue_description->一個雕像展示著[SUBJECT_nameFull][statueSubjectDesc]。[statueFaceDesc][style_group_statue]</li>
-    <li>r_statue_description->一個[SUBJECT_nameFull]的[statueAdj]雕像。[statueFaceDesc][style_group_statue]</li>
-    <li>statueSubjectDesc->挺立並雙手持著一個[prop]</li>
+    <li>r_statue_description->一座[statueAdj][SUBJECT_nameFull]雕像。[statueFaceDesc][style_group_statue]</li>
+    <li>statueSubjectDesc->挺立並雙手持著[prop]</li>
     <li>statueSubjectDesc->昂首挺胸，高傲地凝視遠方</li>
     <li>statueSubjectDesc->向天空舉拳</li>
     <li>statueSubjectDesc->向上伸手，似乎試圖抓住什麼</li>
@@ -222,8 +222,8 @@
     <li>maybeInsult(p=3)-></li>
     <li>statueFaceDesc(p=2)->雕像的臉上掛著[facialLook]的表情。</li>
     <li>statueFaceDesc(p=2)->在[SUBJECT_indefinite]的臉上可以看到[facialLook]的表情。</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite]看起來感到[facialLook]。</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite]的臉上[depicts][facialLook]。</li>
+    <li>statueFaceDesc->[SUBJECT_indefinite]露出[facialLook]的神情。</li>
+    <li>statueFaceDesc->[SUBJECT_indefinite]臉上的神情[depicts][facialLook]。</li>
     <li>statueFaceDesc->[SUBJECT_indefinite]有著睿智而深思熟慮的面容。</li>
     <li>statueFaceDesc->[SUBJECT_indefinite]大聲喊叫，嘴巴張開，發出無聲的尖叫。</li>
     <li>statueFaceDesc->[SUBJECT_indefinite]悲傷地望著遠方。</li>
@@ -233,10 +233,10 @@
     <li>statueFaceDesc->雕像[facialFeature]。</li>
     <li>statueFaceDesc->值得注意的是，這座雕像[facialFeature]。</li>
     <li>facialLook->真摯的快樂</li>
-    <li>facialLook->純粹的可怕</li>
+    <li>facialLook->純粹的恐懼</li>
     <li>facialLook->純粹的狂喜</li>
     <li>facialLook->純粹的極樂</li>
-    <li>facialLook->尷尬而嚇到</li>
+    <li>facialLook->震驚與尷尬</li>
     <li>facialLook->愉悅</li>
     <li>facialLook->難以言喻的悲傷</li>
     <li>facialLook->深思</li>
@@ -252,30 +252,30 @@
     <li>facialFeature->的臉因痛苦而扭曲</li>
     <li>facialFeature->的眼睛似乎在閃爍</li>
     <li>facialFeature->的雙目閉起，帶給人安詳的感覺</li>
-    <li>facialFeature->臉上鼓起泡腮</li>
-    <li>facialFeature->瞪直雙眼，翹起嘴角像要罵人</li>
+    <li>facialFeature->鼓著臉頰，像在吹氣</li>
+    <li>facialFeature->有著豆子般的小眼睛和齜牙咧嘴的嘴唇</li>
     <li>style_group_statue->[artextra_clause_statue]。[style_clause]。</li>
     <li>style_group_statue->[style_clause]。[artextra_clause_statue]。</li>
     <li>style_group_statue->[style_clause]。</li>
     <li>style_group_statue->[artextra_clause_statue]。</li>
     <li>style_group_statue-></li>
     <li>artextra_clause_statue->雕像底座的邊緣圍著[subimageplural]</li>
-    <li>artextra_clause_statue->刻在主角皮膚上的是[subimageplural]</li>
+    <li>artextra_clause_statue->刻在人物皮膚上的是[subimageplural]</li>
     <li>artextra_clause_statue->雕像周圍還有幾個較小的雕刻。這些雕刻像[subimagesingle]</li>
     <li>artextra_clause_statue->雕像的腿被[subimageplural]遮住</li>
-    <li>artextra_clause_statue->[carvedVerb]在雕像的臉上是[subimageany]</li>
+    <li>artextra_clause_statue->雕像的臉上[carvedVerb]了[subimageany]</li>
     <li>artextra_clause_statue->[SUBJECT_indefinite]佇立在[Community]中間</li>
     <li>artextra_clause_statue->雕像的底座似乎是個[TerrainFeature]</li>
     <li>artextra_clause_statue->[SUBJECT_indefinite]像是從[TerrainFeature]中升起</li>
     <li>artextra_clause_statue->一個小小的[Character][side_position_statue]</li>
-    <li>artextra_clause_statue->一個[pawn_adj][Character][side_position_statue]</li>
+    <li>artextra_clause_statue->一個[pawn_adj]的[Character][side_position_statue]</li>
     <li>artextra_clause_statue->[Quantity_adjphrase]個[Character][side_position_statue]</li>
-    <li>artextra_clause_statue->[Quantity_adjphrase]個[pawn_adj][Character][side_position_statue]</li>
-    <li>artextra_clause_statue->一個[Animal]雕刻[side_position_statue]</li>
+    <li>artextra_clause_statue->[Quantity_adjphrase]個[pawn_adj]的[Character][side_position_statue]</li>
+    <li>artextra_clause_statue->一隻[Animal]的雕刻[side_position_statue]</li>
     <li>artextra_clause_statue->從遠處看，雕像的[composition]結構呈現出[subimageany]的樣貌</li>
     <li>artextra_clause_statue->雕像單手抱著[Animal]</li>
-    <li>artextra_clause_statue->雕像抱著[Quantity_adjphrase][pawn_adj][Character]</li>
-    <li>artextra_clause_statue->[SUBJECT_indefinite]的[statueBodyPart]打開了。從中可以看到[subimageplural]</li>
+    <li>artextra_clause_statue->雕像抱著[Quantity_adjphrase]個[pawn_adj]的[Character]</li>
+    <li>artextra_clause_statue->[SUBJECT_indefinite]的[statueBodyPart]裂開了。從中可以看到[subimageplural]</li>
     <li>carvedAdverb->小心翼翼地</li>
     <li>carvedAdverb->快速地</li>
     <li>carvedAdverb->粗略地</li>
@@ -284,7 +284,7 @@
     <li>carvedVerb->雕刻</li>
     <li>carvedVerb->雕塑</li>
     <li>carvedVerb->鑿出</li>
-    <li>statueAdj->栩栩如生的</li>
+    <li>statueAdj->比真人還大的</li>
     <li>statueAdj->高聳的</li>
     <li>statueAdj->華麗的</li>
     <li>statueAdj->巨大的</li>
@@ -299,16 +299,16 @@
     <li>statueAdj->暴露的</li>
     <li>statueAdj->簡陋的</li>
     <li>statueAdj->挑逗性的</li>
-    <li>statueAdj->挑釁性的</li>
+    <li>statueAdj->撩人的</li>
     <li>statueAdj->暗示性的</li>
     <li>statueAdj->怪誕的</li>
     <li>statueAdj->可怕的</li>
     <li>statueAdj->雄偉的</li>
     <li>statueDepicts->刻著</li>
-    <li>statueDepicts->表示</li>
-    <li>statueDepicts->描述</li>
+    <li>statueDepicts->呈現</li>
+    <li>statueDepicts->描繪</li>
     <li>side_position_statue->在底座上</li>
-    <li>side_position_statue->在底座上在[SUBJECT_indefinite]旁邊</li>
+    <li>side_position_statue->在[SUBJECT_indefinite]旁邊的底座上</li>
     <li>side_position_statue->在[SUBJECT_indefinite]的腳下</li>
     <li>side_position_statue->在[SUBJECT_indefinite]的雙手中</li>
     <li>side_position_statue->在[SUBJECT_indefinite]的頭頂上</li>
@@ -409,14 +409,16 @@
   <NamerStatue.rulePack.rulesStrings>
     <li>r_statue_name(p=4)->[SUBJECT_nameFull]</li>
     <li>r_statue_name->[SUBJECT_indefinite]的雕像</li>
-    <li>r_statue_name->[SUBJECT_indefinite]的化身</li>
-    <li>r_statue_name->[statueIdea]之化身</li>
+    <li>r_statue_name->[SUBJECT_indefinite]習作</li>
+    <li>r_statue_name->[statueIdea]之習作</li>
     <li>r_statue_name->[statueAdj][SUBJECT_indefinite]</li>
+    <li>r_statue_name->[SUBJECT_indefinite]，[statueAdj]人物</li>
+    <li>r_statue_name->[statueAdj][subjectNoun]</li>
     <li>r_statue_name->[statueAdj][subjectNoun]</li>
     <li>r_statue_name->[statueIdea]之型</li>
     <li>r_statue_name->[statueIdea]與[subjectNoun]</li>
     <li>r_statue_name->[SUBJECT_indefinite]的[subjectNoun]</li>
-    <li>r_statue_name->[SUBJECT_indefinite]，[subjectNoun]人</li>
+    <li>r_statue_name->[SUBJECT_indefinite]，[subjectNoun]</li>
     <li>r_statue_name->[subjectNoun]</li>
     <li>r_statue_name->[statueIdea]的[subjectNoun]</li>
     <li>r_statue_name->[SUBJECT_indefinite]與[talktopicheavyfile]</li>
@@ -462,7 +464,7 @@
     <li>statueIdea(p=3)->[ConceptBadass]</li>
     <li>statueIdea(p=3)->[ConceptAngsty]</li>
     <li>statueIdea(p=3)->[ConceptAngsty]</li>
-    <li>statueIdea->氣力</li>
+    <li>statueIdea->力量</li>
     <li>statueIdea->智慧</li>
     <li>statueIdea->狡詐</li>
     <li>statueIdea->英勇行為</li>

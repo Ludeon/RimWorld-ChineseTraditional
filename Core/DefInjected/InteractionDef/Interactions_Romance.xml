@@ -26,7 +26,7 @@
   <MarriageProposal.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]求婚。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]承諾下半輩子要一起度過。</li>
-    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]，[INITIATOR_pronoun]想與[RECIPIENT_objective]共度一生。</li>
+    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]，[INITIATOR_pronoun]想和[RECIPIENT_objective]共度[INITIATOR_possessive]一生。</li>
   </MarriageProposal.logRulesInitiator.rulesStrings>
   
   <!-- EN: romance attempt -->
@@ -94,39 +94,39 @@
     <li>romantic_noun(p=2)->[NaturalObject]</li>
   -->
   <RomanceAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameIndef][wooed]。</li>
-    <li>wooed->試圖[wootactic]吸引[RECIPIENT_nameDef]的注意</li>
-    <li>wooed->[wootactic]來吸引[RECIPIENT_nameDef]的目光</li>
-    <li>wooed->[wootactic]來勾引[RECIPIENT_nameDef]</li>
-    <li>wooed->[wootactic]和[RECIPIENT_nameDef]調情</li>
-    <li>wooed->試圖勾引[RECIPIENT_nameDef]</li>
-    <li>wooed->向[RECIPIENT_nameDef]調情</li>
-    <li>wooed->試著追求[RECIPIENT_nameDef]</li>
-    <li>wooed->試著博得[RECIPIENT_nameDef]的好感</li>
-    <li>wooed->試著討[RECIPIENT_nameDef]的歡心</li>
-    <li>wootactic(p=4)->[complimenting][OTHER_possessive][PersonalCharacteristic]</li>
+    <li>r_logentry->[INITIATOR_nameDef][wooed][RECIPIENT_nameDef]，方式是[wootactic]。</li>
+    <li>wooed->試圖挑逗</li>
+    <li>wooed->挑逗</li>
+    <li>wooed->試圖吸引</li>
+    <li>wooed->試圖打動</li>
+    <li>wooed->試圖追求</li>
+    <li>wooed->追求</li>
+    <li>wooed->熱烈追求</li>
+    <li>wooed->迷住</li>
+    <li>wooed->討好</li>
+    <li>wootactic(p=4)->[complimenting][RECIPIENT_possessive][PersonalCharacteristic]</li>
     <li>wootactic->說一個關於[TalkTopicAny]的故事</li>
     <li>wootactic->說一個關於[TalkTopicAny]的傳說</li>
     <li>wootactic->說一個關於[TalkTopicAny]的笑話</li>
     <li>wootactic->發表關於[TalkTopicAny]的看法</li>
     <li>wootactic(p=2)->[boasting][INITIATOR_possessive][PersonalCharacteristic]</li>
-    <li>wootactic->將[OTHER_objective]比為[romantic_adj]的[romantic_noun]</li>
-    <li>wootactic->將[OTHER_objective]比做[romantic_adj]的[romantic_noun]</li>
+    <li>wootactic->將[RECIPIENT_objective]比作[romantic_adj]的[romantic_noun]</li>
+    <li>wootactic->將[RECIPIENT_objective]形容為[romantic_adj]的[romantic_noun]</li>
     <li>boasting->吹噓</li>
     <li>boasting->吹噓</li>
     <li>boasting->提到</li>
-    <li>boasting->提到</li>
+    <li>boasting->誇大</li>
     <li>boasting->強調</li>
     <li>boasting->強調</li>
     <li>complimenting(p=3)->讚美</li>
     <li>complimenting->讚美</li>
-    <li>complimenting->巧妙的讚美</li>
-    <li>complimenting->巧妙的讚美</li>
+    <li>complimenting->讚賞</li>
+    <li>complimenting->稱許</li>
     <li>complimenting->誇獎</li>
-    <li>complimenting->誇獎</li>
+    <li>complimenting(p=2)->開玩笑地取笑</li>
+    <li>complimenting->調侃</li>
     <li>complimenting->稱讚</li>
-    <li>complimenting->稱讚</li>
-    <li>complimenting->笑嘻嘻的稱讚</li>
+    <li>complimenting->淘氣地質疑</li>
     <li>complimenting->開玩笑的稱讚</li>
     <li>romantic_adj->美麗</li>
     <li>romantic_adj->閃耀</li>
@@ -134,15 +134,15 @@
     <li>romantic_adj->神聖</li>
     <li>romantic_adj->珍貴</li>
     <li>romantic_adj->閃亮</li>
-    <li>romantic_adj->純潔</li>
+    <li>romantic_adj->令人屏息</li>
     <li>romantic_adj->迷人</li>
     <li>romantic_adj->令人目眩神迷</li>
     <li>romantic_adj->精緻</li>
     <li>romantic_adj->完美</li>
-    <li>romantic_adj->楚楚動人</li>
+    <li>romantic_adj->華麗</li>
     <li>romantic_adj->美妙</li>
     <li>romantic_adj->可愛</li>
-    <li>romantic_adj->夢幻般</li>
+    <li>romantic_adj(p=3)->[AdjectiveBadass]</li>
     <li>romantic_noun->花朵</li>
     <li>romantic_noun->春天</li>
     <li>romantic_noun->河流</li>
@@ -152,8 +152,8 @@
     <li>romantic_noun->家</li>
     <li>romantic_noun->極光</li>
     <li>romantic_noun->[TreeType]</li>
-    <li>romantic_noun->惹人憐愛</li>
-    <li>romantic_noun->令人著迷</li>
+    <li>romantic_noun(p=2)->[TerrainFeature]</li>
+    <li>romantic_noun(p=2)->[NaturalObject]</li>
   </RomanceAttempt.logRulesInitiator.rulesStrings>
   
 </LanguageData>

@@ -55,9 +55,9 @@
   -->
   <BondedWithAnimal.rulePack.rulesStrings>
     <li>tale_noun->[HUMAN_nameDef]和[ANIMAL_nameDef]成為了夥伴</li>
-    <li>image->[HUMAN_nameFull][circumstance_group]和[ANIMAL_nameDef]成為了夥伴</li>
+    <li>image->[HUMAN_nameFull][circumstance_group]和[ANIMAL_nameFull]成為了夥伴</li>
     <li>image->[HUMAN_nameFull][circumstance_group]與[ANIMAL_nameFull]建立起了深厚的關係</li>
-    <li>image->[HUMAN_nameFull][circumstance_group]發現他有多愛[ANIMAL_nameFull]</li>
+    <li>image->[HUMAN_nameFull][circumstance_group]發現[HUMAN_possessive]真愛就是[ANIMAL_nameFull]</li>
     <li>circumstance_phrase->在其他動物的關注下</li>
     <li>circumstance_phrase->在凝視[ANIMAL_nameDef]的雙眼的時候</li>
     <li>circumstance_phrase->心滿意足地</li>
@@ -88,14 +88,14 @@
   <Breakup.rulePack.rulesStrings>
     <li>tale_noun->[DUMPER_nameDef]和[REJECTED_nameDef]的分手</li>
     <li>image->[DUMPER_nameFull][circumstance_group]讓[REJECTED_nameFull]坐下，開始一段不愉快的談話</li>
-    <li>image->[DUMPER_nameFull][circumstance_group]站得離[REJECTED_nameFull]遠遠的</li>
+    <li>image->[DUMPER_nameFull][circumstance_group]站得離[REJECTED_nameFull]很遠</li>
     <li>image->[DUMPER_nameFull][circumstance_group]把[REJECTED_nameFull]趕下床</li>
     <li>image->[DUMPER_nameFull][circumstance_group]將[REJECTED_nameFull]從擁抱中推開</li>
     <li>circumstance_phrase->傷心欲絕地</li>
     <li>circumstance_phrase->在他人尷尬的目光中</li>
-    <li>circumstance_phrase->面色凝重地</li>
+    <li>circumstance_phrase->在他人的注視下</li>
     <li>desc_sentence->[REJECTED_nameDef]不禁啜泣。</li>
-    <li>desc_sentence->[REJECTED_nameDef]笑著哭了。</li>
+    <li>desc_sentence->[REJECTED_nameDef]一邊冷笑一邊哭泣。</li>
     <li>desc_sentence->[REJECTED_nameDef]的表情因為過於震驚而麻木了。</li>
     <li>desc_sentence->[DUMPER_nameDef]不適合[REJECTED_nameDef]。</li>
     <li>desc_sentence->[REJECTED_nameDef]倒在地上激動得顫抖。</li>
@@ -123,9 +123,9 @@
   <Marriage.rulePack.rulesStrings>
     <li>tale_noun->[SPOUSE1_nameDef]和[SPOUSE2_nameDef]的婚姻</li>
     <li>image->[SPOUSE1_nameFull]和[SPOUSE2_nameFull][circumstance_group]結為夫妻</li>
-    <li>image->[circumstance_group]，[SPOUSE1_nameFull]誓言將和[SPOUSE2_nameFull]互相扶持不離不棄</li>
-    <li>image->[circumstance_group]，[SPOUSE1_nameFull]和[SPOUSE2_nameFull]並肩齊行</li>
-    <li>image->[circumstance_group][SPOUSE1_nameFull]執著[SPOUSE2_nameFull]的手走過婚禮會場</li>
+    <li>image->[SPOUSE1_nameFull][circumstance_group]說出[SPOUSE1_possessive]結婚誓言，誓言將和[SPOUSE2_nameFull]互相扶持不離不棄</li>
+    <li>image->[SPOUSE1_nameFull]和[SPOUSE2_nameFull][circumstance_group]並肩齊行</li>
+    <li>image->[SPOUSE1_nameFull][circumstance_group]執著[SPOUSE2_nameFull]的手走過婚禮會場</li>
     <li>circumstance_phrase->在一場隆重的婚禮中</li>
     <li>circumstance_phrase->帶著燦爛的笑容</li>
     <li>circumstance_phrase->在眾人的祝福中</li>

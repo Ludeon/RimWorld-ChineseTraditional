@@ -192,7 +192,7 @@
   <Namer_Novel.rulePack.rulesStrings>
     <li>title(p=3)->[titleNaked]</li>
     <li>title->[ANYPAWN_nameIndef]的[titleNaked]</li>
-    <li>title->[Character]的[story]</li>
+    <li>title->[Character]之[story]</li>
     <li>title->[Character]的[objectAny]</li>
     <li>title->[Character][linkagePlace][place]</li>
     <li>title->[adjective][Character]</li>
@@ -207,11 +207,11 @@
     <li>linkage->的</li>
     <li>linkage->及</li>
     <li>linkage->之</li>
-    <li>linkage->與沒有</li>
+    <li>linkage->不帶</li>
     <li>linkage->與</li>
     <li>linkagePlace->在</li>
     <li>linkagePlace->處於</li>
-    <li>linkagePlace->一遊</li>
+    <li>linkagePlace->漫遊</li>
     <li>linkagePlace->到了</li>
     <li>adjective->[AdjectiveAny]</li>
     <li>place(p=25)->[TerrainFeature]</li>
@@ -519,8 +519,8 @@
     <li>title->[randAdjective][subject_primary]</li>
     <li>title->[randAdjective][subject_primary]Vol.[volNumeral]</li>
     <li>title->[maybe_authored_title]</li>
-    <li>title(has_subject_secondary==true)->[subject_primary]在[subject_secondary]部分的[studiesStart]</li>
-    <li>title->在[lifeEvent]後對[subject_primary]的[studiesStart]</li>
+    <li>title(has_subject_secondary==true)->[subject_secondary]領域的[subject_primary][studiesStart]</li>
+    <li>title->[lifeEvent]後的[subject_primary][studiesStart]</li>
     <li>title->[subject_primary]的[studiesStart]︰[anecdotes]</li>
     <li>title->[subject_primary]的[studiesStart]︰[randAdjective][discussionNoun]</li>
     <li>title->[randAdjective][subject_primary][referenceType]</li>
@@ -592,13 +592,13 @@
     <li>maybe_authored_title->[author_gen]</li>
     <li>author_gen->[ANYPAWN_nameIndef]的研究</li>
     <li>author_gen->[ANYPAWN_nameIndef]的筆記</li>
-    <li>author_gen->[ANYPAWN_nameIndef]的論文</li>
+    <li>author_gen->[ANYPAWN_nameIndef]的講座</li>
     <li>maybe_authored_title(length_subject_primary[less_than]20,p=2)->[authored_title_gen]</li>
     <li>maybe_authored_title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[authored_title_gen_two]</li>
     <li>authored_title_gen->[ANYPAWN_nameIndef]的[subject_primary]指南</li>
     <li>authored_title_gen->[ANYPAWN_nameIndef]的[subject_primary]簡介</li>
-    <li>authored_title_gen_two->[ANYPAWN_nameIndef]對[subjectsTuple]的指南</li>
-    <li>authored_title_gen_two->[ANYPAWN_nameIndef]對[subjectsTuple]的簡介</li>
+    <li>authored_title_gen_two->[ANYPAWN_nameIndef]的[subjectsTuple]指南</li>
+    <li>authored_title_gen_two->[ANYPAWN_nameIndef]的[subjectsTuple]簡介</li>
     <li>subjectsTuple(has_subject_secondary==true,p=2)->[subject_primary]與[subject_secondary]</li>
     <li>subjectsTuple(has_subject_secondary==true)->[subject_secondary]與[randTheme]</li>
     <li>subjectsTuple->[subject_primary]與[randTheme]</li>
@@ -626,7 +626,7 @@
     <li>randTheme->民間傳說</li>
     <li>randTheme->科幻小說</li>
     <li>randTheme->生存秘訣</li>
-    <li>randTheme->邊緣</li>
+    <li>randTheme->邊緣世界</li>
     <li>randTheme->自噬</li>
     <li>randTheme->信仰</li>
     <li>randTheme->權利</li>
@@ -791,7 +791,7 @@
     <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[titleAuthoredTwoSubjects]</li>
     <li>titleBasic(p=6)->[randAdjective][subject_primary]</li>
     <li>titleBasic(p=6)->[randNoun]與[subject_primary]</li>
-    <li>titleBasic->[subject_primary]帶來的教訓</li>
+    <li>titleBasic->[subject_primary]課程</li>
     <li>titleBasic->關於[subject_primary]的反思</li>
     <li>titleBasic->[subject_primary]指南</li>
     <li>titleBasic->[subject_primary]概論</li>
@@ -810,7 +810,7 @@
     <li>titleBasic->發掘[subject_primary]</li>
     <li>titleBasic->專業秘笈︰[subject_primary]</li>
     <li>titleBasic->了解[subject_primary]</li>
-    <li>titleBasic->與[subject_primary]一起的旅途</li>
+    <li>titleBasic->[subject_primary]之旅</li>
     <li>titleBasic->[subject_primary]的方法</li>
     <li>titleBasic->[subject_primary]的見聞</li>
     <li>titleBasic->解析[subject_primary]</li>
@@ -842,39 +842,39 @@
     <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]的回憶錄</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]論[subject_primary]</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]指南</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的簡介</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]探索的[subject_primary]</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的展望</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]簡介</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]探索[subject_primary]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的見解</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]使用手冊</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的看法</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]手記</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的分析</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]對[subject_primary]的方法</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]在[subject_primary]的發現</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]之道</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]在[subject_primary]方面的發現</li>
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]靈感集</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]的研究</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]的調查</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]的研究</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]研究</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]調查</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]的[subject_primary]研究</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]論[subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]指南</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的簡介</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]探索的[subjectsTuple]</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的展望</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]簡介</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]探索[subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的見解</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]使用手冊</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的看法</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]記</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的分析</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]對[subjectsTuple]的方法</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]在[subjectsTuple]的發現</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]之道</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]在[subjectsTuple]方面的發現</li>
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]靈感集</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]的研究</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]的調查</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]的研究</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]研究</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]調查</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef]的[subjectsTuple]研究</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]的引言</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]的精華</li>
     <li>titleBasicTwoSubjects->融合[subjectsTuple]</li>
-    <li>titleBasicTwoSubjects->[subjectsTuple]帶來的教訓</li>
+    <li>titleBasicTwoSubjects->[subjectsTuple]課程</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]的反思</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]指南</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]概論</li>
@@ -893,7 +893,7 @@
     <li>titleBasicTwoSubjects->發掘[subjectsTuple]</li>
     <li>titleBasicTwoSubjects->專業秘笈︰[subjectsTuple]</li>
     <li>titleBasicTwoSubjects->了解[subjectsTuple]</li>
-    <li>titleBasicTwoSubjects->與[subjectsTuple]一起的旅途</li>
+    <li>titleBasicTwoSubjects->[subjectsTuple]之旅</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]的方法</li>
     <li>titleBasicTwoSubjects->[subjectsTuple]的見聞</li>
     <li>titleBasicTwoSubjects->解析[subjectsTuple]</li>
@@ -929,7 +929,7 @@
     <li>randAdjective->有趣的</li>
     <li>randTheme->知識</li>
     <li>randTheme->自我成長</li>
-    <li>randTheme->充分了解</li>
+    <li>randTheme->理解</li>
   </Namer_TextBook.rulePack.rulesStrings>
   
 </LanguageData>

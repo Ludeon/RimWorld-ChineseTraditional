@@ -6,7 +6,7 @@
   <!-- EN: Mental state: Tantrum -->
   <BedroomTantrum.baseInspectLine>心理狀態：發脾氣</BedroomTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to smash things in [PAWN_possessive] room. -->
-  <BedroomTantrum.beginLetter>{0}正在大發脾氣。\n\n{PAWN_pronoun}打算破壞{PAWN_possessive}房間裡的東西。</BedroomTantrum.beginLetter>
+  <BedroomTantrum.beginLetter>{0}正在大發脾氣。\n\n[PAWN_pronoun]打算破壞[PAWN_possessive]房間裡的東西。</BedroomTantrum.beginLetter>
   <BedroomTantrum.beginLetterLabel>發脾氣</BedroomTantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <BedroomTantrum.recoveryMessage>{0}不再發脾氣了。</BedroomTantrum.recoveryMessage>
@@ -16,7 +16,7 @@
   <!-- EN: Mental state: Berserk -->
   <Berserk.baseInspectLine>心理狀態：狂暴</Berserk.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
-  <Berserk.beginLetter>{0}陷入狂暴了。\n\n{PAWN_pronoun}會攻擊{PAWN_pronoun}見到的任何人。</Berserk.beginLetter>
+  <Berserk.beginLetter>{0}陷入狂暴了。\n\n[PAWN_pronoun]會攻擊[PAWN_pronoun]見到的任何人。</Berserk.beginLetter>
   <Berserk.beginLetterLabel>狂暴</Berserk.beginLetterLabel>
   <!-- EN: {0}'s berserk rage has come to an end. -->
   <Berserk.recoveryMessage>{0}的狂暴狀態結束了。</Berserk.recoveryMessage>
@@ -26,7 +26,7 @@
   <!-- EN: Mental state: Berserk -->
   <BerserkPermanent.baseInspectLine>心理狀態：狂暴</BerserkPermanent.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
-  <BerserkPermanent.beginLetter>{0}陷入狂暴了。\n\n{PAWN_pronoun}會攻擊{PAWN_pronoun}見到的任何人。</BerserkPermanent.beginLetter>
+  <BerserkPermanent.beginLetter>{0}陷入狂暴了。\n\n[PAWN_pronoun]會攻擊[PAWN_pronoun]見到的任何人。</BerserkPermanent.beginLetter>
   <!-- EN: {0}'s berserk rage has come to an end. -->
   <BerserkPermanent.recoveryMessage>{0}的狂暴狀態結束了。</BerserkPermanent.recoveryMessage>
   
@@ -56,7 +56,7 @@
   <!-- EN: Mental state: Corpse obsession -->
   <CorpseObsession.baseInspectLine>心理狀態：戀屍</CorpseObsession.baseInspectLine>
   <!-- EN: {0} has broken inside and become obsessed with corpses.\n\n[PAWN_pronoun] is going to find a corpse and present it for all to see. -->
-  <CorpseObsession.beginLetter>{0}的精神崩潰，迷戀上了屍體。\n\n{PAWN_pronoun}正在找一具屍體並放置在顯眼的地方。</CorpseObsession.beginLetter>
+  <CorpseObsession.beginLetter>{0}的精神崩潰，迷戀上了屍體。\n\n[PAWN_pronoun]正在找一具屍體並放置在顯眼的地方。</CorpseObsession.beginLetter>
   <CorpseObsession.beginLetterLabel>戀屍</CorpseObsession.beginLetterLabel>
   <!-- EN: {0} is no longer having a corpse obsession. -->
   <CorpseObsession.recoveryMessage>{0}不再迷戀屍體了。</CorpseObsession.recoveryMessage>
@@ -66,7 +66,7 @@
   <!-- EN: Mental state: Fire starting spree -->
   <FireStartingSpree.baseInspectLine>心理狀態：縱火為樂</FireStartingSpree.baseInspectLine>
   <!-- EN: {0} is on a fire starting spree.\n\n[PAWN_pronoun] will wander around for a while, randomly starting fires. -->
-  <FireStartingSpree.beginLetter>{0}打算縱火為樂。\n\n{PAWN_pronoun}會先徘徊一段時間，然後隨機引發火災。</FireStartingSpree.beginLetter>
+  <FireStartingSpree.beginLetter>{0}打算縱火為樂。\n\n[PAWN_pronoun]會先徘徊一段時間，然後隨機引發火災。</FireStartingSpree.beginLetter>
   <FireStartingSpree.beginLetterLabel>縱火</FireStartingSpree.beginLetterLabel>
   <!-- EN: {0} is no longer on a fire starting spree. -->
   <FireStartingSpree.recoveryMessage>{0}不再縱火為樂了。</FireStartingSpree.recoveryMessage>
@@ -76,7 +76,7 @@
   <!-- EN: Mental state: Given up and leaving -->
   <GiveUpExit.baseInspectLine>心理狀態：萬念俱灰</GiveUpExit.baseInspectLine>
   <!-- EN: {0} has given up on this community.\n\n[PAWN_pronoun] has decided to leave and pursue a better life elsewhere. You can try to arrest [PAWN_objective] as [PAWN_pronoun] leaves. Otherwise, you may still see [PAWN_objective] again some day. -->
-  <GiveUpExit.beginLetter>{0}放棄了這裡的人事物。\n\n{PAWN_pronoun}打算離開，在其他地方尋求更好的生活。你可以試著在[PAWN_pronoun]離開前逮捕[PAWN_objective]。就算離開了，日後你還是有可能再次見到[PAWN_objective]。</GiveUpExit.beginLetter>
+  <GiveUpExit.beginLetter>{0}放棄了這裡的人事物。\n\n[PAWN_pronoun]打算離開，在其他地方尋求更好的生活。你可以試著在[PAWN_pronoun]離開前逮捕[PAWN_objective]。就算離開了，日後你還是有可能再次見到[PAWN_objective]。</GiveUpExit.beginLetter>
   <!-- EN: gave up -->
   <GiveUpExit.beginLetterLabel>萬念俱灰</GiveUpExit.beginLetterLabel>
   <!-- EN: {0} has had a change of heart and is coming back to the colony. -->
@@ -87,7 +87,7 @@
   <!-- EN: Mental state: Insulting spree -->
   <InsultingSpree.baseInspectLine>心理狀態：羞辱洩忿</InsultingSpree.baseInspectLine>
   <!-- EN: {0} is on an insulting spree.\n\n[PAWN_pronoun] will wander around, randomly insulting others. -->
-  <InsultingSpree.beginLetter>{0}正打算羞辱洩忿。\n\n{PAWN_pronoun}會四處徘徊，隨機羞辱附近的人。</InsultingSpree.beginLetter>
+  <InsultingSpree.beginLetter>{0}正打算羞辱洩忿。\n\n[PAWN_pronoun]會四處徘徊，隨機羞辱附近的人。</InsultingSpree.beginLetter>
   <InsultingSpree.beginLetterLabel>羞辱洩忿</InsultingSpree.beginLetterLabel>
   <!-- EN: {0} is no longer on an insulting spree. -->
   <InsultingSpree.recoveryMessage>{0}不再羞辱洩忿了。</InsultingSpree.recoveryMessage>
@@ -108,7 +108,7 @@
   <!-- EN: Mental state: Murderous rage -->
   <MurderousRage.baseInspectLine>心理狀態：殺人狂</MurderousRage.baseInspectLine>
   <!-- EN: {0} has flown into a murderous rage.\n\n[PAWN_pronoun] has decided to kill {1}. -->
-  <MurderousRage.beginLetter>{0}陷入殺人狂狀態。\n\n{PAWN_pronoun}決定殺死{1}。</MurderousRage.beginLetter>
+  <MurderousRage.beginLetter>{0}陷入殺人狂狀態。\n\n[PAWN_pronoun]決定殺死{1}。</MurderousRage.beginLetter>
   <MurderousRage.beginLetterLabel>殺人狂</MurderousRage.beginLetterLabel>
   <!-- EN: {0} is no longer in a murderous rage. -->
   <MurderousRage.recoveryMessage>{0}冷靜下來了。</MurderousRage.recoveryMessage>
@@ -118,7 +118,7 @@
   <!-- EN: Mental state: Sadistic rage -->
   <SadisticRage.baseInspectLine>心理狀態：虐待狂</SadisticRage.baseInspectLine>
   <!-- EN: {0} has flown into a sadistic rage.\n\n[PAWN_pronoun] is going to vent [PAWN_possessive] anger on the prisoners. -->
-  <SadisticRage.beginLetter>{0}陷入虐待狂狀態。\n\n{PAWN_pronoun}要將{PAWN_possessive}怒火發洩在俘虜身上。</SadisticRage.beginLetter>
+  <SadisticRage.beginLetter>{0}陷入虐待狂狀態。\n\n[PAWN_pronoun]要將[PAWN_possessive]怒火發洩在俘虜身上。</SadisticRage.beginLetter>
   <SadisticRage.beginLetterLabel>虐待狂</SadisticRage.beginLetterLabel>
   <!-- EN: {0} is no longer in a sadistic rage. -->
   <SadisticRage.recoveryMessage>{0}冷靜下來了。</SadisticRage.recoveryMessage>
@@ -128,7 +128,7 @@
   <!-- EN: Mental state: Slaughterer -->
   <Slaughterer.baseInspectLine>心理狀態：屠宰動物</Slaughterer.baseInspectLine>
   <!-- EN: {0} has had a mental breakdown and is going to vent [PAWN_possessive] anger on your animals. -->
-  <Slaughterer.beginLetter>{0}精神崩潰了，{PAWN_pronoun}要將{PAWN_possessive}怒火發洩在動物身上。</Slaughterer.beginLetter>
+  <Slaughterer.beginLetter>{0}精神崩潰了，要將[PAWN_possessive]怒火發洩在動物身上。</Slaughterer.beginLetter>
   <Slaughterer.beginLetterLabel>屠宰動物</Slaughterer.beginLetterLabel>
   <!-- EN: {0} is no longer slaughtering random animals. -->
   <Slaughterer.recoveryMessage>{0}不再屠宰動物了。</Slaughterer.recoveryMessage>
@@ -138,7 +138,7 @@
   <!-- EN: Mental state: Tantrum -->
   <Tantrum.baseInspectLine>心理狀態：發脾氣</Tantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures. -->
-  <Tantrum.beginLetter>{0}正在大發脾氣。\n\n{PAWN_pronoun}會隨機破壞家具、物品、建築。</Tantrum.beginLetter>
+  <Tantrum.beginLetter>{0}正在大發脾氣。\n\n[PAWN_pronoun]會隨機破壞家具、物品、建築。</Tantrum.beginLetter>
   <Tantrum.beginLetterLabel>發脾氣</Tantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <Tantrum.recoveryMessage>{0}不再發脾氣了。</Tantrum.recoveryMessage>
@@ -148,7 +148,7 @@
   <!-- EN: Mental state: Insulting spree against {0} -->
   <TargetedInsultingSpree.baseInspectLine>心理狀態：羞辱{0}洩忿</TargetedInsultingSpree.baseInspectLine>
   <!-- EN: {0} has fixated [PAWN_possessive] rage on {1}.\n\n[PAWN_pronoun] will follow {1} around, hurling insults. -->
-  <TargetedInsultingSpree.beginLetter>{0}要羞辱{1}以發洩{PAWN_possessive}情緒。\n\n{PAWN_pronoun}會跟著{1}並不停地羞辱。</TargetedInsultingSpree.beginLetter>
+  <TargetedInsultingSpree.beginLetter>{0}要羞辱{1}以發洩[PAWN_possessive]情緒。\n\n[PAWN_pronoun]會跟著{1}並不停地羞辱。</TargetedInsultingSpree.beginLetter>
   <TargetedInsultingSpree.beginLetterLabel>羞辱洩忿</TargetedInsultingSpree.beginLetterLabel>
   <TargetedInsultingSpree.recoveryMessage>{0}不再羞辱洩忿了。</TargetedInsultingSpree.recoveryMessage>
   
@@ -157,7 +157,7 @@
   <!-- EN: Mental state: Tantrum -->
   <TargetedTantrum.baseInspectLine>心理狀態：發脾氣</TargetedTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to destroy {1}. -->
-  <TargetedTantrum.beginLetter>{0}正在大發脾氣。\n\n{PAWN_pronoun}打算破壞{1}。</TargetedTantrum.beginLetter>
+  <TargetedTantrum.beginLetter>{0}正在大發脾氣。\n\n[PAWN_pronoun]打算破壞{1}。</TargetedTantrum.beginLetter>
   <TargetedTantrum.beginLetterLabel>發脾氣</TargetedTantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <TargetedTantrum.recoveryMessage>{0}不再發脾氣了。</TargetedTantrum.recoveryMessage>
@@ -167,7 +167,7 @@
   <!-- EN: Mental state: Hiding in room -->
   <Wander_OwnRoom.baseInspectLine>心理狀態：閉門不出</Wander_OwnRoom.baseInspectLine>
   <!-- EN: {0} is hiding in [PAWN_possessive] room. -->
-  <Wander_OwnRoom.beginLetter>{0}正躲進{PAWN_possessive}房間。</Wander_OwnRoom.beginLetter>
+  <Wander_OwnRoom.beginLetter>{0}正躲進[PAWN_possessive]房間。</Wander_OwnRoom.beginLetter>
   <!-- EN: hide in room -->
   <Wander_OwnRoom.beginLetterLabel>閉門不出</Wander_OwnRoom.beginLetterLabel>
   <!-- EN: {0} is no longer hiding in [PAWN_possessive] room. -->

@@ -28,28 +28,28 @@
     <li>tamed->whispered a story about [TalkTopicAny] to</li>
   -->
   <AnimalChat.logRulesInitiator.rulesStrings>
-    <li>r_logentry(p=5)->[INITIATOR_nameDef][tamed]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]坐在[RECIPIENT_nameDef]身邊並自言自語著關於[TalkTopicAny]的故事。</li>
-    <li>r_logentry->[INITIATOR_nameDef]一邊低語著關於[TalkTopicAny]的故事以拉進與[RECIPIENT_nameDef]的距離。</li>
-    <li>r_logentry->[INITIATOR_nameDef]來到了[RECIPIENT_nameDef]身邊，嘴裡述說著關於[TalkTopicAny]的故事。</li>
-    <li>tamed->向[RECIPIENT_nameDef]發出溫和的叫聲</li>
-    <li>tamed->向[RECIPIENT_nameDef]展現友好、謹慎的態度</li>
-    <li>tamed->向[RECIPIENT_nameDef]發出溫柔的噓聲</li>
-    <li>tamed->向[RECIPIENT_nameDef]發出愉悅的彈舌音</li>
-    <li>tamed->一邊輕柔的比手畫腳一邊接近[RECIPIENT_nameDef]</li>
-    <li>tamed->緩慢的接近[RECIPIENT_nameDef]</li>
-    <li>tamed->溫柔的撫摸了[RECIPIENT_nameDef]</li>
-    <li>tamed->安撫並激勵了[RECIPIENT_nameDef]</li>
-    <li>tamed->配合著[RECIPIENT_nameDef]的呼吸</li>
-    <li>tamed->壓低姿態接近[RECIPIENT_nameDef]</li>
-    <li>tamed->對[RECIPIENT_nameDef]展現無畏和包容</li>
-    <li>tamed->假裝沒注意到[RECIPIENT_nameDef]</li>
-    <li>tamed->對著[RECIPIENT_nameDef]輕輕地哼了一首歌</li>
-    <li>tamed->對著[RECIPIENT_nameDef]哼唱一曲由來已久的搖籃曲</li>
-    <li>tamed->堅定而溫柔的撫摸了[RECIPIENT_nameDef]</li>
-    <li>tamed->向[RECIPIENT_nameDef]展現了放鬆的態度</li>
-    <li>tamed->耐心的坐在[RECIPIENT_nameDef]身邊</li>
-    <li>tamed->向[RECIPIENT_nameDef]述說了一則關於[TalkTopicAny]的故事</li>
+    <li>r_logentry(p=5)->[INITIATOR_nameDef][tamed][RECIPIENT_nameDef]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]坐在[RECIPIENT_nameDef]身邊，對[INITIATOR_objective]自己說著關於[TalkTopicAny]的故事。</li>
+    <li>r_logentry->[INITIATOR_nameDef]一邊對[INITIATOR_objective]自己低語著關於[TalkTopicAny]的故事，一邊接近[RECIPIENT_nameDef]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]來到了[RECIPIENT_nameDef]身邊，嘴裡對[INITIATOR_objective]自己述說著關於[TalkTopicAny]的故事。</li>
+    <li>tamed->發出溫和的聲音安撫</li>
+    <li>tamed->以緩慢友善的手勢親近</li>
+    <li>tamed->發出噓聲安撫</li>
+    <li>tamed->愉悅地彈舌逗弄</li>
+    <li>tamed->輕柔地比著手勢並接近</li>
+    <li>tamed->緩慢地接近</li>
+    <li>tamed->溫柔地撫摸</li>
+    <li>tamed->安撫並鼓勵</li>
+    <li>tamed->調整呼吸配合</li>
+    <li>tamed->壓低姿態接近</li>
+    <li>tamed->不帶恐懼與怒氣地面對</li>
+    <li>tamed->假裝沒注意到</li>
+    <li>tamed->輕輕哼了一首歌給</li>
+    <li>tamed->哼唱一曲古老的搖籃曲給</li>
+    <li>tamed->堅定而溫柔地撫摸</li>
+    <li>tamed->以放鬆的態度對待</li>
+    <li>tamed->耐心地坐著陪伴</li>
+    <li>tamed->低聲說了一則關於[TalkTopicAny]的故事給</li>
   </AnimalChat.logRulesInitiator.rulesStrings>
   
   <!-- EN: nuzzle -->
@@ -81,21 +81,21 @@
     <li>rubbedpart->arm</li>
   -->
   <Nuzzle.logRulesInitiator.rulesStrings>
-    <li>r_logentry(p=2)->[INITIATOR_nameDef][nuzzleadverb]的[nuzzled][RECIPIENT_nameDef]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]用[INITIATOR_possessive]鼻子[nuzzleadverb]的磨蹭[RECIPIENT_nameDef]的[rubbedpart]。</li>
+    <li>r_logentry(p=2)->[INITIATOR_nameDef][nuzzleadverb][nuzzled][RECIPIENT_nameDef]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]用[INITIATOR_possessive]鼻子[nuzzleadverb]磨蹭[RECIPIENT_nameDef]的[rubbedpart]。</li>
     <li>nuzzled(p=2)->用鼻子磨蹭</li>
     <li>nuzzled->用側臉磨蹭</li>
     <li>nuzzleadverb(p=4)-></li>
-    <li>nuzzleadverb->輕輕</li>
-    <li>nuzzleadverb->溫柔</li>
-    <li>nuzzleadverb->愉悅</li>
-    <li>nuzzleadverb->輕柔</li>
-    <li>nuzzleadverb->小心</li>
-    <li>nuzzleadverb->輕巧</li>
-    <li>nuzzleadverb->溫暖</li>
-    <li>nuzzleadverb->哀憐</li>
-    <li>nuzzleadverb->充滿愛意</li>
-    <li>nuzzleadverb->深情</li>
+    <li>nuzzleadverb->輕輕地</li>
+    <li>nuzzleadverb->溫柔地</li>
+    <li>nuzzleadverb->愉悅地</li>
+    <li>nuzzleadverb->輕柔地</li>
+    <li>nuzzleadverb->小心地</li>
+    <li>nuzzleadverb->輕巧地</li>
+    <li>nuzzleadverb->溫暖地</li>
+    <li>nuzzleadverb->哀憐地</li>
+    <li>nuzzleadverb->充滿愛意地</li>
+    <li>nuzzleadverb->深情地</li>
     <li>rubbedpart->腿</li>
     <li>rubbedpart->膝蓋</li>
     <li>rubbedpart->腳</li>
@@ -124,10 +124,10 @@
   -->
   <ReleaseToWild.logRulesInitiator.rulesStrings>
     <li>r_logentry->[farewell][released]</li>
-    <li>farewell->[INITIATOR_nameDef]最後一次寵愛[RECIPIENT_nameDef]</li>
+    <li>farewell->[INITIATOR_nameDef]最後一次輕輕撫摸[RECIPIENT_nameDef]</li>
     <li>farewell->[INITIATOR_nameDef]對[RECIPIENT_nameDef]說了些溫暖的話</li>
     <li>farewell->[INITIATOR_nameDef]取下[RECIPIENT_nameDef]的項圈</li>
-    <li>farewell->[INITIATOR_nameDef]回憶著[INITIATOR_objective]與[RECIPIENT_nameDef]度過的美好時光</li>
+    <li>farewell->[INITIATOR_nameDef]回憶著[INITIATOR_pronoun]與[RECIPIENT_nameDef]度過的美好時光</li>
     <li>released->並將[RECIPIENT_objective]放回野外。</li>
     <li>released->並給了[RECIPIENT_objective]自由。</li>
     <li>released->並將[RECIPIENT_objective]送走了。</li>
@@ -160,9 +160,9 @@
     <li>r_logentry->[INITIATOR_nameDef]嘗試控制[RECIPIENT_nameDef]。</li>
     <li>r_logentry->[INITIATOR_nameDef]試圖給[RECIPIENT_nameDef]套上項圈。</li>
     <li>r_logentry->[INITIATOR_nameDef]試圖讓[RECIPIENT_nameDef]服從。</li>
-    <li>r_logentry->[INITIATOR_nameDef]叫[RECIPIENT_nameDef]前往[INITIATOR_objective]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]叫[RECIPIENT_nameDef]到[INITIATOR_objective]身邊來。</li>
     <li>r_logentry->[INITIATOR_nameDef]試圖讓[RECIPIENT_nameDef]坐好。</li>
-    <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]尖銳而大聲的下令。</li>
+    <li>r_logentry->[INITIATOR_nameDef]猛地抓住[RECIPIENT_nameDef]，厲聲喝令。</li>
     <li>r_logentry->[INITIATOR_nameDef]試圖讓[RECIPIENT_nameDef]靜止不動。</li>
     <li>r_logentry->[INITIATOR_nameDef]大聲的命令[RECIPIENT_nameDef]。</li>
     <li>r_logentry->[INITIATOR_nameDef]拍打[RECIPIENT_nameDef]以彰顯自己支配者的身份。</li>

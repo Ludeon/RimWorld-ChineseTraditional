@@ -30,17 +30,17 @@
     <li>image->閃耀著[Color]色和[Color]色光芒的極光[circumstance_phrase]</li>
     <li>image->一道神話般的[Color]色光線[circumstance_phrase]</li>
     <li>image->藝術般的[Color]色光線[circumstance_phrase]</li>
-    <li>image->絢爛耀眼的燈光秀[circumstance_phrase]</li>
+    <li>image->帶有[Color]色光芒的[Color]色弧光[circumstance_phrase]</li>
     <li>image->散發著[Color]光的極光[circumstance_group]</li>
-    <li>circumstance_phrase->在天空中躍動著</li>
-    <li>circumstance_phrase->舞動在空中</li>
+    <li>circumstance_phrase->在[TerrainFeature]上空躍動著</li>
+    <li>circumstance_phrase->照亮了[TerrainFeature]</li>
     <li>circumstance_phrase->浮動在[Community]上空</li>
-    <li>circumstance_phrase->在兩座山峰之間躍動著</li>
-    <li>desc_sentence->地面上，[PAWN_nameDef]正玩著[Game]。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上帶著敬畏的神情。</li>
+    <li>circumstance_phrase->在[TerrainFeature]與[TerrainFeature]之間躍動著</li>
+    <li>desc_sentence->地面上，[PAWN_nameDef]帶著[AdjectiveFriendly]的神情玩著[Game]。</li>
+    <li>desc_sentence->[PAWN_nameDef]看著這一幕，[PAWN_possessive]臉上帶著敬畏的神情。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正觀看著。</li>
-    <li>desc_sentence->[PAWN_nameDef]坐在地上，凝望著天空。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]安祥的在附近遊蕩。</li>
+    <li>desc_sentence->[PAWN_nameDef]坐在[TerrainFeature]附近，凝望著天空。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]安祥的在附近遊蕩。</li>
     <li>desc_sentence->視野內沒有任何[Enemy]。</li>
   </Aurora.rulePack.rulesStrings>
   
@@ -69,23 +69,23 @@
   -->
   <CaravanAmbushedByHumanlike.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的旅隊遭受埋伏</li>
-    <li>image->[PAWN_nameFull]一邊撤退一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]一邊上前保護同伴一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]一邊作戰一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]一邊移動一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在保護自己的同時[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在狂奔的同時[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在與敵人纏鬥的同時[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在抵擋敵人的同時[circumstance_group]</li>
-    <li>circumstance_phrase->尋找掩護</li>
-    <li>circumstance_phrase->大吼著</li>
-    <li>circumstance_phrase->揮舞著手中的武器</li>
-    <li>circumstance_phrase->躲避攻擊</li>
-    <li>desc_sentence->[Quantity_adjphrase]名敵人從後方慢慢推進。</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，縮成一團</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，上前保護同伴</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，衝上前攻擊</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，正在攻擊</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，大聲吼叫</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，拔腿狂奔</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，與敵人扭打</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，奮力保護[PAWN_objective]自己</li>
+    <li>circumstance_phrase->帶著[AdjectiveBadass]的神情</li>
+    <li>circumstance_phrase->帶著[AdjectiveBadass]的神情</li>
+    <li>circumstance_phrase->揮舞著[PAWN_possessive]武器</li>
+    <li>circumstance_phrase->累得滿身大汗</li>
+    <li>desc_sentence->[Quantity_adjphrase]個遙遠的身影從[TerrainFeature]後方逼近。</li>
     <li>desc_sentence->視線內可以看見[Quantity_adjphrase]名[Enemy]。</li>
     <li>desc_sentence->[PAWN_nameDef]幾乎要被[Enemy]包圍了。</li>
     <li>desc_sentence->[PAWN_nameDef]遭遇了一個[Enemy]。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]恐慌的逃離衝突現場。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]恐慌的逃離衝突現場。</li>
     <li>desc_sentence->遠處有個[PersonJob]正觀察著這裡。</li>
   </CaravanAmbushedByHumanlike.rulePack.rulesStrings>
   
@@ -112,21 +112,21 @@
   -->
   <CaravanAmbushedByManhunter.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的旅隊遭受埋伏</li>
-    <li>image->[PAWN_nameFull]一邊撤退一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]一邊上前保護同伴一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]一邊作戰一邊[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在狂奔的同時[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在與敵人纏鬥的同時[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]在抵擋敵人的同時[circumstance_group]</li>
-    <li>circumstance_phrase->尋找掩護</li>
-    <li>circumstance_phrase->大吼著</li>
-    <li>circumstance_phrase->揮舞著手中的武器</li>
-    <li>circumstance_phrase->躲避攻擊</li>
-    <li>desc_sentence->[Quantity_adjphrase]名敵人從後方慢慢推進。</li>
-    <li>desc_sentence->視線內可以看見[Quantity_adjphrase]名[Enemy]。</li>
-    <li>desc_sentence->[PAWN_nameDef]幾乎要被[Enemy]包圍了。</li>
-    <li>desc_sentence->[PAWN_nameDef]遭遇了一個[Enemy]。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]恐慌的逃離衝突現場。</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，縮成一團</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，上前保護同伴</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，衝上前攻擊</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，正在攻擊</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，大聲吼叫</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，拔腿狂奔</li>
+    <li>circumstance_phrase->帶著[AdjectiveBadass]的神情</li>
+    <li>circumstance_phrase->帶著[AdjectiveBadass]的神情</li>
+    <li>circumstance_phrase->揮舞著[PAWN_possessive]武器</li>
+    <li>circumstance_phrase->累得滿身大汗</li>
+    <li>circumstance_phrase->全身沾滿[Gore]</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻遙遠的動物從[TerrainFeature]後方逼近。</li>
+    <li>desc_sentence->地上滿是[Gore]。</li>
+    <li>desc_sentence->地面被踐踏得滿是[Gore]。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]恐慌的逃離衝突現場。</li>
     <li>desc_sentence->遠處有個[PersonJob]正觀察著這裡。</li>
   </CaravanAmbushedByManhunter.rulePack.rulesStrings>
   
@@ -162,17 +162,17 @@
     <li>image->[PAWN_nameFull][circumstance_group]退縮了</li>
     <li>image->[PAWN_nameFull][circumstance_group]發出憤怒的咆嘯</li>
     <li>image->[PAWN_nameFull][circumstance_group]陷入沉思</li>
-    <li>image->[PAWN_nameFull][circumstance_group]焦躁不安</li>
-    <li>image->[PAWN_nameFull][circumstance_group]壓抑著怒火</li>
+    <li>image->[PAWN_nameFull][circumstance_group]怒目而視</li>
+    <li>image->[PAWN_nameFull]遭一名[PersonJob]威脅，[circumstance_group]僵持不下</li>
     <li>image->[PAWN_nameFull][circumstance_group]揮舞著手中的[Weapon]</li>
-    <li>circumstance_phrase->在眾人的目光下</li>
-    <li>circumstance_phrase->在緊張的氣氛下</li>
+    <li>circumstance_phrase->帶著[AdjectiveBadass]的神情</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->在劍拔弩張的氣氛下</li>
     <li>circumstance_phrase->被[Enemy]恐嚇而</li>
     <li>desc_sentence->[PAWN_nameDef]幾乎被[Enemy]包圍了。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]在旁邊[action]。</li>
-    <li>desc_sentence->夕陽正緩緩沒入地平線。</li>
-    <li>desc_sentence->朝陽正緩緩從地平線升起。</li>
+    <li>desc_sentence->夕陽正緩緩落到[TerrainFeature]後方。</li>
+    <li>desc_sentence->朝陽正從[TerrainFeature]後方緩緩升起。</li>
     <li>desc_sentence->遠處有個[PersonJob]正觀察著這裡。</li>
     <li>action->磨利手中的武器</li>
     <li>action->警戒著危險</li>
@@ -217,15 +217,15 @@
     <li>image->[PAWN_nameFull][circumstance_group]安靜的交談</li>
     <li>image->[PAWN_nameFull][circumstance_group]大聲的交談</li>
     <li>image->[PAWN_nameFull][circumstance_group]和一名[PersonJob]玩著[Game]</li>
-    <li>circumstance_phrase->帶著燦爛的微笑</li>
-    <li>circumstance_phrase->帶著友善的微笑</li>
-    <li>circumstance_phrase->帶著善意的微笑</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
+    <li>circumstance_phrase->[VerbFriendly]著</li>
     <li>circumstance_phrase->在眾人的目光下</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正在[event]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正在[event]。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]包圍著人群。</li>
-    <li>desc_sentence->夕陽正緩緩沒入地平線。</li>
-    <li>desc_sentence->朝陽正緩緩從地平線升起。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]包圍著人群。</li>
+    <li>desc_sentence->夕陽正緩緩落到[TerrainFeature]後方。</li>
+    <li>desc_sentence->朝陽正從[TerrainFeature]後方緩緩升起。</li>
     <li>desc_sentence->遠處有個[PersonJob]正觀察著這裡。</li>
     <li>event->舉行一場宴會</li>
     <li>event->一同進餐</li>
@@ -254,19 +254,19 @@
     <li>desc_sentence->There is no [Enemy] in sight.</li>
   -->
   <Eclipse.rulePack.rulesStrings>
-    <li>tale_noun->一場日蝕正發生在[PAWN_nameDef]的[Community]</li>
+    <li>tale_noun->一場日蝕籠罩[PAWN_nameDef]的[Community]</li>
     <li>image->天色異常昏暗，[circumstance_phrase]</li>
     <li>image->天色如同黃昏，[circumstance_phrase]</li>
     <li>image->一顆衛星被微弱的日光所環繞，[circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase]頭[Animal]在附近不安的燥動，[circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase]隻[Animal]在附近不安的躁動，[circumstance_phrase]</li>
     <li>circumstance_phrase->氣氛彷彿凝結</li>
-    <li>circumstance_phrase->暮光籠罩大地</li>
-    <li>circumstance_phrase->暮光籠罩大地</li>
+    <li>circumstance_phrase->暮光籠罩附近的[TerrainFeature]</li>
+    <li>circumstance_phrase->暮光籠罩附近的[Quantity_adjphrase]處[TerrainFeature]</li>
     <li>circumstance_phrase->星星已然可見</li>
-    <li>desc_sentence->地面上，[PAWN_nameDef]正玩著[Game]。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上帶著敬畏的神情。</li>
+    <li>desc_sentence->地面上，[PAWN_nameDef]帶著[AdjectiveFriendly]的神情玩著[Game]。</li>
+    <li>desc_sentence->[PAWN_nameDef]看著這一幕，[PAWN_possessive]臉上帶著敬畏的神情。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正觀看著。</li>
-    <li>desc_sentence->[PAWN_nameDef]坐在地上，凝望著天空。</li>
+    <li>desc_sentence->[PAWN_nameDef]坐在[TerrainFeature]附近，凝望著天空。</li>
     <li>desc_sentence->一座[Community]的殖民者靜靜的望著天空。</li>
     <li>desc_sentence->視野內沒有任何[Enemy]。</li>
   </Eclipse.rulePack.rulesStrings>
@@ -308,24 +308,24 @@
     <li>image->[PAWN_nameDef][circumstance_group]開啟一封由[delivery_method]送來的信件</li>
     <li>image->[PAWN_nameDef][circumstance_group]使用一顆由[delivery_method]送來的資訊水晶</li>
     <li>image->[PAWN_nameDef][circumstance_group]展開一卷由[delivery_method]送來的捲軸</li>
-    <li>image->[PAWN_nameDef][circumstance_group]接收由[transmission_source]送來的訊息 </li>
-    <li>image->[PAWN_nameDef][circumstance_group]解讀由[transmission_source]送來的訊息 </li>
-    <li>image->[PAWN_nameDef][circumstance_group]解析一則由[transmission_source]送來的訊息 </li>
-    <li>delivery_method->一頭[Animal]</li>
+    <li>image->[PAWN_nameDef][circumstance_group]接收由[transmission_source]送來的訊息</li>
+    <li>image->[PAWN_nameDef][circumstance_group]解讀由[transmission_source]送來的訊息</li>
+    <li>image->[PAWN_nameDef][circumstance_group]解析一則由[transmission_source]送來的訊息</li>
+    <li>delivery_method->一隻[Animal]</li>
     <li>delivery_method->一名[PersonJob]</li>
-    <li>delivery_method->[Quantity_adjphrase]頭[Animal]</li>
-    <li>transmission_source->罕見的方式</li>
-    <li>transmission_source->原始的傳遞方式</li>
+    <li>delivery_method->[Quantity_adjphrase]隻[Animal]</li>
+    <li>transmission_source->罕用的頻率</li>
+    <li>transmission_source->古老的發射器</li>
     <li>transmission_source->低能訊號</li>
     <li>transmission_source->長程訊號</li>
     <li>transmission_source->神秘訊號</li>
     <li>circumstance_phrase->獨自站在[TerrainFeature]附近時</li>
     <li>circumstance_phrase->探索[TerrainFeature]時</li>
     <li>circumstance_phrase->照料農作物時</li>
-    <li>circumstance_phrase->一頭[Animal]晃過時</li>
-    <li>circumstance_phrase->放下玩到一半的[Game]</li>
-    <li>desc_sentence->沒注意到[Quantity_adjphrase]頭[Animal]遊蕩在附近。</li>
-    <li>desc_sentence->當[PAWN_pronoun]閱讀訊息時，嘴角不自覺的上揚。</li>
+    <li>circumstance_phrase->在一隻[Animal]晃過時</li>
+    <li>circumstance_phrase->放下玩到一半的[Game]，</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在附近遊蕩，渾然不覺。</li>
+    <li>desc_sentence->當[PAWN_pronoun]讀著訊息時，[PAWN_pronoun]開始[VerbFriendly]。</li>
     <li>desc_sentence->一名幽靈般的[PersonJob]從雲端注視著。</li>
     <li>desc_sentence->[PAWN_nameDef]坐在[TerrainFeature]附近。</li>
     <li>desc_sentence->遠方可見一座[Community]。</li>
@@ -359,23 +359,23 @@
   <Flashstorm.rulePack.rulesStrings>
     <li>tale_noun->一場雷暴降臨在[PAWN_nameDef]的[Community]</li>
     <li>tale_noun->[PAWN_nameDef]的[Community]正遭遇一場致命的閃電風暴</li>
-    <li>image->天地之間，風雲變色，雷電交加，轟鳴不止</li>
-    <li>image->一片火牆[circumstance_phrase]</li>
-    <li>image->一場閃電密雨[circumstance_phrase]</li>
-    <li>image->一道混合著碎石與沙塵的雷暴[circumstance_phrase]</li>
-    <li>image->一場火焰海嘯[circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase]道閃電[circumstance_phrase]</li>
+    <li>image->[behavior]火牆[circumstance_phrase]</li>
+    <li>image->[behavior][Color]色火牆[circumstance_phrase]</li>
+    <li>image->[behavior]煙灰雲[circumstance_phrase]</li>
+    <li>image->[behavior]火浪[circumstance_phrase]</li>
     <li>behavior->一道</li>
-    <li>behavior->一道</li>
-    <li>behavior->一道</li>
-    <li>circumstance_phrase->落向一座[Community]</li>
-    <li>circumstance_phrase->由一片令人望而生畏的黑色烏雲落下</li>
-    <li>circumstance_phrase->降臨自彷彿朝著地面步步進逼的厚重黑雲</li>
-    <li>circumstance_phrase->籠罩天地</li>
+    <li>behavior->一道步步進逼的</li>
+    <li>behavior->一道緩緩接近的</li>
+    <li>circumstance_phrase->撲向一座[Community]</li>
+    <li>circumstance_phrase->在一片令人望而生畏的黑色烏雲下肆虐</li>
+    <li>circumstance_phrase->幾乎吞沒了[TerrainFeature]</li>
+    <li>circumstance_phrase->幾乎吞沒了[Quantity_adjphrase]處[TerrainFeature]</li>
     <li>desc_sentence->[PAWN_nameDef]驚嚇的望著這幅景象。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上帶著敬畏的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]看著這一幕，[PAWN_possessive]臉上帶著敬畏的神情。</li>
     <li>desc_sentence->[PAWN_nameDef]進行防災工作。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正衝去準備對應災害。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>desc_sentence->所有野生動物都離開了這個地區。</li>
   </Flashstorm.rulePack.rulesStrings>
   
@@ -407,22 +407,22 @@
     <li>tale_noun->[PAWN_nameDef]的[Community]正遭受一場蟲災侵襲</li>
     <li>image->一群甲蟲[circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase]隻巨蛛[circumstance_phrase]</li>
-    <li>image->一群來勢洶洶的蟲子[circumstance_phrase]</li>
-    <li>image->一群黑色的身影[circumstance_phrase]</li>
-    <li>circumstance_phrase->正步步進逼</li>
-    <li>circumstance_phrase->塞滿了整座[Community]</li>
+    <li>image->一群來勢洶洶的[Color]色蟲子[circumstance_phrase]</li>
+    <li>image->一片濃霧般的黑點[circumstance_phrase]</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]步步進逼</li>
+    <li>circumstance_phrase->包圍了整座[Community]</li>
     <li>circumstance_phrase->正在攻擊[Quantity_adjphrase]名[PersonJob]</li>
     <li>circumstance_phrase->破土而出</li>
-    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]頭[Animal]</li>
+    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]隻[Animal]</li>
     <li>desc_sentence->[PAWN_nameDef]組織了一場抵抗。</li>
     <li>desc_sentence->[PAWN_nameDef]揮舞著[Weapon]進行了抵抗。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]用[PAWN_possessive][Weapon]進行反擊。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
-    <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveBadass]的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正逃離這個地區。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>desc_sentence->所有野生動物都離開了這個地區。</li>
   </Infestation.rulePack.rulesStrings>
   
@@ -459,28 +459,28 @@
     <li>tale_noun->一群野獸襲擊了[PAWN_nameDef]的[Community]</li>
     <li>tale_noun->[PAWN_nameDef]的[Community]被一群野獸襲擊了</li>
     <li>image->一群[Animal][circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase]頭[Animal][circumstance_phrase]</li>
-    <li>image->一頭巨大的[Animal][circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase]隻[Animal][circumstance_phrase]</li>
+    <li>image->一隻[AdjectiveLarge]的[Animal][circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase]個模糊的身影[circumstance_phrase]</li>
-    <li>image->一股震撼的腳步聲伴隨著地面的振動[circumstance_phrase]</li>
-    <li>circumstance_phrase->正越過原野</li>
-    <li>circumstance_phrase->塞滿了整座[Community]</li>
+    <li>image->[Quantity_adjphrase]頭朦朧的四足獸[circumstance_phrase]</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]</li>
+    <li>circumstance_phrase->包圍了整座[Community]</li>
     <li>circumstance_phrase->正在攻擊[Quantity_adjphrase]名[PersonJob]</li>
-    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]頭[Animal]</li>
+    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]隻[Animal]</li>
     <li>circumstance_phrase->充滿[hate_emotion]</li>
     <li>circumstance_phrase->全身沾滿[Gore]</li>
-    <li>hate_emotion->憤怒</li>
+    <li>hate_emotion->憎恨</li>
     <li>hate_emotion->憤怒</li>
     <li>hate_emotion->怒火</li>
     <li>desc_sentence->[PAWN_nameDef]組織了一場抵抗。</li>
     <li>desc_sentence->[PAWN_nameDef]揮舞著[Weapon]進行了抵抗。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]用[PAWN_possessive][Weapon]進行反擊。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
-    <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveBadass]的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正逃離這個地區。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
   </ManhunterPack.rulePack.rulesStrings>
   
   <!-- EN: meteorite impact -->
@@ -511,16 +511,16 @@
     <li>desc_sentence->The surroundings are muted and dull.</li>
   -->
   <MeteoriteImpact.rulePack.rulesStrings>
-    <li>tale_noun->一顆隕石落在了[PAWN_nameDef]的[Community]</li>
     <li>tale_noun->一顆隕石落在了[PAWN_nameDef]的[Community]附近</li>
-    <li>image->一顆拖著耀眼光芒的巨大隕石[airborne_circumstance]</li>
+    <li>tale_noun->一顆隕石落在了[PAWN_nameDef]的[Community]附近</li>
+    <li>image->一顆拖著[Color]色火焰的[AdjectiveLarge]的隕石[airborne_circumstance]</li>
     <li>image->一個閃耀的光點[airborne_circumstance]</li>
-    <li>image->一顆巨大的火球[airborne_circumstance]</li>
+    <li>image->一顆[AdjectiveLarge]的[Color]色火球[airborne_circumstance]</li>
     <li>airborne_circumstance->劃破天際</li>
     <li>airborne_circumstance->墜落地面，激起一股巨大的沙塵霧</li>
     <li>airborne_circumstance->在空中分裂成許多小碎片</li>
-    <li>image->一根巨大的巨石柱[ground_circumstance]</li>
-    <li>image->一塊巨大的[Color]色焦黑石塊，[ground_circumstance]</li>
+    <li>image->一根[AdjectiveLarge]的巨石柱，[ground_circumstance]</li>
+    <li>image->一塊[AdjectiveLarge]的[Color]色燒焦石塊，[ground_circumstance]</li>
     <li>image->一根[Color]色的岩柱[ground_circumstance]</li>
     <li>ground_circumstance->被煙霧和灰燼所包圍著</li>
     <li>ground_circumstance->因高溫而冒著煙</li>
@@ -530,9 +530,9 @@
     <li>desc_sentence->[PAWN_nameDef]露出驚訝的表情。</li>
     <li>desc_sentence->[PAWN_nameDef]興奮地看著。</li>
     <li>desc_sentence->[PAWN_nameDef]大吃了一驚。</li>
-    <li>desc_sentence->[Quantity_adjphrase]個人由遠處的山丘接近。</li>
+    <li>desc_sentence->[Quantity_adjphrase]個人影從附近的[TerrainFeature]接近。</li>
     <li>desc_sentence->[Quantity_adjphrase]個人準備著工具和裝備。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]不尋常的燥動著。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]不尋常的躁動著。</li>
     <li>desc_sentence->周圍環境柔和而沉悶。</li>
   </MeteoriteImpact.rulePack.rulesStrings>
   
@@ -570,35 +570,35 @@
     <li>defender_circumstance->flexing [PAWN_possessive] muscles</li>
   -->
   <Raid.rulePack.rulesStrings>
-    <li>tale_noun->一場襲擊沖著[PAWN_nameDef]的[Community]</li>
-    <li>tale_noun->一場沖著[PAWN_nameDef]的[Community]而來的襲擊</li>
+    <li>tale_noun->一場衝著[PAWN_nameDef]的[Community]而來的突襲</li>
+    <li>tale_noun->一場衝著[PAWN_nameDef]的[Community]而來的襲擊</li>
     <li>tale_noun->[PAWN_nameDef]的[Community]正遭受[Enemy]攻擊</li>
     <li>image->[Quantity_adjphrase]名[Enemy][circumstance_phrase]</li>
     <li>image->一支軍隊[circumstance_phrase]</li>
     <li>image->一支強大的部隊[circumstance_phrase]</li>
     <li>image->一群入侵者[circumstance_phrase]</li>
-    <li>image->一群敵人[circumstance_phrase]</li>
+    <li>image->一群高舉造型獨特的[Color]色旗幟的敵人[circumstance_phrase]</li>
     <li>image->一個虎背熊腰的[Enemy][circumstance_phrase]</li>
-    <li>circumstance_phrase->正步步進逼</li>
-    <li>circumstance_phrase->塞滿了整座[Community]</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]步步進逼</li>
+    <li>circumstance_phrase->包圍了整座[Community]</li>
     <li>circumstance_phrase->正在攻擊[Quantity_adjphrase]名[PersonJob]</li>
-    <li>circumstance_phrase->發出來自靈魂深處的戰吼</li>
+    <li>circumstance_phrase->發出勝利的怒吼</li>
     <li>circumstance_phrase->奮力揮舞著手中的[Weapon]</li>
     <li>circumstance_phrase->全身沾滿[Gore]</li>
     <li>desc_sentence->[PAWN_nameDef]組織抵抗的同時[defender_circumstance]。</li>
-    <li>desc_sentence->[PAWN_nameDef]揮舞一把[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
+    <li>desc_sentence->[PAWN_nameDef]揮舞著[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷而倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]一邊[defender_circumstance]一邊用[PAWN_possessive][Weapon]進行反擊。</li>
     <li>desc_sentence->[PAWN_nameDef]如高樓般昂然挺立，[defender_circumstance]。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
-    <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveBadass]的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正逃離這個地區。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>defender_circumstance->充滿信心的大吼</li>
-    <li>defender_circumstance->替同伴加油打氣</li>
-    <li>defender_circumstance->對敵人做出羞辱的手勢</li>
-    <li>defender_circumstance->對敵人展現自己的肌肉</li>
+    <li>defender_circumstance->散發著[Color]色的光芒</li>
+    <li>defender_circumstance->挑釁地舉起拳頭</li>
+    <li>defender_circumstance->對敵人展現[PAWN_possessive]肌肉</li>
   </Raid.rulePack.rulesStrings>
   
   <!-- EN: ship part crash -->
@@ -642,30 +642,30 @@
     <li>image->一隊[Mechanoid][circumstance_phrase]</li>
     <li>image->一群[Mechanoid][circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase]隻[Mechanoid][circumstance_phrase]</li>
-    <li>image->一隻巨大的[Mechanoid][circumstance_phrase]</li>
+    <li>image->一隻[AdjectiveLarge]的[Mechanoid][circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase]隻[Mechanoid]的身影[circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase]隻[Mechanoid]閃爍著藍色的訊號燈[circumstance_phrase]</li>
-    <li>circumstance_phrase->正步步進逼</li>
-    <li>circumstance_phrase->塞滿了整座[Community]</li>
+    <li>image->[Quantity_adjphrase]隻閃爍著[Color]色感測器光芒的[Mechanoid][circumstance_phrase]</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]步步進逼</li>
+    <li>circumstance_phrase->包圍了整座[Community]</li>
     <li>circumstance_phrase->正在攻擊[Quantity_adjphrase]名[PersonJob]</li>
-    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]頭[Animal]</li>
+    <li>circumstance_phrase->正屠宰著[Quantity_adjphrase]隻[Animal]</li>
     <li>circumstance_phrase->全身沾滿[Gore]</li>
     <li>circumstance_phrase->扭曲變形並不時的冒出火花</li>
     <li>desc_sentence->[PAWN_nameDef]組織抵抗的同時[defender_circumstance]。</li>
-    <li>desc_sentence->[PAWN_nameDef]揮舞一把[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
+    <li>desc_sentence->[PAWN_nameDef]揮舞著[Weapon]奮勇抵抗的同時[defender_circumstance]。</li>
     <li>desc_sentence->[PAWN_nameDef]受傷倒地。</li>
     <li>desc_sentence->[PAWN_nameDef]一邊[defender_circumstance]一邊用[PAWN_possessive][Weapon]進行反擊。</li>
     <li>desc_sentence->[PAWN_nameDef]如高樓般昂然挺立，[defender_circumstance]。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上滿是驚恐。</li>
-    <li>desc_sentence->[PAWN_nameDef]露出毫不畏懼的眼神。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveBadass]的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->地面被[Gore]所覆蓋。</li>
     <li>desc_sentence->地面散落著金屬碎屑。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正逃離這個地區。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>defender_circumstance->充滿信心的大吼</li>
-    <li>defender_circumstance->替同伴加油打氣</li>
+    <li>defender_circumstance->散發著[Color]色的光芒</li>
     <li>defender_circumstance->對敵人做出羞辱的手勢</li>
-    <li>defender_circumstance->對敵人展現自己的肌肉</li>
+    <li>defender_circumstance->對敵人展現[PAWN_possessive]肌肉</li>
   </ShipPartCrash.rulePack.rulesStrings>
   
   <!-- EN: tornado -->
@@ -693,25 +693,25 @@
     <li>desc_sentence->All animal life has left the area.</li>
   -->
   <Tornado.rulePack.rulesStrings>
-    <li>tale_noun->一道龍捲風降臨在[PAWN_nameDef]的[Community]</li>
+    <li>tale_noun->一道龍捲風在[PAWN_nameDef]的[Community]附近觸地</li>
     <li>tale_noun->[PAWN_nameDef]的[Community]受到龍捲風侵襲</li>
     <li>image->一道[behavior]錐狀扭曲旋風[circumstance_phrase]</li>
     <li>image->一道[behavior]龍捲風[circumstance_phrase]</li>
     <li>image->一道[behavior]狂風[circumstance_phrase]</li>
-    <li>image->一道[behavior]龍捲風[circumstance_phrase]</li>
+    <li>image->一道[behavior][Color]色龍捲風[circumstance_phrase]</li>
     <li>behavior->步步進逼的</li>
     <li>behavior->緩緩接近的</li>
     <li>behavior->快速移動的</li>
     <li>behavior->來勢洶洶的</li>
     <li>circumstance_phrase->挾帶了大量的殘骸碎片</li>
-    <li>circumstance_phrase->正越過原野</li>
-    <li>circumstance_phrase->將一切所及之物連根拔起</li>
-    <li>circumstance_phrase->吞噬了整顆大樹</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]</li>
+    <li>circumstance_phrase->遮蔽了[TerrainFeature]</li>
+    <li>circumstance_phrase->吞噬了[TerrainFeature]</li>
     <li>desc_sentence->[PAWN_nameDef]明顯被嚇壞了。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上帶著敬畏的神情。</li>
+    <li>desc_sentence->[PAWN_nameDef]看著這一幕，[PAWN_possessive]臉上帶著敬畏的神情。</li>
     <li>desc_sentence->[PAWN_nameDef]進行防災工作。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正衝去準備對應災害。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>desc_sentence->所有野生動物都離開了這個地區。</li>
   </Tornado.rulePack.rulesStrings>
   
@@ -742,27 +742,27 @@
     <li>desc_sentence->All animal life has left the area.</li>
   -->
   <TornadoFromItem.rulePack.rulesStrings>
-    <li>tale_noun->一道龍捲風降臨在[COLONIST_nameDef]的[Community]</li>
+    <li>tale_noun->一道龍捲風在[COLONIST_nameDef]的[Community]附近觸地</li>
     <li>tale_noun->[COLONIST_nameDef]的[Community]受到龍捲風侵襲</li>
     <li>image->一道[behavior]錐狀扭曲旋風[circumstance_phrase]</li>
     <li>image->一道[behavior]龍捲風[circumstance_phrase]</li>
     <li>image->一道[behavior]狂風[circumstance_phrase]</li>
-    <li>image->一道[behavior]龍捲風[circumstance_phrase]</li>
+    <li>image->一道[behavior][Color]色龍捲風[circumstance_phrase]</li>
     <li>behavior->步步進逼的</li>
     <li>behavior->緩緩接近的</li>
     <li>behavior->快速移動的</li>
     <li>behavior->來勢洶洶的</li>
     <li>circumstance_phrase->挾帶了大量的殘骸碎片</li>
-    <li>circumstance_phrase->正越過原野</li>
-    <li>circumstance_phrase->將一切所及之物連根拔起</li>
-    <li>circumstance_phrase->吞噬了整顆大樹</li>
+    <li>circumstance_phrase->正越過[TerrainFeature]</li>
+    <li>circumstance_phrase->遮蔽了[TerrainFeature]</li>
+    <li>circumstance_phrase->吞噬了[TerrainFeature]</li>
     <li>desc_sentence->[COLONIST_nameDef]明顯被嚇壞了。</li>
-    <li>desc_sentence(p=0.5)->[COLONIST_nameDef]的面色十分凝重。</li>
-    <li>desc_sentence(p=0.5)->[ATTACKER_nameDef]的面色十分凝重。</li>
+    <li>desc_sentence(p=0.5)->[COLONIST_nameDef]看著這一幕，[COLONIST_possessive]臉上帶著敬畏的神情。</li>
+    <li>desc_sentence(p=0.5)->[ATTACKER_nameDef]看著這一幕，[ATTACKER_possessive]臉上帶著敬畏的神情。</li>
     <li>desc_sentence->[COLONIST_nameDef]進行防災準備。</li>
     <li>desc_sentence->[ATTACKER_nameDef]看著這一幕，咯咯的傻笑。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]正衝去準備對應災害。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]正逃離這個地區。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正逃離這個地區。</li>
     <li>desc_sentence->所有野生動物都離開了這個地區。</li>
   </TornadoFromItem.rulePack.rulesStrings>
   
@@ -797,16 +797,16 @@
     <li>image->原野上滿是死去的植物，[circumstance_group]</li>
     <li>image->[Quantity_adjphrase]座墳墓豎立在原野上，[circumstance_group]</li>
     <li>circumstance_phrase->視野所及之處了無生機</li>
-    <li>circumstance_phrase->處處充滿著簡直令人窒息的綠色濃霧</li>
-    <li>circumstance_phrase->彷彿末日降臨</li>
+    <li>circumstance_phrase->覆蓋著一層微微發光的塵埃</li>
+    <li>circumstance_phrase->排列成彷彿骸骨的圖案</li>
     <li>circumstance_phrase->等待著毒素消退</li>
-    <li>desc_sentence->[PAWN_nameDef]倒在地上，身體扭曲成不自然的角度。</li>
-    <li>desc_sentence->[PAWN_nameDef]躲在建築物裡，帶著憂愁的眼神向外頭凝望著。</li>
+    <li>desc_sentence->[PAWN_nameDef]倒在地上，[PAWN_possessive]身體扭曲成不自然的角度。</li>
+    <li>desc_sentence->[PAWN_nameDef]躲在[TerrainFeature]附近，帶著[AdjectiveAngsty]的眼神向外凝望。</li>
     <li>desc_sentence->[PAWN_nameDef]大吃了一驚。</li>
-    <li>desc_sentence->[PAWN_nameDef]的臉上覆著一層汗水，靜靜的睡著。</li>
+    <li>desc_sentence->[PAWN_nameDef]靜靜地休息著，[PAWN_possessive]臉上覆著一層汗水。</li>
     <li>desc_sentence->[Quantity_adjphrase]具[Animal]屍體橫在地面上。</li>
-    <li>desc_sentence->[Quantity_adjphrase]具[Animal]屍體遍布在原野上。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]緊張得不停燥動。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻垂死的[Animal]倒臥在地。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]緊張得不停躁動。</li>
   </ToxicFallout.rulePack.rulesStrings>
   
   <!-- EN: volcanic winter -->
@@ -833,19 +833,19 @@
     <li>tale_noun->一場火山冬天降臨在[PAWN_nameDef]的[Community]</li>
     <li>image->天空黑暗又冰冷，[circumstance_group]</li>
     <li>image->片片塵埃從天空飄落，[circumstance_group]</li>
-    <li>image->原野上覆蓋著冰霜，[circumstance_group]</li>
-    <li>image->原野上的植物披著厚厚的灰塵，[circumstance_group]</li>
+    <li>image->荒蕪的[TerrainFeature]上覆蓋著冰霜，[circumstance_group]</li>
+    <li>image->[Quantity_adjphrase]片原野上的植物披著厚厚的火山灰，[circumstance_group]</li>
     <li>circumstance_phrase->視野所及之處了無生機</li>
     <li>circumstance_phrase->陽光幾乎無法穿透至地面</li>
     <li>circumstance_phrase->只有微微的藍光冷冷的照著地面</li>
     <li>desc_sentence->[PAWN_nameDef]縮在火堆附近。</li>
-    <li>desc_sentence->為了取暖，[PAWN_nameDef]一次穿上了好幾件大衣。</li>
+    <li>desc_sentence->為了取暖，[PAWN_nameDef]一次穿戴了[Quantity_adjphrase]層[Apparel]。</li>
     <li>desc_sentence->[PAWN_nameDef]疲憊不堪的坐在附近。</li>
-    <li>desc_sentence->[PAWN_nameDef]躲在建築物裡，帶著憂愁的眼神向外頭凝望著。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭飢餓的[Animal]徘徊在視野中。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭冷得發抖的[Animal]徘徊在視野中。</li>
+    <li>desc_sentence->[PAWN_nameDef]躲在[TerrainFeature]附近，帶著[AdjectiveAngsty]的眼神向外凝望。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻飢餓的[Animal]徘徊在視野中。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻冷得發抖的[Animal]徘徊在視野中。</li>
     <li>desc_sentence->[Quantity_adjphrase]具[Animal]屍體遍布在原野上。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]緊張得不停燥動。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]緊張得不停躁動。</li>
   </VolcanicWinter.rulePack.rulesStrings>
   
 </LanguageData>

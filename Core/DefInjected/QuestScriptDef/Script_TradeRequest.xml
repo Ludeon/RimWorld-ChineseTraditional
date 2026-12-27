@@ -10,7 +10,7 @@
   -->
   <TradeRequest.questDescriptionRules.rulesStrings>
     <li>questDescription->附近的[settlement_label]提出了一場交易。他們想收購：\n\n[requestedThing_label]x[requestedThingCount][qualityInfo](價值[requestedThingMarketValue_money])\n\n如果你同意這場交易，請派出旅隊攜帶要求物品前往交易。[travelTime]</li>
-    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->普通品質以上</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->，普通品質以上</li>
     <li>qualityInfo-></li>
     <li>travelTime(canCaravan==True,priority=1)->旅途預估時間為[estimatedTravelTime_duration]。</li>
     <li>travelTime-></li>
@@ -41,7 +41,7 @@
     <li>trade->貿易</li>
     <li>trade->交換</li>
     <li>trade->交易</li>
-    <li>trade->供應</li>
+    <li>trade->買賣</li>
   </TradeRequest.questNameRules.rulesStrings>
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <TradeRequest.LetterLabelQuestFailed.slateRef>任務失敗：[resolvedQuestName]</TradeRequest.LetterLabelQuestFailed.slateRef>

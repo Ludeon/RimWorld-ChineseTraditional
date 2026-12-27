@@ -30,12 +30,12 @@
     <li>image->[ORGANIZER_nameFull][circumstance_group]將[ATTENDER_nameFull]介紹給一名朋友</li>
     <li>circumstance_phrase->笑容滿面地</li>
     <li>circumstance_phrase->開心地</li>
-    <li>circumstance_phrase->快樂地</li>
-    <li>circumstance_phrase->親切地</li>
-    <li>circumstance_phrase->自在地</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的笑容</li>
+    <li>circumstance_phrase->放聲大笑地</li>
+    <li>circumstance_phrase->以一副[AdjectiveFriendly]的模樣</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]加入了談話。</li>
-    <li>desc_sentence->派對會場五光十色。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在附近玩耍。</li>
+    <li>desc_sentence->會場以[Color]色和[Color]色裝飾。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在附近玩耍。</li>
   </AttendedParty.rulePack.rulesStrings>
   
   <!-- EN: built snowman -->
@@ -63,14 +63,14 @@
     <li>image->[PAWN_nameFull]在地上滾出一大顆雪球，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]將許多[Vegetable]粗略的排列成一張人臉的形狀，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]仰躺在雪地裡，[circumstance_group]</li>
-    <li>circumstance_phrase->身上披著好幾件大衣</li>
-    <li>circumstance_phrase->浴身在一場小型的冰風暴中</li>
+    <li>circumstance_phrase->身上披著[Quantity_adjphrase]件大衣</li>
+    <li>circumstance_phrase->在小雪中若隱若現</li>
     <li>circumstance_phrase->[PAWN_possessive]朋友也用雪堆起了堡壘</li>
     <li>circumstance_phrase->[PAWN_possessive]朋友也用雪堆出了雪人一家</li>
-    <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
+    <li>desc_sentence->遠方的空中躍動著美麗的[Color]色極光。</li>
     <li>desc_sentence->遠方，一座[Community]被覆蓋在白雪之中。</li>
-    <li>desc_sentence->[Vegetable]田完全被雪覆蓋。</li>
-    <li>desc_sentence->白雪覆蓋的原野一路延伸到地平線，與天空連接，形成一個純白的世界。</li>
+    <li>desc_sentence->雪中隱約可見一片[Vegetable]田。</li>
+    <li>desc_sentence->遠方可以看見被白雪覆蓋的[TerrainFeature]。</li>
   </BuiltSnowman.rulePack.rulesStrings>
   
   <!-- EN: buried corpse -->
@@ -105,17 +105,17 @@
     <li>image->[DIGGER_nameFull]在[CORPSE_nameFull]的墳上題字，[circumstance_group]</li>
     <li>image->[DIGGER_nameFull]在[CORPSE_nameFull]的墳上作畫，[circumstance_group]</li>
     <li>image->[DIGGER_nameFull]將[CORPSE_nameFull]的遺體安放到墳中，[circumstance_group]</li>
-    <li>circumstance_phrase->表情十分凝重</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->陷入沉思</li>
-    <li>circumstance_phrase->凝視著遠方的山丘</li>
+    <li>circumstance_phrase->凝視著遠方的[TerrainFeature]</li>
     <li>circumstance_phrase->小聲的說出幾句悼文</li>
-    <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
+    <li>desc_sentence->遠方的空中躍動著美麗的[Color]色極光。</li>
     <li>desc_sentence->遠方，一座[Community]被覆蓋在白雪之中。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[DIGGER_nameDef]身旁。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[DIGGER_nameDef]身旁。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在現場附近休息。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveFriendly]的表情看著現場。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveFriendly]的表情站在[DIGGER_nameDef]身旁。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveAngsty]的神情看著現場。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveAngsty]的神情站在[DIGGER_nameDef]身旁。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在現場附近休息。</li>
   </BuriedCorpse.rulePack.rulesStrings>
   
   <!-- EN: completed long construction project -->
@@ -139,17 +139,17 @@
   -->
   <CompletedLongConstructionProject.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]完成了[OBJECT_label]的建造工作</li>
-    <li>image->[PAWN_nameFull]將複雜的設備組裝進[OBJECT_label]中，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]正在拋光[OBJECT_label]，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]對[OBJECT_label]增加表面細節處理，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull][OBJECT_label]上題名，[circumstance_group]</li>
-    <li>circumstance_phrase->眼神閃閃發光</li>
-    <li>circumstance_phrase->額頭上滿是汗水</li>
+    <li>image->[PAWN_nameFull]正在建造[OBJECT_label]，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]正在組裝[OBJECT_label]，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]正在拋光[OBJECT_label]的表面，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]在[OBJECT_label]上題上[PAWN_possessive]名字，[circumstance_group]</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼神閃閃發光</li>
+    <li>circumstance_phrase->一邊擦去[PAWN_possessive]額頭上的汗水</li>
     <li>circumstance_phrase->身上沾滿污垢</li>
     <li>circumstance_phrase->燦爛的笑著</li>
-    <li>circumstance_phrase->臉上掛著滿足的表情</li>
-    <li>desc_sentence->[OBJECT_label]被[PAWN_nameDef]高舉在頭上。</li>
-    <li>desc_sentence->[OBJECT_label]微微散發著光芒。</li>
+    <li>circumstance_phrase->[PAWN_possessive]臉上掛著滿足的表情</li>
+    <li>desc_sentence->[OBJECT_label]高聳在[PAWN_nameDef]面前。</li>
+    <li>desc_sentence->[OBJECT_label]散發著柔和的[Color]色光芒。</li>
     <li>desc_sentence->[OBJECT_label]精緻巧妙。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]對[OBJECT_label]的精妙投以讚嘆的眼神。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]敬畏的凝視著。</li>
@@ -176,19 +176,19 @@
   -->
   <CompletedLongCraftingProject.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]完成了[OBJECT_label]的製造工作</li>
-    <li>image->[PAWN_nameFull]將複雜的設備組裝進[OBJECT_label]中，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]正在製作[OBJECT_label]，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]正在拋光[OBJECT_label]，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]對[OBJECT_label]增加表面細節處理，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull][OBJECT_label]上題名，[circumstance_group]</li>
-    <li>circumstance_phrase->眼神閃閃發光</li>
-    <li>circumstance_phrase->額頭上滿是汗水</li>
+    <li>image->[PAWN_nameFull]在[OBJECT_label]上題上[PAWN_possessive]名字，[circumstance_group]</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼神閃閃發光</li>
+    <li>circumstance_phrase->一邊擦去[PAWN_possessive]額頭上的汗水</li>
     <li>circumstance_phrase->身上沾滿污垢</li>
     <li>circumstance_phrase->燦爛的笑著</li>
-    <li>circumstance_phrase->臉上掛著滿足的表情</li>
-    <li>desc_sentence->[OBJECT_label]微微散發著光芒。</li>
+    <li>circumstance_phrase->[PAWN_possessive]臉上掛著滿足的表情</li>
+    <li>desc_sentence->[OBJECT_label]散發著柔和的[Color]色光芒。</li>
     <li>desc_sentence->[OBJECT_label]精緻巧妙。</li>
     <li>desc_sentence->[PAWN_nameDef]看起來不費力的就將[OBJECT_label]抬起。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]對[OBJECT_label]的精妙投以讚嘆的眼神。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]對這項裝置的精妙投以讚嘆的眼神。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]敬畏的凝視著。</li>
   </CompletedLongCraftingProject.rulePack.rulesStrings>
   
@@ -217,15 +217,15 @@
     <li>image->[PAWN_nameFull]開啟一具空的休眠艙，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]將自己封印進了休眠艙，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]透過艙門看著這個即將告別的世界，[circumstance_group]</li>
-    <li>circumstance_phrase->心中帶著一點緊張</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->陷入了沉思</li>
-    <li>circumstance_phrase->凝視著遠方</li>
+    <li>circumstance_phrase->凝視著遠方的[TerrainFeature]</li>
     <li>circumstance_phrase->對自己呢喃</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在現場附近休息。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]抵達了附近。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在現場附近休息。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]正在逼近。</li>
     <li>desc_sentence->[PAWN_nameDef]下定了決心。</li>
     <li>desc_sentence->[PAWN_nameDef]明顯受了傷。</li>
-    <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
+    <li>desc_sentence->遠方的空中躍動著美麗的[Color]色極光。</li>
     <li>desc_sentence->[Quantity_adjphrase]具裝滿了的休眠艙放置在附近。</li>
   </EnteredCryptosleep.rulePack.rulesStrings>
   
@@ -252,19 +252,19 @@
   <GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]成為了[SKILL_label]方面的大師</li>
     <li>image->[PAWN_nameFull][circumstance_group]苦練[SKILL_label]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]閱讀[SKILL_label]相關的書籍。</li>
-    <li>image->[PAWN_nameFull][circumstance_group]正在接受[SKILL_label]相關的訓練</li>
+    <li>image->[PAWN_nameFull][circumstance_group]閱讀[SKILL_label]相關的書籍</li>
+    <li>image->[PAWN_nameFull]正[circumstance_group]接受[SKILL_label]相關的訓練</li>
     <li>image->[PAWN_nameFull][circumstance_group]埋頭苦幹</li>
     <li>image->[PAWN_nameFull][circumstance_group]完成了計畫</li>
     <li>circumstance_phrase->滿頭大汗地</li>
     <li>circumstance_phrase->疲憊不堪地</li>
-    <li>circumstance_phrase->全神貫注地</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->不耐煩地</li>
     <li>desc_sentence->現場散佈著[Quantity_adjphrase]個失敗的作品。</li>
     <li>desc_sentence->現場散佈著[Quantity_adjphrase]本相關的書籍。</li>
     <li>desc_sentence->[PAWN_possessive]能力在工作中體現出來了。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]投以讚嘆的眼神。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]投以讚嘆的眼神。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]投以讚嘆的眼神。</li>
     <li>desc_sentence->[Quantity_adjphrase]個古代大師的靈魂正從天上看著。</li>
   </GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
   
@@ -293,21 +293,21 @@
   <GainedMasterSkillWithPassion.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]成為了[SKILL_label]方面的大師</li>
     <li>image->[PAWN_nameFull][circumstance_group]苦練[SKILL_label]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]閱讀[SKILL_label]相關的書籍。</li>
-    <li>image->[PAWN_nameFull][circumstance_group]正在接受[SKILL_label]相關的訓練</li>
+    <li>image->[PAWN_nameFull][circumstance_group]閱讀[SKILL_label]相關的書籍</li>
+    <li>image->[PAWN_nameFull]正[circumstance_group]接受[SKILL_label]相關的訓練</li>
     <li>image->[PAWN_nameFull][circumstance_group]埋頭苦幹</li>
     <li>image->[PAWN_nameFull][circumstance_group]完成了計畫</li>
-    <li>circumstance_phrase->帶著滿足的眼神</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
     <li>circumstance_phrase->快樂地</li>
-    <li>circumstance_phrase->微笑著</li>
-    <li>circumstance_phrase->熱情地</li>
+    <li>circumstance_phrase->[VerbFriendly]著</li>
+    <li>circumstance_phrase->興高采烈地大喊著</li>
     <li>circumstance_phrase->滿頭大汗地</li>
     <li>circumstance_phrase->疲憊不堪地</li>
     <li>desc_sentence->現場散佈著[Quantity_adjphrase]個失敗的作品。</li>
     <li>desc_sentence->現場散佈著[Quantity_adjphrase]本相關的書籍。</li>
     <li>desc_sentence->[PAWN_possessive]能力在工作中體現出來了。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]投以讚嘆的眼神。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]投以讚嘆的眼神。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]投以讚嘆的眼神。</li>
     <li>desc_sentence->[Quantity_adjphrase]個古代大師的靈魂正從天上看著。</li>
   </GainedMasterSkillWithPassion.rulePack.rulesStrings>
   
@@ -331,21 +331,19 @@
     <li>desc_sentence->A line of uncountable [Animal]s waits to be tamed by [HUMAN_nameDef].</li>
   -->
   <IncreasedMenagerie.rulePack.rulesStrings>
-    <li>tale_noun->[HUMAN_nameDef]正在馴服動物</li>
-    <li>tale_noun->[HUMAN_nameDef]正在馴服動物</li>
-    <li>tale_noun->[HUMAN_nameDef]正在馴服動物</li>
-    <li>tale_noun->[HUMAN_nameDef]被一群動物所跟隨</li>
+    <li>tale_noun(p=3)->[HUMAN_nameDef]又招募了一隻動物，讓[HUMAN_possessive][AnimalGroup]動物日漸壯大</li>
+    <li>tale_noun->[HUMAN_nameDef]被[AnimalGroup]動物跟隨著</li>
     <li>tale_noun->[HUMAN_nameDef]馴服了[ANIMAL_nameDef]</li>
     <li>image->[HUMAN_nameFull][circumstance_group]馴服了[ANIMAL_nameFull]</li>
     <li>image->[HUMAN_nameFull][circumstance_group]提供一些食物給[ANIMAL_nameFull]</li>
-    <li>image->[HUMAN_nameFull][circumstance_group]對[ANIMAL_label]說著悄悄話</li>
+    <li>image->[HUMAN_nameFull][circumstance_group]對膽怯的[ANIMAL_label]說著悄悄話</li>
     <li>image->[HUMAN_nameFull][circumstance_group]安撫一頭野生的[ANIMAL_label]</li>
     <li>circumstance_phrase->萬般小心地</li>
     <li>circumstance_phrase->帶著親切的笑容</li>
     <li>circumstance_phrase->疲勞但開心地</li>
-    <li>circumstance_phrase->在一群動物的包圍中</li>
+    <li>circumstance_phrase->在[AnimalGroup]動物的簇擁下</li>
     <li>desc_sentence->[HUMAN_nameDef]被數不清的[Animal]給包圍。</li>
-    <li>desc_sentence->[ANIMAL_nameDef]走去和牠的族群會合。</li>
+    <li>desc_sentence->[ANIMAL_nameDef]正走去和[AnimalGroup]同類會合。</li>
     <li>desc_sentence->現場有著[Animal]和[Animal]兩群動物。</li>
     <li>desc_sentence->一列數不清的[Animal]排隊等著[HUMAN_nameDef]馴服。</li>
   </IncreasedMenagerie.rulePack.rulesStrings>
@@ -369,19 +367,19 @@
     <li>desc_sentence->[Quantity_adjphrase] [Enemy]s are awestruck by the scene.</li>
   -->
   <Meditated.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef]陷入了沉思</li>
-    <li>image->[PAWN_nameFull]坐在[TreeType]樹下，[circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef]正在冥想</li>
+    <li>image->[PAWN_nameFull]坐在[TreeType]下，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]靜坐著，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]望著遠處，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]閉上眼睛，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]閉上[PAWN_possessive]眼睛，[circumstance_group]</li>
     <li>circumstance_phrase->歸於寧靜</li>
     <li>circumstance_phrase->帶著祥和的微笑</li>
-    <li>circumstance_phrase->面無表情</li>
+    <li>circumstance_phrase->[VerbFriendly]著</li>
     <li>circumstance_phrase->散發出微微的光芒</li>
-    <li>circumstance_phrase->被奇妙的光暈所包覆</li>
+    <li>circumstance_phrase->被[Color]色的光暈所包覆</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]凝視著[PAWN_objective]。</li>
-    <li>desc_sentence->[PAWN_pronoun]被[Quantity_adjphrase]頭[Animal]所包圍。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]平靜的休息著。</li>
+    <li>desc_sentence->[PAWN_pronoun]被[Quantity_adjphrase]隻[Animal]所包圍。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]平靜的休息著。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]對這幅景象心生敬畏。</li>
   </Meditated.rulePack.rulesStrings>
   
@@ -414,15 +412,15 @@
     <li>image->[PAWN_nameFull]協調採礦隊伍開採[MATERIAL_label]礦脈，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]仔細的檢查一個[MATERIAL_label]礦脈，[circumstance_group]</li>
     <li>circumstance_phrase->汗流浹背</li>
-    <li>circumstance_phrase->雙眼炯炯有神</li>
-    <li>circumstance_phrase->臉上掛著微笑</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
     <li>circumstance_phrase->燦爛的笑著</li>
-    <li>circumstance_phrase->臉上掛著滿足的表情</li>
+    <li>circumstance_phrase->[PAWN_possessive]臉上掛著滿足的表情</li>
     <li>desc_sentence->[Quantity_adjphrase]名[ally]提供了幫助。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在附近遊蕩。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在附近遊蕩。</li>
     <li>desc_sentence->遠處有著一座[Community]。</li>
     <li>desc_sentence->遠處還能看見[Quantity_adjphrase]條礦脈。</li>
-    <li>desc_sentence->遠處可以看見幾顆樹木。</li>
+    <li>desc_sentence->遠處可以看見[TerrainFeature]。</li>
     <li>desc_sentence->[PAWN_nameDef]在工作中渾身沾滿汗水和沙塵。</li>
   </MinedValuable.rulePack.rulesStrings>
   
@@ -457,7 +455,7 @@
   <PlayedGame.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]正透過[OBJECT_label]放鬆</li>
     <li>tale_noun->[PAWN_nameDef]正在用[OBJECT_label]娛樂</li>
-    <li>tale_noun->[PAWN_nameDef]正在[OBJECT_label]找樂子</li>
+    <li>tale_noun->[PAWN_nameDef]正在[OBJECT_label]讓[PAWN_objective]自己找樂子</li>
     <li>image->[PAWN_nameFull]坐在椅子上等待，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]倚靠在[OBJECT_label]上，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]坐在[OBJECT_label]旁，[circumstance_group]</li>
@@ -467,18 +465,18 @@
     <li>circumstance_phrase->伸展放鬆[PAWN_possessive]身體</li>
     <li>circumstance_phrase->計畫[PAWN_possessive]下一步</li>
     <li>circumstance_phrase->輕輕的按摩[PAWN_possessive]手腕</li>
-    <li>circumstance_phrase->低頭沉思</li>
-    <li>circumstance_phrase->帶著期待的眼神</li>
-    <li>circumstance_phrase->開懷大笑</li>
-    <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情[angstyverb]</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的眼神</li>
+    <li>circumstance_phrase->[angstyverb]</li>
+    <li>desc_sentence->遠方的空中躍動著美麗的[Color]色極光。</li>
     <li>desc_sentence->遠處可見一座[Community]。</li>
-    <li>desc_sentence->遠處可見一座山丘。</li>
+    <li>desc_sentence->遠處可以看見[TerrainFeature]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]開心的玩在一起。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在一旁玩耍。</li>
-    <li>desc_sentence->[PAWN_nameDef]散發出微弱的光芒。</li>
-    <li>desc_sentence->[PAWN_nameDef]正在吹噓自己的成績。</li>
-    <li>desc_sentence->[PAWN_nameDef]格外引人注目。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]被擊敗後換下場。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在一旁玩耍。</li>
+    <li>desc_sentence->[PAWN_nameDef]散發出[Color]色的光芒。</li>
+    <li>desc_sentence->[PAWN_nameDef]的五官被畫得十分誇張。</li>
+    <li>desc_sentence->[PAWN_nameDef]的身影高聳於整個場景之上。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]因落敗而垂頭喪氣。</li>
   </PlayedGame.rulePack.rulesStrings>
   
   <!-- EN: prayed -->
@@ -504,17 +502,17 @@
     <li>tale_noun->[PAWN_nameDef]正在祈禱</li>
     <li>tale_noun->[PAWN_nameDef]正向某股神秘力量禱告</li>
     <li>image->[PAWN_nameFull]望著遠處，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]閉上眼睛，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]雙手合十，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]閉上[PAWN_possessive]眼睛，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]合起[PAWN_possessive]雙手，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]凝望天空，[circumstance_group]</li>
     <li>circumstance_phrase->歸於寧靜</li>
     <li>circumstance_phrase->輕聲呢喃</li>
     <li>circumstance_phrase->表情充滿希望</li>
     <li>circumstance_phrase->散發出微微的光芒</li>
-    <li>circumstance_phrase->被奇妙的光暈所包覆</li>
+    <li>circumstance_phrase->被[Color]色的光暈所包覆</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]凝視著[PAWN_objective]。</li>
-    <li>desc_sentence->[PAWN_pronoun]被[Quantity_adjphrase]頭[Animal]所包圍。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]平靜的休息著。</li>
+    <li>desc_sentence->[PAWN_pronoun]被[Quantity_adjphrase]隻[Animal]所包圍。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]平靜的休息著。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]對這幅景象心生敬畏。</li>
   </Prayed.rulePack.rulesStrings>
   
@@ -542,12 +540,12 @@
     <li>image->[CARRIER_nameFull]將[SLEEPER_nameDef]放進了休眠艙，[circumstance_group]</li>
     <li>image->[CARRIER_nameFull]一邊撐著[SLEEPER_nameDef]一邊開啟一具空的休眠艙，[circumstance_group]</li>
     <li>image->[CARRIER_nameFull]將[SLEEPER_nameDef]的休眠艙封印好，[circumstance_group]</li>
-    <li>image->[CARRIER_nameFull]在離開[SLEEPER_nameDef]的休眠艙前，朝內部望了一眼，[circumstance_group]</li>
-    <li>circumstance_phrase->內心有些動搖</li>
+    <li>image->[CARRIER_nameFull]轉身離去，[SLEEPER_nameDef]隔著休眠艙的艙壁望著，[circumstance_group]</li>
+    <li>circumstance_phrase(p=3)->帶著[AdjectiveAny]的表情</li>
     <li>circumstance_phrase->心中若有所思</li>
-    <li>circumstance_phrase->心中若有所思</li>
-    <li>circumstance_phrase->表情十分凝重</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在現場附近休息。</li>
+    <li>circumstance_phrase->凝視著遠方的[TerrainFeature]</li>
+    <li>circumstance_phrase->兩人之間氣氛明顯緊繃</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在現場附近休息。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]抵達了附近。</li>
     <li>desc_sentence->[CARRIER_nameDef]下定了決心。</li>
     <li>desc_sentence->[SLEEPER_nameDef]明顯受傷了。</li>
@@ -578,18 +576,18 @@
     <li>tale_noun->[TAKER_nameDef]剝光了[STRIPPED_nameDef]</li>
     <li>image->[TAKER_nameFull]公然的脫掉了[STRIPPED_nameFull]的衣服，[circumstance_group]</li>
     <li>image->[TAKER_nameFull]脫下了[STRIPPED_nameFull]的衣服，[circumstance_group]</li>
-    <li>image->[TAKER_nameFull]站在赤裸裸的[STRIPPED_nameFull]旁邊，懷著一手衣服，[circumstance_group]</li>
+    <li>image->[TAKER_nameFull]抱著滿懷的[Apparel]，站在一絲不掛的[STRIPPED_nameFull]旁邊，[circumstance_group]</li>
     <li>image->[TAKER_nameFull]耐心等待著[STRIPPED_nameFull]脫下[STRIPPED_possessive]衣服，[circumstance_group]</li>
     <li>circumstance_phrase->彷彿這是理所當然的事</li>
     <li>circumstance_phrase->毫無半點羞恥感</li>
     <li>circumstance_phrase->絲毫不忌諱他人的目光</li>
     <li>circumstance_phrase->沒有什麼特別的理由</li>
     <li>circumstance_phrase->一旁的動物疑惑的看著</li>
-    <li>desc_sentence->[STRIPPED_nameDef]明顯很激動。</li>
+    <li>desc_sentence->[STRIPPED_nameDef]明顯起了生理反應。</li>
     <li>desc_sentence->[STRIPPED_nameDef]被不知哪裡來的水分所覆蓋。</li>
     <li>desc_sentence->[STRIPPED_nameDef]不由自主的大口喘氣。</li>
     <li>desc_sentence->[STRIPPED_nameDef]正撫弄著一叢灌木。</li>
-    <li>desc_sentence->[STRIPPED_nameDef]的臉上充滿著滿足。</li>
+    <li>desc_sentence->[STRIPPED_nameDef]身上只剩下[AdjectiveAngsty]的表情。</li>
   </Stripped.rulePack.rulesStrings>
   
   <!-- EN: visited grave -->
@@ -620,19 +618,19 @@
     <li>image->[VISITOR_nameFull]站在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
     <li>image->[VISITOR_nameFull]坐在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
     <li>image->[VISITOR_nameFull]靠在[CORPSE_nameFull]的墳邊，[circumstance_group]</li>
-    <li>image->[VISITOR_nameFull]讀著[CORPSE_nameFull]的墳墓上的題字[circumstance_group]</li>
-    <li>image->[VISITOR_nameFull]看著[CORPSE_nameFull]的墳墓上的圖畫[circumstance_group]</li>
-    <li>circumstance_phrase->表情十分凝重</li>
+    <li>image->[VISITOR_nameFull]讀著[CORPSE_nameFull]的墳墓上的題字，[circumstance_group]</li>
+    <li>image->[VISITOR_nameFull]看著[CORPSE_nameFull]的墳墓上的圖畫，[circumstance_group]</li>
+    <li>circumstance_phrase->帶著[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->陷入了沉思</li>
-    <li>circumstance_phrase->凝視著遠方</li>
+    <li>circumstance_phrase->凝視著遠方的[TerrainFeature]</li>
     <li>circumstance_phrase->小聲的說出幾句悼文</li>
-    <li>desc_sentence->遠方的空中躍動著美麗的極光。</li>
+    <li>desc_sentence->遠方的空中躍動著美麗的[Color]色極光。</li>
     <li>desc_sentence->遠方，一座[Community]被覆蓋在白雪之中。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著和善的微笑站在[VISITOR_nameDef]身旁。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著憂愁的神情看著現場。</li>
-    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著憂愁的神情站在[VISITOR_nameDef]身旁。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在現場附近休息。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveFriendly]的表情看著現場。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveFriendly]的表情站在[VISITOR_nameDef]身旁。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveAngsty]的神情看著現場。</li>
+    <li>desc_sentence->一個像是[CORPSE_nameDef]的人影帶著[AdjectiveAngsty]的神情站在[VISITOR_nameDef]身旁。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在現場附近休息。</li>
   </VisitedGrave.rulePack.rulesStrings>
   
 </LanguageData>

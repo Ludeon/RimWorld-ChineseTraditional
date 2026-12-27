@@ -23,23 +23,23 @@
     <li>commentedabout->told a joke about</li>
   -->
   <Chitchat.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]與[RECIPIENT_nameDef][talkedabout]。</li>
-    <li>r_logentry(p=0.8)->[INITIATOR_nameDef]向[RECIPIENT_nameDef][commentedabout]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout][subject]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]與[RECIPIENT_nameDef][talkedabout][subject]。</li>
+    <li>r_logentry(p=0.8)->[INITIATOR_nameDef]向[RECIPIENT_nameDef][commentedabout][subject]。</li>
     <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicLight]</li>
     <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
-    <li>talkedabout(p=4)->聊了關於[subject]的事</li>
-    <li>talkedabout->小聊了關於[subject]的事</li>
-    <li>talkedabout->談到了關於[subject]的事</li>
-    <li>talkedabout->聊到了關於[subject]的事</li>
-    <li>talkedabout->談論了關於[subject]的事</li>
-    <li>talkedabout->交換了對於[subject]的看法</li>
-    <li>talkedabout->談論了對於[subject]的看法</li>
-    <li>commentedabout->說了些有關[subject]的事</li>
-    <li>commentedabout->聊了句有關[subject]的事</li>
-    <li>commentedabout->評論了[subject]一事</li>
-    <li>commentedabout->發表了關於[subject]的評論</li>
-    <li>commentedabout->說了個關於[subject]的笑話</li>
+    <li>talkedabout(p=4)->閒聊起</li>
+    <li>talkedabout->聊了一會兒</li>
+    <li>talkedabout->談到了</li>
+    <li>talkedabout->天南地北地聊起</li>
+    <li>talkedabout->談論了</li>
+    <li>talkedabout->開玩笑地聊起</li>
+    <li>talkedabout->打趣地聊起</li>
+    <li>commentedabout->說起了</li>
+    <li>commentedabout->提了一句</li>
+    <li>commentedabout->評論了</li>
+    <li>commentedabout->評論起</li>
+    <li>commentedabout->開玩笑地說起</li>
   </Chitchat.logRulesInitiator.rulesStrings>
   
   <!-- EN: deep talk -->
@@ -61,18 +61,18 @@
     <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
   -->
   <DeepTalk.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]與[RECIPIENT_nameDef][talkedabout]。</li>
-    <li>talkedabout->聊了關於[subject]的事</li>
-    <li>talkedabout->小聊了關於[subject]的事</li>
-    <li>talkedabout->談到了關於[subject]的事</li>
-    <li>talkedabout->聊到了關於[subject]的事</li>
-    <li>talkedabout->談論了關於[subject]的事</li>
-    <li>talkedabout->交換了對於[subject]的看法</li>
-    <li>talkedabout->談論了對於[subject]的看法</li>
-    <li>talkedabout->小聲的談論了對於[subject]的看法</li>
-    <li>talkedabout->深度的討論了對於[subject]的看法</li>
-    <li>talkedabout->交流了彼此對[subject]的意見</li>
+    <li>r_logentry->[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout][subject]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]與[RECIPIENT_nameDef][talkedabout][subject]。</li>
+    <li>talkedabout->溝通了想法，主題是</li>
+    <li>talkedabout->交換了想法，主題是</li>
+    <li>talkedabout->交流了意見，主題是</li>
+    <li>talkedabout->分享了看法，主題是</li>
+    <li>talkedabout->分享了信念，主題是</li>
+    <li>talkedabout->探討了</li>
+    <li>talkedabout->真誠地談論了</li>
+    <li>talkedabout->輕聲談論了</li>
+    <li>talkedabout->深入談論了</li>
+    <li>talkedabout->產生了共鳴，主題是</li>
     <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicHeavy]</li>
     <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
   </DeepTalk.logRulesInitiator.rulesStrings>
@@ -108,7 +108,8 @@
   -->
   <Insult.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=3)->[INITIATOR_nameDef][insulted]了[target]的[characteristic]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]把[target]拿來和[insultcomparison]比較。</li>
+    <li>r_logentry->[INITIATOR_nameDef]把[target]比作[insultcomparison]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]罵[target]是[insultcomparison]。</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef]說[target]是假偶像崇拜者。</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef]暗指[target]已對黃金立方體著魔。</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef][insulted]了黃金立方體。</li>
@@ -117,12 +118,12 @@
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
     <li>target->[RECIPIENT_nameDef]的[PersonFamily]</li>
     <li>insulted(p=3)->羞辱</li>
-    <li>insulted->公然的羞辱</li>
+    <li>insulted->公然地羞辱</li>
     <li>insulted->大聲羞辱</li>
-    <li>insulted->咄咄逼人的羞辱</li>
-    <li>insulted->直接的羞辱</li>
-    <li>insulted->惡毒的羞辱</li>
-    <li>insulted->公然的侮辱</li>
+    <li>insulted->咄咄逼人地羞辱</li>
+    <li>insulted->直接地羞辱</li>
+    <li>insulted->惡毒地羞辱</li>
+    <li>insulted->公然地侮辱</li>
     <li>insulted->誹謗</li>
     <li>insulted->貶低</li>
     <li>insulted->譏諷</li>
@@ -157,7 +158,7 @@
     <li>r_logentry->[INITIATOR_nameDef][complimented]了[RECIPIENT_nameDef]的[characteristic]。</li>
     <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
     <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
-    <li>complimented(p=6)->讚美</li>
+    <li>complimented(p=3)->讚美</li>
     <li>complimented->稱讚</li>
     <li>complimented->稱讚</li>
     <li>complimented->稱讚</li>
@@ -194,7 +195,7 @@
     <li>madefunof->offered a backhanded compliment about</li>
   -->
   <Slight.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef][madefunof][target]的[characteristic].</li>
+    <li>r_logentry->[INITIATOR_nameDef][madefunof][target]的[characteristic]。</li>
     <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
     <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
@@ -203,13 +204,13 @@
     <li>madefunof->嘲笑</li>
     <li>madefunof->嘲笑</li>
     <li>madefunof->調侃</li>
-    <li>madefunof->拐個彎的嘲笑</li>
-    <li>madefunof->拐個彎的貶低</li>
+    <li>madefunof->拐個彎地嘲笑</li>
+    <li>madefunof->拐個彎地貶低</li>
     <li>madefunof->訕笑</li>
     <li>madefunof->譏笑</li>
     <li>madefunof->諷刺</li>
     <li>madefunof->冷嘲熱諷</li>
-    <li>madefunof->貼標籤到</li>
+    <li>madefunof->出言鄙視</li>
     <li>madefunof->吐槽</li>
   </Slight.logRulesInitiator.rulesStrings>
   

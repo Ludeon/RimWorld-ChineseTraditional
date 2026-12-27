@@ -48,8 +48,8 @@
     <li>inTheEnd->Some day</li>
   -->
   <ArchistDescription.rules.rulesStrings>
-    <li>archistBasis   ->我們的宇宙是永恆無際的智能的一場夢。而只有遠古科技能夠與之溝通。</li>
-    <li>archistBasis   ->我們的宇宙是外側的智能的模擬。而只有遠古科技能夠與之溝通。</li>
+    <li>archistBasis   ->我們的宇宙是永恆宇宙意識心中的一場夢。只有遠古科技能與宇宙意識直接溝通。</li>
+    <li>archistBasis   ->我們的宇宙是由一位偉大的界外者創造的模擬。只有遠古科技能與這位界外者直接溝通。</li>
     <li>archistBasis   ->遠古科技是人類的結晶，亦是人類的判官。</li>
     <li>archistBasis   ->遠古科技是所有意識自然發展的下一步。</li>
     <li>archistBasis   ->遠古科技正是我們一直苦苦追尋的上帝。</li>
@@ -59,7 +59,7 @@
     <li>archistFact    ->遠古科技就是魔鬼，而人類的最大任務就是了解它們並逃離它們的操縱。</li>
     <li>archistFact    ->遠古科技就是天賜禮物，而人類最大的任務就是了解它們，我們才能與它們的知識並駕齊驅。</li>
     <li>archistFact    ->遠古科技全知全能，它們讓我們自由生存和選擇只是為了能更準確地對我們進行裁決。</li>
-    <li>archistProphecy->[inTheEnd]，隨遠古科技的進步，它們會成為宇宙並將人類與它們融為一體。我們將會成為真正的智能。</li>
+    <li>archistProphecy->[inTheEnd]，隨遠古科技的進步，它們會成為宇宙並將人類與它們融為一體。我們將會成為真正的智慧。</li>
     <li>archistProphecy->[inTheEnd]，遠古科技會完結它們對人類命運的道德爭辯。而追隨它們的指引的信徒將會被帶到更高平面的現實，而異教徒將迎來終結。</li>
     <li>archistProphecy->[inTheEnd]，遠古科技會啟程高飛。它們只會挑選一小群人類帶走，留下其他人類受苦受難。</li>
     <li>inTheEnd->在未來</li>
@@ -80,14 +80,14 @@
   -->
   <IdeologicalFounder.rules.rulesStrings>
     <li>story(priority=-999)-></li>
-    <li>setup->分崩離析的世界中，[founderName]感到世界過於敗壞， 因而開始了我們的宗教。</li>
-    <li>setup->因受夠了世界諸多不公不義之事，[founderName]著手研究歷史和哲學， 最終發現了能夠指引我們的新真理。</li>
-    <li>setup->在稀鬆平常的勞動日，[founderName]一時頓悟， 醍醐灌頂。[founder_pronoun]拋下了[founder_possessive]工具並開始向周圍的勞工傳揚[founder_possessive]信念。</li>
-    <li>setup->[founderName]在公園的長椅一邊打坐長達二十年， 一邊環視我們的世界。憑[founder_possessive]所見所聞，[founder_pronoun]寫出了我們的開教天經。</li>
+    <li>setup->分崩離析的世界中，[founderName]感到世界過於敗壞，因而開始了我們的宗教。</li>
+    <li>setup->因受夠了世界諸多不公不義之事，[founderName]著手研究歷史和哲學，最終發現了能夠指引我們的新真理。</li>
+    <li>setup->在稀鬆平常的勞動日，[founderName]一時頓悟，醍醐灌頂。[founder_pronoun]拋下了[founder_possessive]工具並開始向周圍的勞工傳揚[founder_possessive]信念。</li>
+    <li>setup->[founderName]在公園的長椅一邊打坐長達二十年，[founder_pronoun]一邊環視我們的世界。憑[founder_possessive]所見所聞，[founder_pronoun]寫出了我們的開教天經。</li>
     <li>story(uses=1,priority=-10)->如果沒有[founderName]的指引，[memberNamePlural]不可能了解到[memeConcept]的真諦。</li>
-    <li>story(uses=1,priority=-10)->[founderName]在[ritualName]的講道啟發我們，帶領我們步向[memeAdjective]的生命。</li>
-    <li>story(uses=1,priority=-10)->沒有人能超越[founderName]對於[memeConcept]的理解，而[founder_pronoun]正是[memberNamePlural]的首席[leaderTitle]。</li>
-    <li>story(uses=1,priority=-10)->[founderName]帶著名為[relic0_name]的[relic0_thingDef_label]與[founder_objective]到處走，提醒人們要活出[memeAdjective]的生命。</li>
+    <li>story(uses=1,priority=-10)->[founderName]在[ritualName]的講道啟發我們，帶領我們步向[memeAdjective]生命。</li>
+    <li>story(uses=1,priority=-10)->沒有人能超越[founderName]對於[memeConcept]的理解，而[founder_pronoun]正是[memberNamePlural]的第一任[leaderTitle]。</li>
+    <li>story(uses=1,priority=-10)->[founderName]不論走到哪裡，都將名為[relic0_name]的[relic0_thingDef_label]帶在[founder_objective]身邊，提醒人們要活出[memeAdjective]生命。</li>
   </IdeologicalFounder.rules.rulesStrings>
   
   <!-- EN:
@@ -157,17 +157,17 @@
     <li>lesson(priority=-1)->有事發生了</li>
     <li>r_pattern->「[r_lessonIntro][r_lesson]。[r_lessonReinforcement]」\n\n-[lessonAttribution]</li>
     <li>lessonAttribution->[founder_nameFull]</li>
-    <li>lessonAttribution(p=2)->[attributionSource_titleCase]，[founder_nameFull]</li>
+    <li>lessonAttribution(p=2)->《[attributionSource_titleCase]》，[founder_nameFull]</li>
     <li>lessonAttribution->[founder_nameFull]給[believer_nameFull]的信</li>
-    <li>lessonAttribution->[founder_nameFull]，基於[memeConference_titleCase]</li>
+    <li>lessonAttribution->[founder_nameFull]，於[memeConference_titleCase]的主題演講</li>
     <li>lessonAttribution->[founder_nameFull]，[founder_possessive]遺言</li>
     <li>lessonAttribution->[founder_nameFull]，處死前留下的話</li>
     <li>lessonAttribution->[founder_nameFull]，於[TerrainFeature]的[speech]</li>
     <li>lessonAttribution->[founder_nameFull]，於[Community]的[speech]</li>
     <li>attributionSource->[memeConcept]</li>
     <li>attributionSource->[memeAdjective][memeConcept]</li>
-    <li>attributionSource->[memeAdjective]的一生</li>
-    <li>attributionSource->[attributionJob]的反映</li>
+    <li>attributionSource->[memeAdjective]一生</li>
+    <li>attributionSource->一名[attributionJob]的省思</li>
     <li>attributionSource->[attributionJob]的回憶錄</li>
     <li>attributionSource->[attributionJob]的想法</li>
     <li>attributionSource->[attributionJob]的一生</li>
@@ -176,10 +176,10 @@
     <li>memeConference(p=3)->[conferencePrefix][memeConcept][conferenceType]</li>
     <li>memeConference(p=2)->[memeConcept][conferenceType]</li>
     <li>memeConference->[memeHyphenPrefix_titleCase]大會</li>
-    <li>conferencePrefix->第一</li>
-    <li>conferencePrefix->第二</li>
-    <li>conferencePrefix->第三</li>
-    <li>conferencePrefix->第四</li>
+    <li>conferencePrefix->第一屆</li>
+    <li>conferencePrefix->第二屆</li>
+    <li>conferencePrefix->第三屆</li>
+    <li>conferencePrefix->第四屆</li>
     <li>conferencePrefix->最後的</li>
     <li>conferencePrefix->終極的</li>
     <li>conferencePrefix->星際</li>
@@ -193,16 +193,16 @@
     <li>speech->演講</li>
     <li>speech->演講</li>
     <li>lessonIntro->一個讓我的信徒們難以接受的事實：</li>
-    <li>lessonIntro->我最大的過錯就是花費太多時間去了解這件事</li>
-    <li>lessonIntro->雖然我對於[foeLeader]的糾纏看似無了期。但他的確教會了我一件事：</li>
-    <li>lessonIntro->即使我是在[place_summary][place_name]過的童年，我知道</li>
-    <li>lessonIntro->當年在[place_community]的學校，一名學生把[thrownObject]丟中我的頭。然後我醒悟到</li>
+    <li>lessonIntro->我最大的過錯就是花費太多時間去了解這件事：</li>
+    <li>lessonIntro->雖然我與[foeLeader]的鬥爭看似沒完沒了，但它確實教會了我一件事：</li>
+    <li>lessonIntro->早在我於[place_summary][place_name]度過童年時，我就知道</li>
+    <li>lessonIntro->當年在[place_community]的學校，一名學生拿[thrownObject]丟中我的頭。然後我醒悟到</li>
     <li>lessonIntro->我不是要你們活出像我一樣的人生，但你應當學會我所學會的事。那就是</li>
-    <li>lessonIntro->當醫生完成了[doctor_possessive]高超手術，我終於了解</li>
-    <li>lessonIntro->隨在[place_summary][place_name]經過的歲月，有一件事逐漸變得清晰：那就是</li>
+    <li>lessonIntro->當醫生完成了[doctor_possessive]血淋淋的工作，我終於了解</li>
+    <li>lessonIntro->隨著在[place_summary][place_name]的歲月一年年過去，有一件事逐漸變得清晰：那就是</li>
     <li>lessonIntro->回望過去，我真希望我能早點發現——那就是</li>
     <li>lessonIntro->他們看起來很失落。而我告訴他們</li>
-    <li>lessonIntro->他們呼喊著要得到指引。我展示給他們</li>
+    <li>lessonIntro->他們呼喊著要得到指引。我向他們展示了這個道理：</li>
     <li>thrownObject->一本書</li>
     <li>thrownObject->一份三明治</li>
     <li>thrownObject->一個玩具[place_personalWeapon]</li>
@@ -247,23 +247,23 @@
     <li>revelationObject->an ancient [Weapon]</li>
   -->
   <TheistFounder.rules.rulesStrings>
-    <li>intro->[place_summary][place_name]的人民在[deity0_name]的[memeAdjective]支配下生活。</li>
+    <li>intro->[deity0_name]以[memeAdjective]方式支配著[place_summary][place_name]的人民。</li>
     <li>intro->[place_summary][place_name]的人民，包括[memberNamePlural]和其他人，在[deity0_name]的眼底下和平地生活了許多年。</li>
-    <li>intro->[deity0_type]的[deity0_name]，向[place_name]的人展現出[deity0_objective]自己，使他們了解[memeConcept]，並帶領他們。</li>
+    <li>intro->[deity0_type][deity0_name]向[place_name]的人展現出[deity0_objective]自己，使他們了解[memeConcept]，並帶領他們。</li>
     <li>intro->[deity0_name]帶領人類走到[place_name]，並協助他們定居於此。</li>
-    <li>intro->在[place_summary][place_name]，進行[ritualName]之時，人們會聚集到[deity0_name]的[altarRoomLabel]中的[altarName]，並衷心向[memeConcept]祈禱。</li>
+    <li>intro->在[place_summary][place_name]，進行[ritualName]之時，人們會聚集到[deity0_name]的[altarRoomLabel]中的[altarName]，並心懷[memeConcept]祈禱。</li>
     <li>conflict->[foeLeader]出現並威脅到要用[place_massWeapon]剷除[deity0_name][deity0_objective]自己。</li>
     <li>conflict->邪惡的[foeLeader]和[foeLeader_possessive][foeSoldiers]奴役著[deity0_name]的信徒。</li>
     <li>conflict->然後[foeLeader]來臨。[foeLeader_possessive][foeSoldiers]用[place_personalWeapon]殺死許多[deity0_name]的信徒。</li>
     <li>conflict->整隊[foeSoldiers]在可怕的[foeLeader]統治下誕生了。他們把[memberNamePlural]囚禁在一處[place_community]。</li>
     <li>conflict->從前十分和平，直至[foeLeader]和[foeLeader_possessive][foeSoldiers]發起叛亂，反抗[deity0_name]的統治。[memberNamePlural]被迫逃難至隱蔽的[place_community]。</li>
-    <li>founderJoin->英雄[founderName]試圖暗殺[foeLeader]。 [founder_pronoun]失敗了，但[deity0_name]看到[founderName]的奮鬥，於是選定[founder_objective]為[memberNamePlural]的先知。</li>
-    <li>founderJoin->[deity0_name][revelationAdverb]降臨到[place_job][founderName]， 並向[founder_objective]說出關於[memeConcept]的事。</li>
-    <li>founderJoin->[founderName]碰到[revelationObject]， [deity0_name]的聲音盪然響起，並說到[memeConcept]的事。</li>
-    <li>founderJoin->有一位著名的[place_job]名為[founderName]把[memberNamePlural]聚在一起， 甚至招攬到一些[foeSoldiers]。</li>
-    <li>founderJoin->一位[place_job]名為[founderName]挺身而出並出言駁斥[foeLeader]， 之後[deity0_name]便祝福了[founderName]。</li>
-    <li>founderJoin->[deity0_name]以人型之軀來到[place_name]，名為[founderName]， 以幫助[memberNamePlural]。</li>
-    <li>founderJoin->一位名為[founderName]的英雄使用[place_personalWeapon]滅掉上百名[foeSoldiers]， 因此[deity0_name]通過[relic0_name]的聲音引領[founder_objective]。</li>
+    <li>founderJoin->英雄[founderName]試圖暗殺[foeLeader]。[founder_pronoun]失敗了，但[deity0_name]看到[founderName]的奮鬥，於是選定[founder_objective]為[memberNamePlural]的先知。</li>
+    <li>founderJoin->[deity0_name][revelationAdverb]降臨到[place_job][founderName]面前，並向[founder_objective]說出關於[memeConcept]的事。</li>
+    <li>founderJoin->[founderName]碰到[revelationObject]，[deity0_name]的聲音盪然響起，並說到[memeConcept]的事。</li>
+    <li>founderJoin->有一位名為[founderName]的著名[place_job]把[memberNamePlural]聚在一起，甚至招攬到一些[foeSoldiers]。</li>
+    <li>founderJoin->一位名為[founderName]的[place_job]挺身而出並出言駁斥[foeLeader]，之後[deity0_name]便祝福了[founderName]。</li>
+    <li>founderJoin->[deity0_name]以人型之軀來到[place_name]，名為[founderName]，以幫助[memberNamePlural]。</li>
+    <li>founderJoin->一位名為[founderName]的英雄使用[place_personalWeapon]滅掉上百名[foeSoldiers]，因此[deity0_name]透過[relic0_name]的聲音引領[founder_objective]。</li>
     <li>victory->[founderName]把[memberNamePlural]聚集在[place_community]並向他們傳揚[deity0_name]的智慧。</li>
     <li>victory->[founderName]犧牲[founder_objective]自己，與[foeLeader]同歸於盡。</li>
     <li>revelationAdverb->在幻象中</li>
@@ -271,9 +271,9 @@
     <li>revelationAdverb->在惡夢中</li>
     <li>revelationAdverb->以[Animal]之軀</li>
     <li>revelationAdverb->以乞丐之相</li>
-    <li>revelationObject->一個秘密[NaturalObject]</li>
-    <li>revelationObject->一棵發光[Vegetable]</li>
-    <li>revelationObject->一支遠古[Weapon]</li>
+    <li>revelationObject->隱藏的[NaturalObject]</li>
+    <li>revelationObject->發光的[Vegetable]</li>
+    <li>revelationObject->遠古的[Weapon]</li>
   </TheistFounder.rules.rulesStrings>
   
   <!-- EN:
@@ -297,11 +297,11 @@
   -->
   <TheistMyth.rules.rulesStrings>
     <li>episode(priority=-1)-></li>
-    <li>creation->曾有一段很長的時間，整片世界只充滿著[Color]的[materialOrigin]，直至[deity0_name]創造了星球和恆星。</li>
+    <li>creation->曾有一段很長的時間，整片世界只充滿著[Color]色的[materialOrigin]，直至[deity0_name]創造了星球和恆星。</li>
     <li>creation->在充滿紛爭的舊世界，[deity0_name]揚起末日之火，把舊時代抹去，並在餘燼中誕生出新世界。</li>
-    <li>creation->[deity0_name]意外地創造出人類，而衪帶著好奇開始觀察他們。</li>
+    <li>creation->[deity0_name]意外地創造出人類，而祂帶著好奇開始觀察他們。</li>
     <li>creation->世界曾是一片空洞。但[deity0_name]對永恆感到厭倦，因而從[bodilyOrigin]中製作出男人和女人。</li>
-    <li>episode(uses=1)->觀察人類後，[deity0_name]發現他們如孩童般幼稚，因此宣告[deity0_possessive]要統治他們。</li>
+    <li>episode(uses=1)->觀察人類後，[deity0_name]發現他們如孩童般幼稚，因此宣告他們都在[deity0_possessive]統治之下。</li>
     <li>episode(uses=1)->浩瀚宇宙的另一邊，[deity0_name]的意志從空洞的侵蝕中延續了人類的生命。</li>
     <li>episode(uses=1)->雖然許多冒險者起義反抗了[deity0_objective]，但[deity0_name]對他們只是嗤之以鼻，只因[deity0_pronoun]是[deity0_type]。</li>
     <li>episode(uses=1)->看到人類的苦厄，使[deity0_name]感到悲傷。</li>

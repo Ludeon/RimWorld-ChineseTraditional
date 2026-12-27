@@ -99,7 +99,7 @@
   -->
   <NamerGravship.rulePack.rulesStrings>
     <li>r_name(p=2)->[narrative_name]號</li>
-    <li>r_name(p=2)->[narrative_name][ship_word]</li>
+    <li>r_name(p=1)->[narrative_name][ship_word]</li>
     <li>r_name(p=0.5)->[Color][ship_word][ship_prefix]</li>
     <li>r_name(p=0.5)->[AdjectiveBadass][ship_word][ship_prefix]</li>
     <li>r_name(p=0.5)->[AdjectiveBadass][bird][ship_prefix]</li>
@@ -149,7 +149,7 @@
     <li>story_result->大災變</li>
     <li>story_result->廢墟</li>
     <li>story_result->欺騙</li>
-    <li>story_result->真面目</li>
+    <li>story_result->假象</li>
     <li>story_result->詐騙</li>
     <li>greekmyth_noun->奧德賽</li>
     <li>greekmyth_noun->奧德修斯</li>
@@ -160,6 +160,7 @@
     <li>greekmyth_noun->斯庫拉</li>
     <li>greekmyth_noun->荷米斯</li>
     <li>greekmyth_noun->阿爾哥英雄</li>
+    <li>greekmyth_noun->荷米斯</li>
     <li>greekmyth_noun->希路斯</li>
     <li>greekmyth_noun->阿基里斯</li>
     <li>greekmyth_noun->塞壬</li>
@@ -182,8 +183,8 @@
     <li>ship_word->巡防艦</li>
     <li>ship_word->輪船</li>
     <li>ship_word->太空梭</li>
-    <li>ship_word->郵輪</li>
-    <li>ship_word->運輸</li>
+    <li>ship_word->巡洋艦</li>
+    <li>ship_word->運輸艦</li>
     <li>ship_word->槳帆船</li>
     <li>ship_word->大帆船</li>
     <li>ship_word->長船</li>

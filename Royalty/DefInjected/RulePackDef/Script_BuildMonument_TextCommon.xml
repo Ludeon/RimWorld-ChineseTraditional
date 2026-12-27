@@ -29,16 +29,16 @@
   -->
   <QuestConstructionDescriptionCommon.rulePack.rulesStrings>
     <li>questDescription(askerIsNull==true)->收到一條來自匿名機械人格的神秘訊息，這條訊息要求你建造一個非常特殊的紀念碑。\n\n[commonEnding]</li>
-    <li>questDescription(asker_factionLeader==True)->[asker_faction_name]的[asker_faction_leaderTitle]，[asker_nameFull] 請求你建造一個紀念碑， [buildReason]。\n\n[commonEnding]</li>
-    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_faction_name]的[asker_royalTitleInCurrentFaction]， [asker_nameFull] 要求你建造一個紀念碑， [buildReason]。\n\n[commonEnding]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]請求你建造一個紀念碑，[buildReason]。\n\n[commonEnding]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_faction_name]的[asker_royalTitleInCurrentFaction][asker_nameFull]要求你建造一個紀念碑，[buildReason]。\n\n[commonEnding]</li>
     <li>asker2(askerIsNull==true)->遠古科技</li>
     <li>asker2(asker_factionLeader==True)->[asker_nameDef]</li>
     <li>asker2(asker_royalInCurrentFaction==True)->[asker_royalTitleInCurrentFaction]</li>
     <li>buildReason->以紀念[asker_possessive][PersonFamily]的[PersonalCharacteristic]</li>
-    <li>buildReason->以紀念[asker_possessive]自己的[PersonalCharacteristic]</li>
+    <li>buildReason->以紀念[asker_possessive][PersonalCharacteristic]</li>
     <li>buildReason->以侮辱[asker_possessive]對手的[PersonalCharacteristic]</li>
     <li>buildReason->以降低人們[ConceptAngsty]的感覺</li>
-    <li>buildReason->以表達[asker_pronoun]的[AdjectiveBadass]</li>
+    <li>buildReason->以彰顯[asker_pronoun][AdjectiveBadass]的一面</li>
     <li>buildReason->以紀念[asker_possessive]那些在戰鬥中犧牲的[asker_faction_pawnsPlural]</li>
     <li>buildReason->以紀念[asker_possessive][PersonFamily]</li>
     <li>buildReason->以表達對[PersonJob]們的尊敬</li>
@@ -108,7 +108,7 @@
     <li>construction(p=2)->建築物</li>
     <li>construction(p=2)->紀念性建築</li>
     <li>construction->紀念碑</li>
-    <li>construction->宏偉建築</li>
+    <li>construction->殿堂</li>
     <li>construction->設計</li>
     <li>construction->碑</li>
   </QuestConstructionNameCommon.rulePack.rulesStrings>

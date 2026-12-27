@@ -32,34 +32,34 @@
     <li>deflecting->glancing</li>
   -->
   <Combat_Deflect.rulePack.rulesStrings>
-    <li>r_logentry(p=0.5)->[INITIATOR_definite][damaged_past][atMaybe][RECIPIENT_definite][recipient_part0_label][deflected_result]。</li>
-    <li>r_logentry(p=0.3)->[INITIATOR_definite][skillAdvMaybe]用[implement][damaged_past][atMaybe][RECIPIENT_definite] [deflected_result]。</li>
-    <li>r_logentry(p=0.3)->[INITIATOR_definite][skillAdvMaybe][damaged_past][atMaybe][RECIPIENT_definite][deflected_result]。</li>
-    <li>r_logentry(p=0.1)->[INITIATOR_definite]，[skillDescMelee]，[damaged_past][RECIPIENT_definite]的[recipient_part0_label][deflected_result]。</li>
-    <li>r_logentry(p=0.1)->[INITIATOR_definite]用[implement]的[damaged_inf]打[RECIPIENT_definite][deflected_result]。</li>
+    <li>r_logentry(p=0.5)->[INITIATOR_definite]差點[damaged_past][atMaybe][RECIPIENT_definite]的[recipient_part0_label][deflected_result]。</li>
+    <li>r_logentry(p=0.3)->[INITIATOR_definite][skillAdvMaybe]用[implement]攻擊，差點[damaged_past][atMaybe][RECIPIENT_definite][deflected_result]。</li>
+    <li>r_logentry(p=0.3)->[INITIATOR_definite][skillAdvMaybe]攻擊，差點[damaged_past][atMaybe][RECIPIENT_definite][deflected_result]。</li>
+    <li>r_logentry(p=0.1)->[INITIATOR_definite][skillDescMelee]，差點[damaged_past][RECIPIENT_definite]的[recipient_part0_label][deflected_result]。</li>
+    <li>r_logentry(p=0.1)->[INITIATOR_definite]用[implement]對[RECIPIENT_definite]使出[damaged_inf]擊[deflected_result]。</li>
     <li>r_logentry(p=0.1)->[INITIATOR_definite][skillAdvMaybe]用[implement][damaged_inf][RECIPIENT_definite][deflected_result]。</li>
     <li>skillAdvMaybe-></li>
     <li>skillAdvMaybe->[skillAdv]</li>
     <li>atMaybe-></li>
-    <li>atMaybe->在</li>
+    <li>atMaybe->到</li>
     <li>deflected_result->，但[TOOL_label][deflected][harmlessly_opt]</li>
-    <li>deflected_result->，[RECIPIENT_possessive]裝甲[deflecting][harmlessly_opt]</li>
+    <li>deflected_result->，但[RECIPIENT_possessive]裝甲[deflecting][harmlessly_opt]</li>
     <li>harmlessly_opt(p=4)-></li>
     <li>harmlessly_opt->[harmlessly]</li>
     <li>harmlessly->，所以沒造成傷害</li>
     <li>harmlessly->，所以徒勞無功</li>
-    <li>deflected->打走了</li>
-    <li>deflected->只刮到了</li>
+    <li>deflected->被擋開了</li>
+    <li>deflected->只輕輕刮過</li>
     <li>deflected->滑開了</li>
-    <li>deflected->被掠過了</li>
+    <li>deflected->只輕輕擦過</li>
     <li>deflected->彈開了</li>
-    <li>deflected->掃過了</li>
+    <li>deflected->只從表面掠過</li>
     <li>deflecting->使傷害偏移了</li>
-    <li>deflecting->只刮到了</li>
-    <li>deflecting->滑開了</li>
-    <li>deflecting->被掠過了</li>
-    <li>deflecting->彈開了</li>
-    <li>deflecting->被掃過了</li>
+    <li>deflecting->只被刮到</li>
+    <li>deflecting->讓攻擊滑開了</li>
+    <li>deflecting->只被擦過</li>
+    <li>deflecting->將攻擊彈開了</li>
+    <li>deflecting->只被掠過</li>
   </Combat_Deflect.rulePack.rulesStrings>
   
   <!-- EN:
@@ -78,7 +78,7 @@
     <li>skillAdvMaybe->[skillAdv]</li>
     <li>result->但[RECIPIENT_definite]跳開了</li>
     <li>result->但被[RECIPIENT_definite]的假動作誤導了</li>
-    <li>result->但被巧妙的避開了</li>
+    <li>result->但被巧妙地避開了</li>
   </Combat_Dodge.rulePack.rulesStrings>
   
   <!-- EN:
@@ -156,7 +156,7 @@
     <li>failtype(p=5)->打空</li>
     <li>failtype->踉蹌</li>
     <li>failtype->絆倒</li>
-    <li>failtype->亂揮一通</li>
+    <li>failtype->失去章法</li>
     <li>failtype->手忙腳亂</li>
     <li>result(p=4)->但沒打中</li>
     <li>result->但只打中了空氣</li>

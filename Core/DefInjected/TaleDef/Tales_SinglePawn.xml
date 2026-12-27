@@ -31,7 +31,7 @@
   -->
   <AteRawHumanlikeMeat.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]生吃人肉</li>
-    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一名同伴</li>
+    <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一名人形同類的肉</li>
     <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著一支人類手臂</li>
     <li>image->[PAWN_nameFull][circumstance_group][eat_gerund]著血淋淋的人肉</li>
     <li>eat_gerund->啃蝕</li>
@@ -41,15 +41,15 @@
     <li>eat_gerund->咀嚼</li>
     <li>eat_gerund->吞食</li>
     <li>eat_gerund->吞食</li>
-    <li>circumstance_phrase->心情平靜地</li>
+    <li>circumstance_phrase->目標明確地</li>
     <li>circumstance_phrase->心中毫無羞愧地</li>
     <li>circumstance_phrase->心中帶點羞愧地</li>
     <li>circumstance_phrase->在眾人的目光下</li>
     <li>circumstance_phrase->津津有味地</li>
-    <li>circumstance_phrase->彷彿沒吃會死一樣貪婪地</li>
+    <li>circumstance_phrase->彷彿[PAWN_possessive]性命全靠這一餐般貪婪地</li>
     <li>desc_sentence->[PAWN_nameDef]滿臉鮮血。</li>
-    <li>desc_sentence->[PAWN_nameDef]吸吮著自己手指上的鮮血。</li>
-    <li>desc_sentence->[PAWN_nameDef]的腳下是成灘的血和肉屑。</li>
+    <li>desc_sentence->[PAWN_nameDef]吸吮著[PAWN_possessive]手指上的鮮血。</li>
+    <li>desc_sentence->[PAWN_nameDef]把[PAWN_possessive]胸前弄得滿是血和肉屑。</li>
     <li>desc_sentence->[PAWN_nameDef]站在一大灘血泊中。</li>
     <li>desc_sentence->[PAWN_nameDef]用著不懷好意的眼神打量著身邊的其他人。</li>
     <li>desc_sentence->那肉正在閃閃發光，看上去十分多汁。</li>
@@ -90,27 +90,27 @@
   -->
   <CraftedArt.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]創造了[THING_indefinite]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，創作著[THING_indefinite]。[quality_sentence]。[title_sentence]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，即將完成[THING_indefinite]的創作。[quality_sentence]。[title_sentence]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，打造著[THING_indefinite]。[quality_sentence]。[title_sentence]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，製造著[THING_indefinite]。[quality_sentence]。[title_sentence]</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，創作著[THING_indefinite]（[quality_sentence]，[title_sentence]）</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，即將完成[PAWN_possessive]作品[THING_indefinite]（[quality_sentence]，[title_sentence]）</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，打造著[THING_indefinite]（[quality_sentence]，[title_sentence]）</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，製造著[THING_indefinite]（[quality_sentence]，[title_sentence]）</li>
     <li>circumstance_phrase->全神貫注</li>
-    <li>circumstance_phrase->的臉上掛著滿足的表情</li>
+    <li>circumstance_phrase->在[PAWN_possessive]臉上掛著滿足的表情</li>
     <li>circumstance_phrase->坐在[PAWN_possessive]工作椅上</li>
-    <li>circumstance_phrase->滿腔熱血地</li>
+    <li>circumstance_phrase->滿腔熱血</li>
     <li>desc_sentence->周圍散佈著各種工具。</li>
     <li>desc_sentence->[PAWN_pronoun]在創作過程中被刮得傷痕累累。</li>
     <li>desc_sentence->[PAWN_pronoun]滿頭大汗。</li>
-    <li>desc_sentence->[PAWN_possessive]工作區井然有序，任何工具都在適當的位置。</li>
-    <li>desc_sentence->[PAWN_pronoun]以誇張的手法加大表現力度。</li>
+    <li>desc_sentence->工作區井然有序，任何工具都在適當的位置。</li>
+    <li>desc_sentence->[PAWN_pronoun]被以誇張的手法描繪，顯得更加強大。</li>
     <li>desc_sentence->[THING_definite]的尺寸被刻意放大以凸顯其重要性。</li>
     <li>desc_sentence->[THING_definite]散發著天使般的藝術氣息。</li>
-    <li>desc_sentence->[PAWN_nameDef]將自己融合到了背景當中，藉此強調自己與作品間的關係。</li>
+    <li>desc_sentence->[PAWN_nameDef]融入了背景當中，藉此凸顯[PAWN_possessive]新作品。</li>
     <li>desc_sentence->[Quantity_adjphrase]名旁觀者圍觀著[PAWN_objective]。</li>
     <li>desc_sentence->背景中有一群人正在歡呼。</li>
     <li>quality_sentence->[THING_definite]看起來似乎有[THING_quality]等級的品質</li>
     <li>quality_sentence->[THING_definite]有著[THING_quality]等級的品質</li>
-    <li>quality_sentence->[PAWN_nameDef]的品質達到了[THING_quality]級</li>
+    <li>quality_sentence->[PAWN_nameDef]作品的品質達到了[THING_quality]級</li>
     <li>title_sentence->[PAWN_nameDef]將[THING_definite]的標題寫在底部：[THING_title]</li>
     <li>title_sentence->[THING_definite]的標題寫著：[THING_title]</li>
     <li>title_sentence->[THING_definite]的標題寫在背景中：[THING_title]</li>
@@ -154,33 +154,33 @@
     <li>tale_noun->[PAWN_nameDef]爛醉如泥</li>
     <li>tale_noun->[PAWN_nameDef]酩酊大醉</li>
     <li>image->[PAWN_nameFull]醉醺醺地東倒西歪，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]仰頭猛灌烈酒，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]仰起[PAWN_possessive]頭猛灌烈酒，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]貪婪的抱著一支支酒瓶，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]正在豪飲，[circumstance_group]</li>
-    <li>circumstance_phrase->完全沈浸進了自己的世界中</li>
+    <li>circumstance_phrase->完全沒注意到[PAWN_possessive]周遭</li>
     <li>circumstance_phrase->意識不清了</li>
-    <li>circumstance_phrase->同時質疑著自己的存在。</li>
-    <li>circumstance_phrase->同時淚流滿面</li>
+    <li>circumstance_phrase->同時質疑著[PAWN_possessive]存在</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼中滿是淚水</li>
     <li>circumstance_phrase->同時瘋狂地笑著</li>
     <li>circumstance_phrase->同時啜泣著</li>
     <li>circumstance_phrase->看起來真是個可悲的存在</li>
-    <li>circumstance_phrase->同時怒瞪著周圍的人</li>
+    <li>circumstance_phrase->同時怒瞪著[PAWN_objective]周圍的人</li>
     <li>circumstance_phrase->同時盯著附近的人</li>
     <li>circumstance_phrase->試圖脫下衣服</li>
-    <li>circumstance_phrase->將自己的手指放進嘴裡吸吮著</li>
+    <li>circumstance_phrase->將[PAWN_possessive]手指放進嘴裡吸吮著</li>
     <li>circumstance_phrase->同時忍住嘔吐</li>
     <li>circumstance_phrase->一副無憂無慮的樣子</li>
-    <li>circumstance_phrase->眼神充滿放蕩</li>
-    <li>circumstance_phrase->在幻覺中看見過去的自己</li>
-    <li>desc_sentence->[PAWN_pronoun]似乎完全沒有意識到周圍的情況。</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼神充滿放蕩</li>
+    <li>circumstance_phrase->在幻覺中看見[PAWN_possessive]往日幽靈</li>
+    <li>desc_sentence->[PAWN_pronoun]似乎完全沒有意識到[PAWN_objective]周圍的情況。</li>
     <li>desc_sentence->[PAWN_possessive]臉似乎有些腫脹。</li>
-    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，舌頭外垂，口水不斷滴落。</li>
+    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，[PAWN_possessive]舌頭外垂，口水不斷滴落。</li>
     <li>desc_sentence->[PAWN_pronoun]悲喜交雜。</li>
-    <li>desc_sentence->在[PAWN_possessive]前面有一堆污漬。</li>
-    <li>desc_sentence->[PAWN_possessive]身後倒著好幾個被喝光了的酒瓶。</li>
+    <li>desc_sentence->[PAWN_pronoun]把[PAWN_possessive]胸前弄得滿是污漬。</li>
+    <li>desc_sentence->[PAWN_objective]身後倒著好幾個被喝光了的酒瓶。</li>
     <li>desc_sentence->[PAWN_possessive]褲子上沾著一種白色物質。</li>
     <li>desc_sentence->[PAWN_pronoun]少了一隻鞋。</li>
-    <li>desc_sentence->[PAWN_pronoun]披頭散髮。</li>
+    <li>desc_sentence->[PAWN_possessive]頭髮亂成一團。</li>
   </Drunk.rulePack.rulesStrings>
   
   <!-- EN: research project finished -->
@@ -206,7 +206,7 @@
     <li>image->[PAWN_nameFull][circumstance_group]研究著[PROJECT_label]</li>
     <li>circumstance_phrase->滿腔熱血地</li>
     <li>circumstance_phrase->獨自坐在[PAWN_possessive]工作椅上</li>
-    <li>circumstance_phrase->手中抓著一疊紙張</li>
+    <li>circumstance_phrase->用[PAWN_possessive]手抓著一疊紙張</li>
     <li>circumstance_phrase->帶著欣喜若狂的神情</li>
     <li>desc_sentence->[PAWN_nameDef]正流著汗。</li>
     <li>desc_sentence->這項工作似乎異常複雜。</li>
@@ -241,25 +241,25 @@
   -->
   <LandedInPod.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]在一個運輸艙中降落</li>
-    <li>image->[PAWN_nameFull]搭乘一個運輸艙中降落，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]搭乘運輸艙降落，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]所搭乘的運輸艙降落到了地上，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]所搭乘的運輸艙撞擊了地面，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]乘著運輸艙降落到地面，[circumstance_group]</li>
-    <li>circumstance_phrase->就在一座山丘之前</li>
+    <li>circumstance_phrase->就在[TerrainFeature]前方</li>
     <li>circumstance_phrase->伴隨著巨大的聲響</li>
     <li>circumstance_phrase->激起一陣滾滾黃沙</li>
-    <li>circumstance_phrase->就像復古電視劇的火箭場景一樣</li>
+    <li>circumstance_phrase->制動火箭噴出壯觀的火焰</li>
     <li>circumstance_phrase->這是一次精準的著陸</li>
     <li>desc_sentence->[PAWN_pronoun]專注在駕駛上。</li>
-    <li>desc_sentence->[PAWN_pronoun]害怕得緊閉雙眼。</li>
-    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，舌頭外垂，口水不斷滴落。</li>
+    <li>desc_sentence->[PAWN_pronoun]害怕得緊閉[PAWN_possessive]雙眼。</li>
+    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，[PAWN_possessive]舌頭外垂，口水不斷滴落。</li>
     <li>desc_sentence->[PAWN_pronoun]的臉上掛著冷冷的微笑。</li>
-    <li>desc_sentence->[PAWN_pronoun]似乎完全不知道自己在做什麼。</li>
-    <li>desc_sentence->[PAWN_pronoun]無助的閉上雙眼。</li>
+    <li>desc_sentence->[PAWN_pronoun]似乎完全不知道[PAWN_pronoun]在做什麼。</li>
+    <li>desc_sentence->[PAWN_pronoun]被固定在座位上，無助地閉上[PAWN_possessive]雙眼。</li>
     <li>desc_sentence->運輸艙尾部拖著一條火舌。</li>
-    <li>desc_sentence->一頭附近的[Animal]驚訝的抬頭望。</li>
-    <li>desc_sentence->一頭[Animal]正恐懼的奔逃。</li>
-    <li>desc_sentence->遠處可見一座山丘。</li>
+    <li>desc_sentence->附近的一隻[Animal]驚訝的抬頭望。</li>
+    <li>desc_sentence->一隻[Animal]正恐懼的奔逃。</li>
+    <li>desc_sentence->背景中有[TerrainFeature]。</li>
     <li>desc_sentence->一名[PersonJob]在遠處沉默的看著。</li>
   </LandedInPod.rulePack.rulesStrings>
   
@@ -294,24 +294,24 @@
     <li>tale_noun->[PAWN_nameDef]正陷入狂暴</li>
     <li>image->[PAWN_nameFull]陷入了狂暴，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]失去了理智，帶有激烈的暴力傾向，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]將自己完全交給了怒氣，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]踉蹌前行，[PAWN_possessive]臉上帶著瘋狂的神情，[circumstance_group]</li>
     <li>circumstance_phrase->試圖脫掉衣服</li>
-    <li>circumstance_phrase->胡亂揮舞著四肢</li>
+    <li>circumstance_phrase->看似毫無理由</li>
     <li>circumstance_phrase->旁人紛紛走避</li>
     <li>circumstance_phrase->一個朋友趕緊離開</li>
-    <li>circumstance_phrase->釋放積攢已久的壓力</li>
-    <li>circumstance_phrase->釋放壓抑已久的情緒</li>
+    <li>circumstance_phrase->壓力過大而無法承受</li>
+    <li>circumstance_phrase->被逼到了最後一步</li>
     <li>desc_sentence->[PAWN_pronoun]極度憤怒而無法控制的顫抖著。</li>
-    <li>desc_sentence->[PAWN_possessive]口中發出震撼的咆嘯</li>
+    <li>desc_sentence->[PAWN_possessive]牙齒外露，發出致命的低吼。</li>
     <li>desc_sentence->[PAWN_possessive]眼中充滿瘋狂。</li>
-    <li>desc_sentence->唾液隨著咆嘯一同從[PAWN_possessive]口中噴出</li>
-    <li>desc_sentence->[PAWN_possessive]衣服已經缺了一角。</li>
-    <li>desc_sentence->[PAWN_possessive]表情可怕的扭曲著。</li>
+    <li>desc_sentence->[PAWN_possessive]口中唾液橫飛，[PAWN_possessive]尖叫充滿瘋狂的怒意。</li>
+    <li>desc_sentence->[PAWN_pronoun]弄丟了[PAWN_possessive]一部分衣物。</li>
+    <li>desc_sentence->[PAWN_pronoun]痛苦得面容扭曲。</li>
     <li>desc_sentence->[PAWN_pronoun]露出瘋狂的微笑。</li>
-    <li>desc_sentence->[PAWN_pronoun]此時的臉就像一頭[Animal]。</li>
-    <li>desc_sentence->比起人類，此時的[PAWN_pronoun]更接近野獸。</li>
-    <li>desc_sentence->[PAWN_possessive]眼中帶著殺意。</li>
-    <li>desc_sentence->[PAWN_pronoun]渾身因憤恨而顫抖著。</li>
+    <li>desc_sentence->[PAWN_pronoun]此時的臉就像一隻[Animal]。</li>
+    <li>desc_sentence->[Animal]象徵性地環繞在[PAWN_possessive]頭部四周。</li>
+    <li>desc_sentence->[PAWN_pronoun]殺氣騰騰，[PAWN_possessive]眼中帶著殺意。</li>
+    <li>desc_sentence->[PAWN_possessive]全身似乎都因恨意而顫抖。</li>
     <li>desc_sentence->[PAWN_possessive]表情扭曲著。</li>
     <li>desc_sentence->一滴淚滑落[PAWN_possessive]臉龐。</li>
   </MentalStateBerserk.rulePack.rulesStrings>
@@ -343,22 +343,22 @@
     <li>tale_noun->[PAWN_nameDef]絕望的放棄了</li>
     <li>image->[PAWN_nameFull]最終在巨大的壓力下放棄了，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]忍不住啜泣，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]帶著絕望的表情來回踱步，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]來回踱步，[PAWN_possessive]臉上帶著絕望的表情，[circumstance_group]</li>
     <li>circumstance_phrase->脫下身上的衣服</li>
-    <li>circumstance_phrase->什麼也不願在乎了</li>
+    <li>circumstance_phrase->看似毫無理由</li>
     <li>circumstance_phrase->他人試圖安撫</li>
     <li>circumstance_phrase->一個朋友哭泣著</li>
     <li>circumstance_phrase->壓力過大而無法承受</li>
-    <li>circumstance_phrase->無法再承受更多</li>
-    <li>desc_sentence->[PAWN_possessive]眼淚奪眶而出。</li>
-    <li>desc_sentence->[PAWN_pronoun]沮喪的苦笑著。</li>
+    <li>circumstance_phrase->被逼到了最後一步</li>
+    <li>desc_sentence->[PAWN_pronoun]淚流不止，淚水滑過[PAWN_possessive]臉龐。</li>
+    <li>desc_sentence->[PAWN_pronoun]深陷在[PAWN_possessive]沮喪中苦笑著。</li>
     <li>desc_sentence->[PAWN_nameDef]仰望天上，似乎在向誰祈求著幫助。</li>
-    <li>desc_sentence->[PAWN_pronoun]正在撕碎自己的衣服。</li>
+    <li>desc_sentence->[PAWN_pronoun]正在撕碎[PAWN_possessive]衣服。</li>
     <li>desc_sentence->[PAWN_pronoun]似乎完全沒有意識到[PAWN_objective]周圍的事物。</li>
     <li>desc_sentence->[PAWN_pronoun]悲喜交雜。</li>
-    <li>desc_sentence->在[PAWN_possessive]前面有一堆污漬。</li>
+    <li>desc_sentence->[PAWN_pronoun]把[PAWN_possessive]胸前弄得滿是污漬。</li>
     <li>desc_sentence->[PAWN_pronoun]少了一隻鞋。</li>
-    <li>desc_sentence->[PAWN_pronoun]披頭散髮。</li>
+    <li>desc_sentence->[PAWN_possessive]頭髮亂成一團。</li>
   </MentalStateGaveUp.rulePack.rulesStrings>
   
   <!-- EN: read a book -->
@@ -378,18 +378,18 @@
     <li>desc_sentence->There is a sense that some secrets are yet to be uncovered.</li>
   -->
   <ReadBook.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef]即將看完[THING_title]</li>
+    <li>tale_noun->[PAWN_nameDef]看完了[THING_title]</li>
     <li>image->[circumstance_group]，[PAWN_nameFull]最後一次合上[THING_title]，在[PAWN_possessive]臉上露出滿意的笑容</li>
-    <li>image->[PAWN_nameFull]翻著[THING_title]的頁，[circumstance_group]吸收知識</li>
+    <li>image->[PAWN_nameFull]翻閱[THING_title]，[circumstance_group]吸收書中的知識</li>
     <li>image->[circumstance_group]，[PAWN_nameFull]把[THING_title]放回書櫃上，一種成就感從[PAWN_objective]身上散發出來</li>
     <li>image->[circumstance_group]，[PAWN_nameFull]在安靜的沉思中坐著，反思[THING_title]中的深刻真理</li>
-    <li>circumstance_phrase->在[PAWN_possessive]最喜歡的閱讀角落放鬆身心時</li>
-    <li>circumstance_phrase->在沖好的一壺茶旁</li>
+    <li>circumstance_phrase->在[PAWN_possessive]首選閱讀角落放鬆身心時</li>
+    <li>circumstance_phrase->在[PAWN_possessive]身旁放著一杯茶時</li>
     <li>circumstance_phrase->在檯燈柔和的光芒下</li>
-    <li>desc_sentence->[PAWN_nameDef]身邊堆滿[PAWN_possessive]對[THING_title]的筆記。</li>
+    <li>desc_sentence->[PAWN_nameDef]身邊堆滿[PAWN_possessive][THING_title]筆記。</li>
     <li>desc_sentence->[PAWN_nameDef]的眼睛因新發現的智慧而閃爍著。</li>
     <li>desc_sentence->[PAWN_nameDef]受[THING_title]的教導而成長了。</li>
-    <li>desc_sentence->有一種有些秘密尚未揭開的感覺。</li>
+    <li>desc_sentence->隱約讓人覺得，還有些秘密尚未揭開。</li>
   </ReadBook.rulePack.rulesStrings>
   
   <!-- EN: struck mineable -->
@@ -418,7 +418,7 @@
     <li>circumstance_phrase->在開採時</li>
     <li>circumstance_phrase->驚喜地</li>
     <li>circumstance_phrase->帶著滿足的表情</li>
-    <li>desc_sentence->[PAWN_nameDef]拭去額頭上的汗珠。</li>
+    <li>desc_sentence->[PAWN_nameDef]拭去[PAWN_possessive]額頭上的汗珠。</li>
     <li>desc_sentence->[PAWN_nameDef]開心的蹦蹦跳跳。</li>
     <li>desc_sentence->[PAWN_nameDef]和朋友擊掌慶祝。</li>
     <li>desc_sentence->[PAWN_nameDef]開心的大叫。</li>
@@ -449,23 +449,23 @@
     <li>desc_sentence->A [Animal] is eating from the trail of vomit in the background.</li>
   -->
   <Vomited.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef]的嘔吐</li>
+    <li>tale_noun->[PAWN_nameDef]嘔吐</li>
     <li>image->[PAWN_nameFull]將嘔吐物灑了一地，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]身上沾染著乾掉的嘔吐物，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]身上沾著乾掉的嘔吐物，一臉嫌惡，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]彎著腰對地上乾嘔，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]跪倒在地嘔吐著，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]以[PAWN_possessive]雙膝跪地，在地上嘔吐著，[circumstance_group]</li>
     <li>circumstance_phrase->表情十分痛苦</li>
     <li>circumstance_phrase->羞得無地自容</li>
-    <li>circumstance_phrase->十分無助</li>
+    <li>circumstance_phrase->被旁人注視著</li>
     <li>desc_sentence->[PAWN_pronoun]似乎完全沒有意識到[PAWN_objective]周圍的事物。</li>
     <li>desc_sentence->[PAWN_possessive]臉似乎腫脹了起來。</li>
-    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，舌頭外垂，口水不斷滴落。</li>
+    <li>desc_sentence->[PAWN_pronoun]幾乎喪失意識，[PAWN_possessive]舌頭外垂，口水不斷滴落。</li>
     <li>desc_sentence->[PAWN_pronoun]猛烈的抽搐。</li>
     <li>desc_sentence->[PAWN_pronoun]看起來很慚愧。</li>
     <li>desc_sentence->儘管如此，[PAWN_pronoun]還是嘗試擠出一點笑容。</li>
     <li>desc_sentence->不停的嘔吐幾乎像是擰乾了[PAWN_pronoun]。</li>
     <li>desc_sentence->[PAWN_pronoun]的周圍被穢物所包圍。</li>
-    <li>desc_sentence->一頭[Animal]跟隨著嘔吐物的蹤跡一路舔食。</li>
+    <li>desc_sentence->一隻[Animal]跟隨著嘔吐物的蹤跡一路舔食。</li>
   </Vomited.rulePack.rulesStrings>
   
   <!-- EN: walked naked -->
@@ -510,7 +510,7 @@
     <li>nude_action->踮起腳尖</li>
     <li>nude_action->四處遊走</li>
     <li>nude_action->四處勘查</li>
-    <li>circumstance_phrase->心情平靜</li>
+    <li>circumstance_phrase->目標明確</li>
     <li>circumstance_phrase->心中毫無羞愧</li>
     <li>circumstance_phrase->無視眾人的目光</li>
     <li>circumstance_phrase->沒什麼特別的理由</li>
@@ -545,21 +545,21 @@
   -->
   <WasOnFire.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]著火了</li>
-    <li>image->[PAWN_nameFull][circumstance_group]慘遭火吻</li>
-    <li>image->[PAWN_nameFull][circumstance_group]被火焰吞噬</li>
-    <li>image->[PAWN_nameFull][circumstance_group]兩膝跪地，雙手抱頭，試圖撲滅身上的火焰</li>
+    <li>image->[PAWN_nameFull]慘遭火吻，[circumstance_group]瘋狂拍打[PAWN_possessive]身體滅火</li>
+    <li>image->[PAWN_nameFull][circumstance_group]對抗吞噬全身的火焰</li>
+    <li>image->[PAWN_nameFull]兩膝跪地，雙手抱頭，[circumstance_group]試圖替[PAWN_possessive]身體滅火</li>
     <li>image->[PAWN_nameFull][circumstance_group]在地上打滾，試圖撲滅身上的火焰</li>
     <li>circumstance_phrase->在眾目睽睽下</li>
     <li>circumstance_phrase->幾乎全裸地</li>
     <li>circumstance_phrase->全神貫注地</li>
     <li>desc_sentence->[PAWN_possessive]體表明顯可見燒焦。</li>
     <li>desc_sentence->[PAWN_possessive]眼神充滿恐慌。</li>
-    <li>desc_sentence->[PAWN_possessive]眼神空洞。</li>
-    <li>desc_sentence->[PAWN_possessive]嘴巴大張，發出淒厲的求救聲。</li>
+    <li>desc_sentence->[PAWN_pronoun]似乎快要失去意識；[PAWN_possessive]眼神空洞。</li>
+    <li>desc_sentence->[PAWN_possessive]嘴巴大張，[PAWN_pronoun]發出淒厲的求救聲。</li>
     <li>desc_sentence->火焰就快吞噬到[PAWN_possessive]頭部了。</li>
     <li>desc_sentence->一圈火焰環繞著[PAWN_possessive]臉。</li>
     <li>desc_sentence->[PAWN_pronoun]瘋狂的笑著。</li>
-    <li>desc_sentence->[PAWN_pronoun]似乎逐漸失去自我。</li>
+    <li>desc_sentence->[PAWN_pronoun]似乎逐漸失去[PAWN_objective]自己。</li>
     <li>desc_sentence->一陣煙霧從[PAWN_objective]身上冒出。</li>
     <li>desc_sentence->[PAWN_pronoun]被描繪得宛如一具屍體。</li>
   </WasOnFire.rulePack.rulesStrings>

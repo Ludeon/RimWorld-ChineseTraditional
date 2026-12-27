@@ -25,19 +25,19 @@
   <Collectivist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Collectivist)        ->[deity0_name]利用精細的模具雕琢出了每一位男女，而那些有缺陷的人將會被[deity0_pronoun]扔進烈火之中，而信眾們將能夠和諧共存。</li>
     <li>episode(uses=1,tag=meme_Collectivist)  ->[deity0_name]向祂的子民開釋：「無人能立於團體之上，共存共榮，或一同赴死。」</li>
-    <li>intro(tag=meme_Collectivist)           ->在[place_summary][place_name]的人們和平共處，並建立了壯觀的[altarName]來讚美那教導他們學會[memeConcept]的真正價值的[deity0_name]</li>
+    <li>intro(tag=meme_Collectivist)           ->在[place_summary][place_name]的人們和平共處，並建立了壯觀的[altarName]來讚美那教導他們學會[memeConcept]的真正價值的[deity0_name]。</li>
     <li>conflict(tag=meme_Collectivist)        ->[foeLeader]無法和[memberNamePlural]這個大家庭共處，並派了[foeLeader_possessive][foeSoldiers]到[place_community]以分化他們的團結。</li>
-    <li>founderJoin(tag=meme_Collectivist)     ->一位叫做[founderName]的[place_job]讓[founder_objective]自焚以向[foeLeader]提出抗議， 然而[memberNamePlural]將[founder_objective]拉出火焰之中，並因[founder_possessive]對團體的奉獻而將[founder_objective]推舉為他們的領導。</li>
+    <li>founderJoin(tag=meme_Collectivist)     ->一位叫做[founderName]的[place_job]縱火焚燒[founder_objective]自己，以向[foeLeader]提出抗議，然而[memberNamePlural]將[founder_objective]拉出火焰之中，並因[founder_possessive]團隊奉獻精神而將[founder_objective]推舉為他們的領導。</li>
     <li>victory(tag=meme_Collectivist)         ->[founderName]的所作所為將人們團結了起來，他們整齊劃一的走向[foeLeader]所在的位置，在隊伍前面的人即便被[foeSoldiers]殺害也仍奮不顧身，他們的步伐不會停歇，最終擒獲了[foeLeader]。</li>
     <li>setup(tag=meme_Collectivist)           ->在每個人只為了自己而活的世界之中，[founderName]建立了為陌生人而生的家園，讓許多不一樣的人能聚在一起。</li>
     <li>story(uses=1,tag=meme_Collectivist)    ->一部份的偽信徒試著打破戒律並選擇自己的道路，而[founderName]嚴懲了這些人。</li>
     <li>lessonIntro(tag=meme_Collectivist)     ->有一位[place_job]怠忽職守並不停的吃掉儲藏庫內的食物，我用[place_personalWeapon]將他殺了，人們非常的驚訝，但我要讓大家知道</li>
-    <li>lesson(tag=meme_Collectivist)              ->不論你我的生死都是毫無意義的，重要的是讓我們的人民能夠延續下去。</li>
+    <li>lesson(tag=meme_Collectivist)              ->不論你我的生死都是毫無意義的，重要的是讓我們的人民能夠延續下去</li>
     <li>lessonReinforcement(tag=meme_Collectivist) ->如果我能為了教會整個宇宙這個道理而死，那這將是我最偉大的勝利。</li>
     <li>archistBasis(tag=meme_Collectivist)    ->遠古科技是一個超凡意志的所有面向。</li>
     <li>archistFact(tag=meme_Collectivist)     ->遠古科技對於逐一的審判我們並沒有興趣，他們在等著一個團結一心的民族，以齊心一致的德行證明我們的價值。</li>
     <li>archistProphecy(tag=meme_Collectivist) ->[inTheEnd]，當遠古科技找到那些對於機械之神的意識而言，能證明自己是值得的夥伴，屆時它們將會離開這裡。</li>
-    <li>animistFact(tag=meme_Collectivist)     ->每一個精靈都是其他精靈的另一個面向，而試圖單圖存在的精靈很快就會消亡。</li>
+    <li>animistFact(tag=meme_Collectivist)     ->每一個精靈都是其他精靈的另一個面向，而試圖單獨存在的精靈很快就會消亡。</li>
   </Collectivist.descriptionMaker.rules.rulesStrings>
   <!-- EN:
     <li>memeAdjective->unity</li>
@@ -63,10 +63,10 @@
     <li>memeAdjective->完整的</li>
     <li>memeAdjective->集體的</li>
     <li>memeCreed->集體</li>
-    <li>memeCreed->合作</li>
-    <li>memeCreed->團結</li>
+    <li>memeCreed->合作社</li>
+    <li>memeCreed->公社</li>
     <li>memeCreed->家庭</li>
-    <li>memeConcept->家</li>
+    <li>memeConcept->家庭</li>
     <li>memeLeaderNoun->主席</li>
     <li>memeLeaderNoun->總書記</li>
     <li>memeMoralist->委員</li>
@@ -120,15 +120,15 @@
     <li>animistFact(tag=meme_Individualist)     ->Every spirit lends its unique nature to our world, and they expect us to do the same.</li>
   -->
   <Individualist.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Individualist)        ->[deity0_name]親手塑造了每位男女，每個人都是出自[deity0_possessive]之手，獨一無二而珍貴的藝術品。</li>
+    <li>creation(tag=meme_Individualist)        ->[deity0_name]親手塑造了每位男女，每個人都是出自[deity0_possessive]神聖雙手，獨一無二而珍貴的藝術品。</li>
     <li>episode(uses=1,tag=meme_Individualist)  ->[deity0_name]對祂的子民說道：「汝等皆為吾之形所塑，獨具一格而神聖莊嚴。」</li>
     <li>intro(tag=meme_Individualist)           ->[deity0_name][revelationAdverb]向[memberNamePlural]說道，引領每個人前往[place_summary][place_name]，在那裡他們獨一無二的天賦將會大放異彩。</li>
     <li>conflict(tag=meme_Individualist)        ->[foeLeader]強迫[memberNamePlural]身著制服並在[foeLeader_possessive][place_community]做苦工。</li>
-    <li>founderJoin(tag=meme_Individualist)     ->一位叫做[founderName]的[place_job]受到了[deity0_name]的祝福， 並擁有了對於每位[memberName]特有專長的奇蹟般的知識；[founder_pronoun]告訴了每一個人所需要的事物，讓大家能成為最好的自己。</li>
+    <li>founderJoin(tag=meme_Individualist)     ->一位叫做[founderName]的[place_job]受到了[deity0_name]的祝福，並擁有了對於每位[memberName]特有專長的奇蹟般的知識；[founder_pronoun]告訴了每一個人所需要的事物，讓大家能成為最好的自己。</li>
     <li>victory(tag=meme_Individualist)         ->[memberNamePlural]和許多[foeSoldiers]召開了秘密會議，而他們都了解了每一個人的價值，並背棄了[foeLeader]。</li>
     <li>setup(tag=meme_Individualist)           ->受到了身在遠處的，要求人民一致服從的統治者打壓，[founderName]策劃了反叛行動打破現況，並在此建立了全新的自由國度。</li>
     <li>story(uses=1,tag=meme_Individualist)    ->[founderName]打破了極權者所試圖實施的每一條社會規範，只是為了要證明[founder_pronoun]能做到。</li>
-    <li>lessonIntro(tag=meme_Individualist)         ->我的親友、我的族人、我的夥伴，他們都試圖要蒙蔽我的雙眼，不讓我看清這簡單的事實</li>
+    <li>lessonIntro(tag=meme_Individualist)         ->我的親友、我的族人、我的夥伴，他們都試圖要蒙蔽我的雙眼，不讓我看清這簡單的事實：</li>
     <li>lesson(tag=meme_Individualist)              ->每個人都是獨一無二、價值連城的，而註定會走上自己的道路</li>
     <li>lessonReinforcement(tag=meme_Individualist) ->而這就是我自己的道路——你的又會是什麼呢？</li>
     <li>archistBasis(tag=meme_Individualist)    ->遠古科技代表了自主的意識，而它將會用同樣的方式認識並評斷我們每一個獨立的個體。</li>
@@ -136,7 +136,7 @@
     <li>archistFact(tag=meme_Individualist)     ->遠古科技會注意到那些使用它們聖物的人，像是[relic1_name]。</li>
     <li>archistProphecy(tag=meme_Individualist) ->[inTheEnd]，遠古科技將會離開這裡，帶著它們所注意到的那些人一起；而放任那些留下來的人溶解在宇宙內永恆的熵之中。</li>
     <li>animistBasis(tag=meme_Individualist)    ->在萬物誕生之前，有一座獨一無二的精靈們的萬神殿，祂們在會議中齊聚一堂，創造了這個世界。</li>
-    <li>animistFact(tag=meme_Individualist)     ->每個精靈都將祂們特性借予我們的世界，而祂們也希望我們能做一樣的事。</li>
+    <li>animistFact(tag=meme_Individualist)     ->每個精靈都將祂們獨有的特性借予我們的世界，而祂們也希望我們能做一樣的事。</li>
   </Individualist.descriptionMaker.rules.rulesStrings>
   <!-- EN:
     <li>memeAdjective->free</li>

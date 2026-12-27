@@ -21,17 +21,17 @@
   <CollapseDodged.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]躲過了一場坍塌</li>
     <li>tale_noun->[PAWN_nameDef]差點就要被坍塌波及</li>
-    <li>image->[PAWN_nameFull]從坍塌的殘骸堆中跳了出來[circumstance_group]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]躲過了坍塌</li>
-    <li>image->[PAWN_nameFull][circumstance_group]躲過了掉落下來的碎片</li>
-    <li>image->[PAWN_nameFull][circumstance_group]逃過一場來自頭上的死劫</li>
-    <li>circumstance_phrase->那東西消失在漫天碎石與塵土之後</li>
-    <li>circumstance_phrase->那東西把底下的一切砸得粉碎</li>
-    <li>circumstance_phrase->那東西以驚人的力道撞擊地面</li>
+    <li>image->[PAWN_nameFull]從坍塌的殘骸堆中跳了出來，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]躲過了坍塌，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]躲過了掉落下來的碎片，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]逃過一場來自頭上的死劫，[circumstance_group]</li>
+    <li>circumstance_phrase->落石消失在漫天碎石與塵土之後</li>
+    <li>circumstance_phrase->落石把底下的一切砸得粉碎</li>
+    <li>circumstance_phrase->落石以驚人的力道撞擊地面</li>
     <li>desc_sentence->[PAWN_pronoun]渾身冷汗直冒。</li>
     <li>desc_sentence->[PAWN_pronoun]驚魂未定。</li>
     <li>desc_sentence->[PAWN_pronoun]被割傷的地方正汩汩的滲血。</li>
-    <li>desc_sentence->[PAWN_pronoun]還沒站穩腳步。</li>
+    <li>desc_sentence->[PAWN_pronoun]失去了[PAWN_possessive]平衡。</li>
   </CollapseDodged.rulePack.rulesStrings>
   
   <!-- EN: launched ship -->
@@ -65,21 +65,21 @@
     <li>image->[PAWN_nameFull][circumstance_group]朝著宇宙中的繁星飛去</li>
     <li>image->[PAWN_nameFull][circumstance_group]奔向天際</li>
     <li>image->[PAWN_nameFull][circumstance_group]持續加速至星球逃離速度</li>
-    <li>image->[PAWN_nameFull][circumstance_group]看著地面的景物越來越小</li>
-    <li>circumstance_phrase->一片曠野之中</li>
+    <li>image->[PAWN_nameFull][circumstance_group]駕駛著火箭</li>
+    <li>circumstance_phrase->在[TerrainFeature]前</li>
     <li>circumstance_phrase->挾著不可思議的力量</li>
     <li>circumstance_phrase->在一陣飛沙走石中</li>
     <li>circumstance_phrase->在推進器演出的華麗火焰秀中</li>
-    <li>circumstance_phrase->精準的離地</li>
+    <li>circumstance_phrase->在一次精準的升空中</li>
     <li>desc_sentence->[PAWN_pronoun]專注在駕駛上。</li>
-    <li>desc_sentence->[PAWN_pronoun]輕輕閉上眼睛，臉上散發著自信。</li>
-    <li>desc_sentence->[PAWN_pronoun]靜靜閉上雙眼，進入夢鄉。</li>
+    <li>desc_sentence->[PAWN_pronoun]輕輕閉上[PAWN_possessive]眼睛，臉上散發著自信。</li>
+    <li>desc_sentence->[PAWN_pronoun]靜靜閉上[PAWN_possessive]雙眼，進入夢鄉。</li>
     <li>desc_sentence->[PAWN_pronoun]的臉上掛著冷冷的微笑。</li>
     <li>desc_sentence->[PAWN_pronoun]完全掌握了飛船的控制。</li>
     <li>desc_sentence->一條火蛇連在飛船的尾部。</li>
-    <li>desc_sentence->一頭[Animal]目瞪口呆的目睹了這一幕。</li>
-    <li>desc_sentence->一頭[Animal]恐懼的逃離發射區。</li>
-    <li>desc_sentence->遠處有一座小山。</li>
+    <li>desc_sentence->一隻[Animal]目瞪口呆的目睹了這一幕。</li>
+    <li>desc_sentence->一隻[Animal]恐懼的逃離發射區。</li>
+    <li>desc_sentence->背景中有[TerrainFeature]。</li>
     <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
   </LaunchedShip.rulePack.rulesStrings>
   
@@ -120,34 +120,34 @@
   -->
   <SocialFight.rulePack.rulesStrings>
     <li>tale_noun->[INITIATOR_nameDef][fight_name_present]了[RESPONDER_nameDef]</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
-    <li>image->[INITIATOR_nameFull][circumstance_group]對[RESPONDER_nameFull]展開反擊</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]侮辱[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]嘲弄[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]威脅[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]恐嚇[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]攻擊[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]毆打[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]拳打[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]腳踢[RESPONDER_nameFull]</li>
+    <li>image->[INITIATOR_nameFull][circumstance_group]在[RESPONDER_nameFull]面前退縮</li>
     <li>fight_name_present->襲擊</li>
     <li>fight_name_present->攻擊</li>
     <li>fight_name_present->毆打</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]羞辱之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]辱罵之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]恐嚇之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]威脅之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]打了之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]推擠之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]揍了一拳之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]踢了一腳之後也</li>
-    <li>circumstance_phrase->在被[RESPONDER_nameDef]騷擾之後也</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]羞辱[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]辱罵[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]威脅[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]恐嚇[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]攻擊[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]毆打[INITIATOR_objective]之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]揍了[INITIATOR_objective]一拳之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]踢了[INITIATOR_objective]一腳之後</li>
+    <li>circumstance_phrase->在[RESPONDER_nameDef]對[INITIATOR_objective]畏縮時</li>
     <li>desc_sentence->[target]表現得毫不留情。</li>
     <li>desc_sentence->[target]被激動和憤怒沖昏了頭。</li>
     <li>desc_sentence->[target]表現得冷酷無情。</li>
-    <li>desc_sentence->[target]拋棄了理智。</li>
+    <li>desc_sentence->[target]渾身都是[Gore]。</li>
     <li>desc_sentence->[target]發出憤怒的狂嘯。</li>
     <li>desc_sentence->[target]明顯掛彩了。</li>
-    <li>desc_sentence->[target]的眼中散發著凶光。</li>
+    <li>desc_sentence->[target]的雙眼散發著[Color]色的光芒。</li>
     <li>target->[INITIATOR_nameDef]</li>
     <li>target->[RESPONDER_nameDef]</li>
   </SocialFight.rulePack.rulesStrings>

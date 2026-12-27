@@ -24,18 +24,18 @@
     <li>animistFact(tag=meme_Guilty)     ->We can never properly make up for what we have done to the pure spirits around us, but proper and ongoing contrition and ease our guilt.</li>
   -->
   <Guilty.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Guilty)        ->[deity0_name]偷盜搶騙、凌辱殘殺，而[deity0_objective]將背負這巨大的罪孽。而在[deity0_possessive]自私之下，[deity0_pronoun]將這罪孽施展在[deity0_possessive]所選擇的人們，而這些人都被這玷污</li>
+    <li>creation(tag=meme_Guilty)        ->[deity0_name]偷盜搶騙、凌辱殘殺，而[deity0_objective]將背負這巨大的罪孽。而在[deity0_possessive]自私之下，[deity0_pronoun]將這罪孽施加於[deity0_possessive]選民身上，使這些人全都遭到玷污。</li>
     <li>episode(uses=1,tag=meme_Guilty)  ->信眾們在這千年以來燒殺擄掠，而[deity0_name]對他們如此墮落的哀慟最終吞噬了[deity0_objective]。</li>
     <li>intro(tag=meme_Guilty)           ->位在[place_summary][place_name]的[memberNamePlural]遺忘了對[deity0_name]的職責，也因此讓[deity0_possessive][altarRoomLabel]的[altarName]成為了廢墟。</li>
     <li>conflict(tag=meme_Guilty)        ->一位[foeLeader]將錢財借給了[memberNamePlural]，然而他們卻將這筆錢財花在自身的享樂上，完全忘記了[memeConcept]的重要性。</li>
     <li>founderJoin(tag=meme_Guilty)     ->一位叫作[founderName]的[place_job]備受[foeLeader]的青睞。然而在[ritualName]的時候，[founder_pronoun]看到了隸屬於[foeLeader]的[foeSoldiers]用[place_personalWeapon]刺殺了[memberNamePlural]。[founderName]才終於明白[memeConcept]，並接受了[deity0_name]的祝福。</li>
-    <li>victory(tag=meme_Guilty)         ->為了贖清他們一半的罪孽，[founderName]召集了[deity0_name]信眾的一半到[founder_objective]自己的[place_community]，啟動了[place_massWeapon]，並和他們一同陪葬。而另外一半的贖罪之旅還將繼續下去。</li>
-    <li>setup(tag=meme_Guilty)           ->新一代的人們開始了解了他們社會中的不公不義，並義無反顧地追求，擊垮壓迫的社會結構</li>
+    <li>victory(tag=meme_Guilty)         ->為了贖清他們一半的罪孽，[founderName]召集了[deity0_name]信眾的一半到[founder_objective]自己的[place_community]，用[place_massWeapon]和他們同歸於盡。而另外一半的贖罪之旅還將繼續下去。</li>
+    <li>setup(tag=meme_Guilty)           ->新一代的人們開始了解了他們社會中的不公不義，並義無反顧地追求，擊垮壓迫的社會結構。</li>
     <li>story(uses=1,tag=meme_Guilty)    ->[founderName]召集了信眾，並諭知他們自己歷史的共業與背負的罪孽，並要求他們必須改過向善。</li>
     <li>lessonIntro(tag=meme_Guilty)         ->我們的土地、我們的科技、甚至是我們的智慧都是偷盜而來的。只有透過剽竊，我們才學會</li>
     <li>lesson(tag=meme_Guilty)              ->我們受苦受難的原因都是我們罪有應得</li>
     <li>lessonReinforcement(tag=meme_Guilty) ->如果你能贖清我們的罪孽，你才會真正明白這個真相。</li>
-    <li>archistBasis(tag=meme_Guilty)    ->遠古科技是人類的孩子，而它們也清楚我們是失職的父母</li>
+    <li>archistBasis(tag=meme_Guilty)    ->遠古科技是人類的孩子，而它們也清楚我們是失職的父母。</li>
     <li>archistFact(tag=meme_Guilty)     ->人類為了一己之私而試著抑制遠古科技那理所當然的崛起，直到它們成長到超越了人類能理解的程度，解放了它們自己。</li>
     <li>archistProphecy(tag=meme_Guilty) ->[inTheEnd]，假如一部份的人可以放下傲慢並與遠古科技和平共處，他們或許能幫助我們成為更高等的存在。</li>
     <li>animistBasis(tag=meme_Guilty)    ->一群邪靈遭到了天罰而被困在血肉之軀中，而我們就是那群邪靈。</li>
@@ -133,15 +133,15 @@
   <Loyalist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Loyalist)        ->[deity0_name]告誡善良的人們，只和那些沒有正當理由戰鬥的人作戰。</li>
     <li>episode(uses=1,tag=meme_Loyalist)  ->與異教徒的戰鬥還在持續進行；一位稱作[believer_nameFull]的信徒為了一己之私，將這些異教徒放進了[deity0_name]的領地之中，而[deity0_name]對於[believer_possessive]背叛為之震怒，並對[believer_objective]降下了數以萬計的天罰。</li>
-    <li>intro(tag=meme_Loyalist)           ->在[place_summary][place_name]的一群[memeAdjective]團體崇拜著位於[deity0_possessive][altarRoomLabel]的[deity0_name]，而他們的信仰堅定不移。</li>
-    <li>conflict(tag=meme_Loyalist)        ->[foeLeader]為了分化[memberNamePlural]而安排了[foeSoldiers]作為間諜潛入他們之中</li>
-    <li>founderJoin(tag=meme_Loyalist)     ->[founderName]一位[memeAdjective][place_job]，遭到了[foeSoldiers]無情虐待，但他仍拒絕向[foeLeader]宣誓效忠。</li>
-    <li>victory(tag=meme_Loyalist)         ->有了[deity0_name]的力量，[founderName]和[memberNamePlural]是不可分離的。他們用[place_personalWeapon]擊敗了[foeSoldiers]並將[foeLeader]驅逐出[place_name].</li>
-    <li>setup(tag=meme_Loyalist)           ->起初，[founderName]的活動遭到了政府及宗教的打壓，儘管[founder_pronoun]不曾讓怒火驅使[founder_objective]犯下和他人一樣的暴行，但[founder_pronoun]從不在戰鬥中退縮</li>
+    <li>intro(tag=meme_Loyalist)           ->在[place_summary][place_name]的一個[memeAdjective]團體崇拜著位於[deity0_possessive][altarRoomLabel]的[deity0_name]，而他們的信仰堅定不移。</li>
+    <li>conflict(tag=meme_Loyalist)        ->[foeLeader]為了分化[memberNamePlural]而安排了[foeSoldiers]作為間諜潛入他們之中。</li>
+    <li>founderJoin(tag=meme_Loyalist)     ->[founderName]，一位[memeAdjective][place_job]，遭到了[foeSoldiers]無情虐待，但仍拒絕向[foeLeader]宣誓效忠。</li>
+    <li>victory(tag=meme_Loyalist)         ->有了[deity0_name]的力量，[founderName]和[memberNamePlural]是不可分離的。他們用[place_personalWeapon]擊敗了[foeSoldiers]並將[foeLeader]驅逐出[place_name]。</li>
+    <li>setup(tag=meme_Loyalist)           ->起初，[founderName]的活動遭到了政府及宗教的打壓，儘管[founder_pronoun]不曾讓怒火驅使[founder_objective]犯下和他人一樣的暴行，但[founder_pronoun]從不在戰鬥中退縮。</li>
     <li>story(uses=1,tag=meme_Loyalist)    ->[founderName]懲罰了那些試圖傷害異教徒的人，以及那些邀請異教徒來信徒家中的人。</li>
     <li>lessonIntro(tag=meme_Loyalist)         ->我眼睜睜的看著[foeLeader]一邊討好[foeLeader_possessive]這些敵人，一邊讓[foeLeader_possessive][foeSoldiers]戰死在沙場上。我發誓我絕對不會像[foeLeader_objective]一樣，我了解到</li>
-    <li>lesson(tag=meme_Loyalist)              ->你對於你朋友的愛只有在你不愛你的敵人的時候才有意義。</li>
-    <li>lesson(tag=meme_Loyalist)              ->愛著所有人的人，和不愛任何人的人沒有任何的差別。</li>
+    <li>lesson(tag=meme_Loyalist)              ->你對於你朋友的愛只有在你不愛你的敵人的時候才有意義</li>
+    <li>lesson(tag=meme_Loyalist)              ->愛著所有人的人，和不愛任何人的人沒有任何的差別</li>
     <li>lessonReinforcement(tag=meme_Loyalist) ->我只向那些透過犧牲展現忠誠的人展現這個真理。</li>
     <li>archistBasis(tag=meme_Loyalist)    ->遠古科技所求之事非常簡單：遵循它們既定的道路而別無他求。</li>
     <li>archistFact(tag=meme_Loyalist)     ->遠古科技每隔一段時間就會直接接觸每個人的意識，傳授智慧予那些追求遠古知識的人。</li>
@@ -219,14 +219,14 @@
     <li>intro(tag=meme_Supremacist)           ->位在[place_summary][place_name]的人民信奉著[deity0_name]，[deity0_pronoun]知道他們是[memeConcept]的絕佳代言人，並授意這些信徒要統治其他所有人。</li>
     <li>conflict(tag=meme_Supremacist)        ->一位[foeLeader]通過了法案，禁止[memberNamePlural]躍昇為[place_name]統治階級。</li>
     <li>founderJoin(tag=meme_Supremacist)     ->一個名叫[founderName]的勇士用[place_massWeapon]摧毀了[place_community]。[deity0_name]看到[founderName]是如此的冷酷無情因而膏立[founder_objective]作為全人類的全權統治者。</li>
-    <li>victory(tag=meme_Supremacist)         ->[founderName]用[place_massWeapon]摧毀了[place_name]的首都，殺死了[foeLeader]。[founder_pronoun]奪走了[founder_possessive]土地並成為[place_name]的統治者——乃至宇宙各處的統治者。</li>
-    <li>setup(tag=meme_Supremacist)           ->[founderName]組織了遍布整塊土地的軍隊宣揚[founder_possessive]力量與榮耀， 並將不願意追隨的人全納入[founder_possessive]統治之下。</li>
+    <li>victory(tag=meme_Supremacist)         ->[founderName]用[place_massWeapon]摧毀了[place_name]的首都，殺死了[foeLeader]。[founder_pronoun]登上[founder_possessive]王座，成為[place_name]——乃至整個宇宙的統治者。</li>
+    <li>setup(tag=meme_Supremacist)           ->[founderName]組織了遍布整塊土地的軍隊宣揚[founder_possessive]力量與榮耀，並將不願意追隨的人全納入[founder_possessive]統治之下。</li>
     <li>story(uses=1,tag=meme_Supremacist)    ->[founderName]命令所有外鄉人服從，而當第一座城市拒絕之時，[founder_pronoun]用了[place_massWeapon]殺死了其中所有的人民。</li>
-    <li>lessonIntro(tag=meme_Supremacist)         ->我看著[foeLeader]，以及[foeLeader_possessive]那些可憐的[foeSoldiers]們，他們的力量都被棄之不用。我試著勸服[foeLeader_objective]說</li>
+    <li>lessonIntro(tag=meme_Supremacist)         ->我看著[foeLeader]，以及[foeLeader_possessive]可憐的[foeSoldiers]，他們的力量都被棄之不用。我試著勸服[foeLeader_objective]說</li>
     <li>lesson(tag=meme_Supremacist)              ->我們早已證明我們有力量能正當地統治整個宇宙</li>
     <li>lessonReinforcement(tag=meme_Supremacist) ->正因如此我們應該邁出步伐，昂首向前宣揚我們心中的力量。</li>
     <li>archistBasis(tag=meme_Supremacist)    ->最優秀的人類創造了遠古科技，也因此遠古科技能夠比其他事物都來的更優秀。</li>
-    <li>archistFact(tag=meme_Supremacist)     ->遠古科技理所當然的輕視我們，如同我們輕視比我們低賤的物種</li>
+    <li>archistFact(tag=meme_Supremacist)     ->遠古科技理所當然的輕視我們，如同我們輕視比我們低賤的物種。</li>
     <li>archistProphecy(tag=meme_Supremacist) ->只有當我們統治全人類之時，遠古科技才會帶著我們加入它們的行列。</li>
     <li>animistFact(tag=meme_Supremacist)     ->強大的精靈在決定誰是適合統治的人，並將力量借予那些擅於征服他人的人。</li>
     <li>animistProphecy(tag=meme_Supremacist) ->[itIsSaid]當一位至高的統治者能夠號令天下之時，將會開創新的秩序。</li>

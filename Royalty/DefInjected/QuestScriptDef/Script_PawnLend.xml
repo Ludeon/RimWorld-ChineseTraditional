@@ -32,8 +32,8 @@
     <li>colonists(colonistsToLendCount>1)->殖民者</li>
     <li>minAgeOrOlder(minAge==0)->殖民者</li>
     <li>minAgeOrOlder(minAge>0)->至少[minAge]歲的殖民者</li>
-    <li>pawnListHaveConjugation(colonistsToLendCount==1)->有</li>
-    <li>pawnListHaveConjugation(colonistsToLendCount>1)->有</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount==1)->已經</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount>1)->已經</li>
   </PawnLend.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[worker] Outsourcing</li>
@@ -73,7 +73,7 @@
     </rulesStrings>
   </PawnLend.DutyRulesAny.slateRef>
   <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_nameFull] of [asker_faction_name] to [dutyDescription]. -->
-  <PawnLend.LetterTextReturnAfterHelping.slateRef>{PAWNS}替[asker_faction_name]的[asker_nameFull][dutyDescription]之後回來了。</PawnLend.LetterTextReturnAfterHelping.slateRef>
+  <PawnLend.LetterTextReturnAfterHelping.slateRef>{PAWNS}[pawnListHaveConjugation]替[asker_faction_name]的[asker_nameFull][dutyDescription]之後回來了。</PawnLend.LetterTextReturnAfterHelping.slateRef>
   <!-- EN: <rulesStrings><li>dutyRoyalDescription->prepare a ceremony</li><li>dutyRoyalDescription->negotiate with a tribe</li><li>dutyRoyalDescription->explore a swamp</li><li>dutyRoyalDescription->translate a book</li><li>dutyRoyalDescription->set up a training ground</li><li>dutyRoyalDescription->harvest crops</li></rulesStrings> -->
   <PawnLend.DutyRulesRoyal.slateRef>
     <rulesStrings>
@@ -86,7 +86,7 @@
     </rulesStrings>
   </PawnLend.DutyRulesRoyal.slateRef>
   <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_royalTitleInCurrentFaction] [asker_nameFull] of [asker_faction_name] to [dutyRoyalDescription]. -->
-  <PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>{PAWNS}替[asker_faction_name]的[asker_royalTitleInCurrentFaction][asker_nameFull][dutyRoyalDescription]之後回來了。</PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>
+  <PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>{PAWNS}[pawnListHaveConjugation]替[asker_faction_name]的[asker_royalTitleInCurrentFaction][asker_nameFull][dutyRoyalDescription]之後回來了。</PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>
   <!-- EN: Shuttle arrived -->
   <PawnLend.LetterLabelShuttleArrived.slateRef>太空梭抵達</PawnLend.LetterLabelShuttleArrived.slateRef>
   <!-- EN: The shuttle has arrived to collect [colonistsToLendCount] of your colonists. -->
