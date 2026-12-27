@@ -6,7 +6,7 @@
   <!-- EN: damage -->
   <DamageLower>傷害</DamageLower>
   <!-- EN: seconds per attack -->
-  <SecondsPerAttackLower>每秒攻擊</SecondsPerAttackLower>
+  <SecondsPerAttackLower>秒/次攻擊</SecondsPerAttackLower>
 
   <!-- EN: Base value -->
   <StatsReport_BaseValue>基準值</StatsReport_BaseValue>
@@ -27,7 +27,7 @@
   <!-- EN: Skills -->
   <StatsReport_Skills>技能因素</StatsReport_Skills>
   <!-- EN: Post-process - other stats -->
-  <StatsReport_OtherStats>其它因素</StatsReport_OtherStats>
+  <StatsReport_OtherStats>後處理 - 其他數值</StatsReport_OtherStats>
   <!-- EN: Health -->
   <StatsReport_Health>健康</StatsReport_Health>
   <!-- EN: {0} importance -->
@@ -150,7 +150,7 @@
   <!-- EN: Room impressiveness -->
   <StatsReport_RoomImpressiveness>房間印象</StatsReport_RoomImpressiveness>
   <!-- EN: Lit -->
-  <StatsReport_Lit>文學</StatsReport_Lit>
+  <StatsReport_Lit>有照明</StatsReport_Lit>
   <!-- EN: Contains {0} -->
   <StatsReport_GraveFull>包含{0}</StatsReport_GraveFull>
   <!-- EN: Contains a human corpse -->
@@ -313,7 +313,7 @@
   <!-- EN: Food poisoning chance factor -->
   <Stat_Hediff_FoodPoisoningChanceFactor_Name>食物中毒率</Stat_Hediff_FoodPoisoningChanceFactor_Name>
   <!-- EN: A multiplier applied to the chance of getting food poisoning. -->
-  <Stat_Hediff_FoodPoisoningChanceFactor_Desc>適用於烹飪出有毒料理的意外機率。</Stat_Hediff_FoodPoisoningChanceFactor_Desc>
+  <Stat_Hediff_FoodPoisoningChanceFactor_Desc>套用於食物中毒機率的倍率。</Stat_Hediff_FoodPoisoningChanceFactor_Desc>
   <!-- EN: The rate at which this condition causes blood loss. -->
   <Stat_Hediff_BleedingRate_Desc>此情況的失血率。</Stat_Hediff_BleedingRate_Desc>
   <!-- EN: The amount of pain caused by this condition. -->
@@ -556,7 +556,7 @@
   <Stat_Animal_WoolValuePerYearDesc>這種動物一年的毛的市場價值。\n\n這是由每年的產毛量和毛的市場價值計算出來的。</Stat_Animal_WoolValuePerYearDesc>
 
   <!-- EN: How much of the total possible study you have performed on this object. -->
-  <Stat_Studiable_Desc>可對此對象進行研究的總點數。</Stat_Studiable_Desc>
+  <Stat_Studiable_Desc>在所有可研究量中，你已完成的研究量。</Stat_Studiable_Desc>
 
   <!-- EN: Source -->
   <Stat_Source_Label>來源</Stat_Source_Label>

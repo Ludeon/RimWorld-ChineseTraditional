@@ -19,7 +19,7 @@
     <li>threatDescription->a pack of (*Threat)[animalCount] manhunting [animalKind_labelPlural](/Threat) will arrive.</li>
   -->
   <Util_ManhunterPack.questDescriptionRules.rulesStrings>
-    <li>threatDescription->一群(*Threat)[animalCount]隻狂亂的[animalKind_labelPlural](/Threat)將會來襲。</li>
+    <li>threatDescription->(*Threat)[animalCount]隻狂亂的[animalKind_labelPlural](/Threat)將會來襲。</li>
   </Util_ManhunterPack.questDescriptionRules.rulesStrings>
   
   <!-- EN:
@@ -28,8 +28,8 @@
     <li>defaultSiteAppearedLetterLabel->Site appeared: [site_label]</li>
   -->
   <Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>
-    <li>threatDescription->一個新站點將會出現在附近。除非你去摧毀它，否則[allSitePartsDescriptions]將會一直存在。</li>
-    <li>defaultSiteAppearedLetterText->一個新站點將會出現在附近。\n\n[allSitePartsDescriptions]</li>
+    <li>threatDescription->附近將出現一個新地點，[allSitePartsDescriptions]這個威脅會一直存在，直到你前去摧毀它。</li>
+    <li>defaultSiteAppearedLetterText->附近出現了一個新地點。\n\n[allSitePartsDescriptions]</li>
     <li>defaultSiteAppearedLetterLabel->站點[site_label]已出現。</li>
   </Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>
   

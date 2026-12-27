@@ -13,7 +13,11 @@
   -->
   <Beggars.questContentRules.rulesStrings>
     <li>letterLabelBeggarsBetrayed->[groupLabelSingleOrPlural]被傷害了</li>
-    <li>letterTextBeggarsBetrayed->請求你的幫助的[groupLabelSingleOrPlural]被傷害了。具善行信仰的信徒們將會變得不高興。</li>
+    <li>letterTextBeggarsBetrayed->[wasWere]在請求你幫助的[groupLabelSingleOrPlural][hasHave]遭到傷害。具善行信仰的信徒們將會變得不高興。</li>
+    <li>hasHave(beggarCount==1)->已</li>
+    <li>hasHave(beggarCount>=2)->已</li>
+    <li>wasWere(beggarCount==1)->正</li>
+    <li>wasWere(beggarCount>=2)->正</li>
     <li>groupLabelSingleOrPlural(beggarCount==1)->流浪者</li>
     <li>groupLabelSingleOrPlural(beggarCount>=2)->流浪者們</li>
   </Beggars.questContentRules.rulesStrings>
@@ -55,16 +59,16 @@
     <li>moveOnInfo(beggarCount>=2)->The [groupLabelPlural] will move on after [visitDurationTicks_duration]</li>
   -->
   <Beggars.questDescriptionRules.rulesStrings>
-    <li>groupLabelPlural->流浪者們</li>
-    <li>groupLabelPlural(allChildren==true,priority=1)->兒童們</li>
+    <li>groupLabelPlural->流浪者</li>
+    <li>groupLabelPlural(allChildren==true,priority=1)->兒童</li>
     <li>groupLabelSingle->流浪者</li>
     <li>groupLabelSingle(childCount>=1,priority=1)->兒童</li>
-    <li>travelerInfo(beggarCount==1)->這[groupLabelSingle]</li>
+    <li>travelerInfo(beggarCount==1)->這名[groupLabelSingle]</li>
     <li>travelerInfo(beggarCount>=2)->這群[groupLabelPlural]</li>
     <li>beggingForInfo->[requestedThing_label]x[requestedThingCount]</li>
     <li>traverObjective(beggarCount==1)->[beggars0_objective]</li>
     <li>traverObjective(beggarCount>=2)->他們</li>
-    <li>questDescription->[approachInfo]。[requestInfo]。[claimInfo]。\n\n[interactionInfo]。\n\n[moveOnInfo]。\n\n[travelerInfo]不屬於任何派系。如果你想，也可以選擇殺掉他們、俘虜、當奴隸販賣甚至摘除[traverObjective]的器官，而不會有外交關係後果。</li>
+    <li>questDescription->[approachInfo]。[requestInfo]。[claimInfo]。\n\n[interactionInfo]。\n\n[moveOnInfo]。\n\n[travelerInfo]不屬於任何派系。如果你想，也可以選擇將[traverObjective]殺掉、俘虜、當奴隸販賣，甚至摘除器官，而不會有外交關係後果。</li>
     <li>approachInfo(beggarCount==1)->一名叫做[beggars0_nameDef]的窮困[groupLabelSingle]正在接近殖民地乞求援助</li>
     <li>approachInfo(beggarCount>=2)->一群窮困的[groupLabelPlural]正在接近殖民地乞求援助</li>
     <li>approachInfo(beggarCount>=2,childCount==1,priority=1)->一群帶著一名小孩的窮困的[groupLabelPlural]正在接近殖民地乞求援助</li>
@@ -72,22 +76,22 @@
     <li>requestInfo(beggarCount==1)->[beggars0_nameDef]想要[beggingForInfo]</li>
     <li>requestInfo(beggarCount>=2)->這群[groupLabelPlural]想要[beggingForInfo]</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)->[beggars0_nameDef]需要白銀去支付給海賊團伙的欠債，他們正在追捕[beggars0_objective]</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver,childCount==1,priority=1)->[beggars0_nameDef]需要白銀去贖回被海賊們奴役的姊姊。</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)->[beggars0_nameDef]需要藥品去治療附近一位受傷的流浪者。</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal,childCount==1,priority=1)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]在附近受傷的小弟弟。</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver,childCount==1,priority=1)->[beggars0_nameDef]需要白銀去贖回[beggars0_possessive]姊姊，她被海賊奴役了</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)->[beggars0_nameDef]需要藥品去治療附近一位受傷的流浪者</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal,childCount==1,priority=1)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]小弟弟，他在附近受傷了</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]愛寵，牠在路上受傷了</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)->[beggars0_nameDef]需要[requestedThing_label]來為他的一位身體虛弱的朋友接種以抵抗致命疾病</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)->[beggars0_nameDef]需要以酒澆愁，因為[beggars0_possessive]一名同伴在路上遭遇意外死去，使他感到哀傷</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer,childCount==1,priority=1)->[beggars0_nameDef]需要[requestedThing_label]來舒緩[beggars0_possessive]患病叔叔的痛苦。</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)->[beggars0_nameDef]需要[requestedThing_label]，好為一位體弱的朋友接種，以抵抗致命疾病</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)->[beggars0_nameDef]想借酒澆愁，因為[beggars0_possessive]一名旅伴在可怕的意外中喪生</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer,childCount==1,priority=1)->[beggars0_nameDef]需要[requestedThing_label]來舒緩重病叔叔的痛苦</li>
     <li>claimInfo(beggarCount>=2,requestedThingDefName==Silver)->他們需要白銀去贖回被綁架的朋友</li>
     <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineHerbal)->他們需要藥品去為他們的一名因機械族而受傷的同伴進行緊急手術</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineHerbal,allChildren==true,priority=1)->他們需要草藥來為一位因高燒臥床不起的朋友調製草藥。</li>
+    <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineHerbal,allChildren==true,priority=1)->他們需要藥品，好為一位因高燒臥床不起的朋友調製藥方</li>
     <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineIndustrial)->他們需要藥品去救一名留在附近的一處被洗劫過的據點的朋友</li>
     <li>claimInfo(beggarCount>=2,requestedThingDefName==Penoxycyline)->他們需要[requestedThing_label]去繼續安全地旅行至他們能稱為家的地方</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Beer)->他們需要以酒澆愁，因為他們的家園在一場突襲中被洗劫一空了</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Beer,allChildren==true,priority=1)->他們希望使用[requestedThing_label]把兒童奴隸商人灌醉，在不驚動他的情況下，從他手上救出他們的成員。</li>
+    <li>claimInfo(beggarCount>=2,requestedThingDefName==Beer)->他們想要[requestedThing_label]來澆愁，因為他們的家園在一場可怕的襲擊中毀了</li>
+    <li>claimInfo(beggarCount>=2,requestedThingDefName==Beer,allChildren==true,priority=1)->他們希望用[requestedThing_label]灌醉奴隸商人，再趁機救出朋友</li>
     <li>interactionInfo(beggarCount==1)->你可以點選一名居民並右鍵點擊[beggars0_nameDef]來幫助[beggars0_objective]</li>
-    <li>interactionInfo(beggarCount>=2)->你可以點選一名居民並右鍵點擊[groupLabelPlural]來幫助[beggars0_nameDef]</li>
+    <li>interactionInfo(beggarCount>=2)->你可以點選一名居民並右鍵點擊[beggars0_nameDef]來幫助[groupLabelPlural]</li>
     <li>moveOnInfo(beggarCount==1)->[beggars0_nameDef]會在[visitDurationTicks_duration]後離開</li>
     <li>moveOnInfo(beggarCount>=2)->[groupLabelPlural]會在[visitDurationTicks_duration]後離開</li>
   </Beggars.questDescriptionRules.rulesStrings>

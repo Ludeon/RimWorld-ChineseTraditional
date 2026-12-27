@@ -19,7 +19,7 @@
     <li>r_logentry->[INITIATOR_definite]用[INITIATOR_possessive][WEAPON_label]向[RECIPIENT_definite][firedat]。</li>
     <li>r_logentry->[INITIATOR_definite]使用[INITIATOR_possessive][WEAPON_label]對[RECIPIENT_definite][fired]。</li>
     <li>r_logentry->[INITIATOR_definite]向著[RECIPIENT_definite][firedat]。</li>
-    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite]用[INITIATOR_possessive] [WEAPON_label][fired]。</li>
+    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite]用[INITIATOR_possessive][WEAPON_label][fired]。</li>
     <li>fired(p=2)->[verb_fired]</li>
     <li>fired->[skillAdv][verb_fired]</li>
     <li>firedat->發射</li>

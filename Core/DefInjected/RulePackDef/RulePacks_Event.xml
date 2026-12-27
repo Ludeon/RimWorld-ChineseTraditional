@@ -37,11 +37,11 @@
     <li>stumbled->staggered</li>
   -->
   <Event_Stun.rulePack.rulesStrings>
-    <li>r_logentry->[SUBJECT_definite]在戰鬥中被[stunned]了。</li>
-    <li>r_logentry->[SUBJECT_definite]被[INITIATOR_definite]的攻擊[stunned]了。</li>
-    <li>stunned->眩暈</li>
+    <li>r_logentry->[SUBJECT_definite]在戰鬥中[stunned]了。</li>
+    <li>r_logentry->[SUBJECT_definite]因[INITIATOR_definite]的攻擊而[stunned]了。</li>
+    <li>stunned(p=3)->眩暈</li>
     <li>stunned->暈頭轉向</li>
-    <li>stunned->昏迷</li>
+    <li>stunned->恍惚</li>
     <li>stunned->迷失方向</li>
     <li>r_logentry->[SUBJECT_definite][staggered]了。</li>
     <li>r_logentry->[SUBJECT_definite]被攻擊而[staggered]了。</li>
@@ -50,8 +50,8 @@
     <li>staggered->步履蹣跚</li>
     <li>staggered->失去重心</li>
     <li>staggered->暈頭轉向</li>
-    <li>r_logentry->[SUBJECT_definite][stumbled]而混亂了。</li>
-    <li>r_logentry->[SUBJECT_definite][stumbled]而混亂了。</li>
+    <li>r_logentry->[SUBJECT_definite]視線模糊，[stumbled]。</li>
+    <li>r_logentry->[SUBJECT_definite]茫然失措，[stumbled]。</li>
     <li>stumbled(p=3)->東倒西歪</li>
     <li>stumbled->站不穩</li>
     <li>stumbled->失去重心</li>

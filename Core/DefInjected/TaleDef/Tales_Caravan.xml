@@ -29,13 +29,13 @@
   -->
   <CaravanAmbushDefeated.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的旅隊成功抵禦了一場攻擊</li>
-    <li>tale_noun->這場戰鬥以[PAWN_nameDef]的旅隊的勝利告終</li>
+    <li>tale_noun->[PAWN_nameDef]的旅隊擊退了一場伏擊</li>
     <li>image->[PAWN_nameFull]在[circumstance_group]的同時組織反抗</li>
     <li>image->[PAWN_nameFull]揮舞著[Weapon]進行防禦的同時[circumstance_group]</li>
     <li>image->[PAWN_nameFull]用[PAWN_possessive][Weapon]進行反擊的同時[circumstance_group]</li>
     <li>image->[PAWN_nameFull]在[circumstance_group]時站得和建築一樣高</li>
-    <li>image->[PAWN_nameFull]在[circumstance_group]時表現得毫無畏懼</li>
-    <li>image->[PAWN_nameFull]在[circumstance_group]時小心翼翼</li>
+    <li>image->[PAWN_nameFull]在[circumstance_group]時露出[AdjectiveBadass]的神情</li>
+    <li>image->[PAWN_nameFull]在[circumstance_group]時露出[AdjectiveAngsty]的神情</li>
     <li>circumstance_phrase->阻止敵人逼近</li>
     <li>circumstance_phrase->圍繞貨車移動</li>
     <li>circumstance_phrase->放聲大吼</li>
@@ -43,13 +43,13 @@
     <li>circumstance_phrase->全身覆滿[Gore]</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]揮舞著[Weapon]步步進逼。</li>
     <li>desc_sentence->一名虎背熊腰的[Enemy]揮舞著[Weapon]步步進逼。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]面露凶光的逼近。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]來勢洶洶的殺來。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]帶著[AdjectiveBadass]的眼神逼近。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]帶著[AdjectiveAngsty]的眼神逼近。</li>
     <li>desc_sentence->[Quantity_adjphrase]隻[Animal]正步步進逼，[Color]色的眼眸閃爍著。</li>
     <li>desc_sentence->[Quantity_adjphrase]隻[Animal]渾身覆滿[Gore]的殺來。</li>
     <li>desc_sentence->地面遍布[Gore]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]逃離了區域。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]逃離了區域。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]逃離了區域。</li>
   </CaravanAmbushDefeated.rulePack.rulesStrings>
   
   <!-- EN: caravan assault successful -->
@@ -75,12 +75,12 @@
   -->
   <CaravanAssaultSuccessful.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的旅隊成功攻破了敵人的防衛</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，朝[Enemy]衝去</li>
+    <li>image->[PAWN_nameFull]朝[Enemy]衝去，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]揮舞著[Weapon]，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]舞動著[Weapon]，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]站得和建築一樣高，[circumstance_group]</li>
-    <li>circumstance_phrase->眼中透出凶光</li>
-    <li>circumstance_phrase->毫不畏懼</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼中流露[AdjectiveBadass]的神色</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼中流露[AdjectiveAngsty]的神色</li>
     <li>circumstance_phrase->放聲大吼</li>
     <li>circumstance_phrase->全身覆滿[Gore]</li>
     <li>desc_sentence->[Quantity_adjphrase]名[Enemy]在這陣突擊之中退縮。</li>
@@ -90,7 +90,7 @@
     <li>desc_sentence->一座[Community]在遠處冒出陣陣煙霧。</li>
     <li>desc_sentence->地面遍布[Gore]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]逃離了區域。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]逃離了區域。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]逃離了區域。</li>
   </CaravanAssaultSuccessful.rulePack.rulesStrings>
   
   <!-- EN: caravan fled -->
@@ -121,20 +121,20 @@
     <li>tale_noun->[PAWN_nameDef]的旅隊正在逃離危險</li>
     <li>tale_noun->[PAWN_nameDef]的旅隊正在逃離敵人</li>
     <li>tale_noun->[PAWN_nameDef]的旅隊驚險的逃離了危險</li>
-    <li>tale_noun->[PAWN_nameDef]正被敵人追擊</li>
+    <li>tale_noun->[PAWN_nameDef]的旅隊正被敵人追趕</li>
     <li>image->[PAWN_nameFull]死命的逃過了[circumstance_group]</li>
     <li>image->[PAWN_nameFull]狂奔逃過了[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]藏到一顆大石後面，躲避[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]藏到[TerrainFeature]後面，躲避[circumstance_group]</li>
     <li>image->[PAWN_nameFull]一邊戰鬥一邊躲避[circumstance_group]</li>
-    <li>image->[PAWN_nameFull]悄悄躲過了[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]悠哉地走開，躲過了[circumstance_group]</li>
     <li>circumstance_phrase->[Quantity_adjphrase]名[Enemy]的追殺</li>
-    <li>circumstance_phrase->[Quantity_adjphrase]名[Enemy]搜索</li>
+    <li>circumstance_phrase->[Quantity_adjphrase]名[Enemy]的搜索</li>
     <li>circumstance_phrase->[Quantity_adjphrase]名[Enemy]</li>
-    <li>circumstance_phrase->[Quantity_adjphrase]頭敵人的[Animal]</li>
-    <li>circumstance_phrase->一名虎背熊腰的敵人[Enemy]</li>
+    <li>circumstance_phrase->[Quantity_adjphrase]隻敵人的[Animal]</li>
+    <li>circumstance_phrase->一名[AdjectiveLarge]的[Enemy]</li>
     <li>desc_sentence->[PAWN_nameDef]身後的追兵正揮舞著[Weapon]。</li>
     <li>desc_sentence->[PAWN_nameDef]身後的追兵渾身纏繞著[Color]色煙霧。</li>
-    <li>desc_sentence->[PAWN_nameDef]身後的追兵露出凶狠的眼神。</li>
+    <li>desc_sentence->[PAWN_nameDef]身後的追兵露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->[PAWN_nameDef]身後的追兵正揮舞著[Weapon]。</li>
     <li>desc_sentence->[PAWN_nameDef]汗流浹背。</li>
     <li>desc_sentence->[PAWN_nameDef]跑得上氣不接下氣。</li>
@@ -164,21 +164,21 @@
   <CaravanFormed.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]正準備朝冒險出發</li>
     <li>tale_noun->[PAWN_nameDef]正組織旅隊</li>
-    <li>image->[PAWN_nameFull][circumstance_group]向目的地進發</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，遙望地平線</li>
+    <li>image->[PAWN_nameFull]向目的地進發，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]遙望地平線，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]裝滿行囊，[circumstance_group]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，規劃著行程。</li>
+    <li>image->[PAWN_nameFull]規劃著行程，[circumstance_group]</li>
     <li>circumstance_phrase->全副武裝</li>
     <li>circumstance_phrase->帶足補給</li>
     <li>circumstance_phrase->為探險做好萬全準備</li>
-    <li>circumstance_phrase->雙眼炯炯發亮</li>
-    <li>circumstance_phrase->士氣高昂</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼中透出熱切的光芒</li>
+    <li>circumstance_phrase->[PAWN_possessive]眼中流露[AdjectiveAny]的神色</li>
     <li>desc_sentence->[Quantity_adjphrase]名[ally]看著他們進行著準備。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[ally]出手幫忙準備。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]在遠處探頭探腦。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]的身影在遠處鬼鬼祟祟。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[Enemy]畏縮著退離現場。</li>
+    <li>desc_sentence->遠處可以看見[TerrainFeature]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]從遠方投以注目。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭無害的[Animal]在附近遊蕩。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻無害的[Animal]在附近遊蕩。</li>
   </CaravanFormed.rulePack.rulesStrings>
   
   <!-- EN: caravan remote mining -->
@@ -204,21 +204,21 @@
   -->
   <CaravanRemoteMining.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的旅隊正在外地採掘豐富的[MATERIAL_label]</li>
-    <li>image->[PAWN_nameFull]正[circumstance_group]的用工具開挖一面[MATERIAL_label]岩壁</li>
-    <li>image->[PAWN_nameFull][circumstance_group]的捧著一大塊[MATERIAL_label]原石</li>
-    <li>image->[PAWN_nameFull][circumstance_group]的依靠著一面[MATERIAL_label]岩壁稍做休息</li>
-    <li>image->[PAWN_nameFull][circumstance_group]的協調開採隊伍挖掘含量豐富的[MATERIAL_label]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]的仔細檢查礦脈</li>
+    <li>image->[PAWN_nameFull]正用工具開挖一面[MATERIAL_label]岩壁，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]捧著一大塊[MATERIAL_label]原石，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]依靠著一面[MATERIAL_label]岩壁稍做休息，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]協調開採隊伍挖掘含量豐富的[MATERIAL_label]，[circumstance_group]</li>
+    <li>image->[PAWN_nameFull]仔細檢查豐富的[MATERIAL_label]礦脈，[circumstance_group]</li>
     <li>circumstance_phrase->滿頭大汗</li>
-    <li>circumstance_phrase->雙眼發亮</li>
+    <li>circumstance_phrase->帶著[AdjectiveFriendly]的表情</li>
     <li>circumstance_phrase->開懷大笑</li>
-    <li>circumstance_phrase->帶著滿足的表情</li>
+    <li>circumstance_phrase->[PAWN_possessive]臉上露出滿足的表情</li>
     <li>circumstance_phrase->左顧右盼</li>
     <li>desc_sentence->[Quantity_adjphrase]名[ally]提供了幫助。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]在附近遊蕩。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]在附近遊蕩。</li>
     <li>desc_sentence->就在不遠處有著臨時搭建的住所。</li>
     <li>desc_sentence->遠處還能看見[Quantity_adjphrase]條礦脈。</li>
-    <li>desc_sentence->遠處可以看見幾顆樹木。</li>
+    <li>desc_sentence->遠處可以看見[TerrainFeature]。</li>
     <li>desc_sentence->[PAWN_nameDef]在工作中渾身沾滿汗水和沙塵。</li>
   </CaravanRemoteMining.rulePack.rulesStrings>
   

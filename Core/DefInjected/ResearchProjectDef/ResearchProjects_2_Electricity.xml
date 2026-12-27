@@ -34,8 +34,9 @@
   -->
   <Autodoors.generalRules.rulesStrings>
     <li>subject->自動門</li>
+    <li>subject->自動開關門</li>
     <li>subject_story->任職於一家機械人安全公司，開啟了自動化測試員職涯的大門</li>
-    <li>subject_story->為原型自動門製作了一個獨特的模型</li>
+    <li>subject_story->製作了數款獨特的自動門原型</li>
     <li>subject_story->非常努力地確保門在打開或關閉時發出令人滿意的「嘶嘶聲」</li>
     <li>subject_gerund->建造自動門</li>
   </Autodoors.generalRules.rulesStrings>
@@ -72,7 +73,7 @@
   -->
   <BiofuelRefining.generalRules.rulesStrings>
     <li>subject->生質燃料</li>
-    <li>subject_story->一艘發電船失去動力時被困住。[ANYPAWN_pronoun]利用自己的提煉知識將人類遺體轉化為生質燃料並重新啟動引擎</li>
+    <li>subject_story->被困在一艘失去動力的世代飛船中。[ANYPAWN_pronoun]利用[ANYPAWN_possessive]提煉知識將人類遺體轉化為生質燃料並重新啟動引擎</li>
     <li>subject_story->使用自動化生物精煉廠在冰凍世界上開始漫長的地球化過程</li>
     <li>subject_story->開設了一家釀酒廠來生產私釀烈酒，但發現到它是無法飲用的，於是將其作為化合燃料出售</li>
     <li>subject_gerund->提煉生質燃料</li>
@@ -102,7 +103,7 @@
   <!-- EN: advanced lights -->
   <ColoredLights.label>高級燈</ColoredLights.label>
   <!-- EN: Build powerful outdoors lights. Additionally, customize the color of electric lights and reduce their power consumption by half. This does not affect sun lamps. -->
-  <ColoredLights.description>改變一般立燈的顏色，並使立燈耗電量減半。此研究並不影響太陽燈。</ColoredLights.description>
+  <ColoredLights.description>建造強力的戶外燈具。此外，可以自訂電燈的顏色，並使其耗電量減半。此研究不影響太陽燈。</ColoredLights.description>
   <!-- EN:
     <li>subject->advanced lighting</li>
     <li>subject_story->installed floodlights all around the prison world's many security perimeters</li>
@@ -283,7 +284,7 @@
   <GunTurrets.generalRules.rulesStrings>
     <li>subject->砲塔</li>
     <li>subject_story->日常工作是研究人工智慧，使砲塔能夠識別友軍和敵人</li>
-    <li>subject_story->設計了一個模組化砲塔皮套，能夠容納任何武器類型</li>
+    <li>subject_story->設計了一個模組化的砲塔槍座，能夠容納任何類型的武器</li>
     <li>subject_story->在發動衝鋒之前會在遠處先解決敵人的砲塔</li>
     <li>subject_gerund->建造自動砲塔</li>
   </GunTurrets.generalRules.rulesStrings>
@@ -345,7 +346,7 @@
     <li>subject_story->收集死去的機械族的遺骸並將其分解以獲取資源</li>
     <li>subject_story->在郊區住宅的地下室悄悄建造了一個自製武器庫</li>
     <li>subject_story->雖然是和平主義者，但為許多槍匠建造了機械加工桌</li>
-    <li>subject_gerund->建築機械加工設備</li>
+    <li>subject_gerund->建造機械加工設備</li>
     <li>subject_gerund->機械加工</li>
   </Machining.generalRules.rulesStrings>
   
@@ -365,10 +366,10 @@
   <Mortars.generalRules.rulesStrings>
     <li>subject->攻城武器</li>
     <li>subject->迫擊砲</li>
-    <li>subject_story->在推翻城鎮議會的圍攻行動時尤關重要</li>
+    <li>subject_story->在推翻城鎮議會的溫室圍攻中扮演了關鍵角色</li>
     <li>subject_story->為當地警察開發了一種可折疊的輕型迫擊砲管</li>
     <li>subject_story->用迫擊彈從遠處拆除了許多廢棄建築物</li>
-    <li>subject_gerund->製作迫擊砲彈</li>
+    <li>subject_gerund->製作迫擊砲</li>
     <li>subject_gerund->建造簡單的攻城武器</li>
   </Mortars.generalRules.rulesStrings>
   
@@ -386,7 +387,7 @@
   <NutrientPaste.generalRules.rulesStrings>
     <li>subject->營養膏</li>
     <li>subject_story->在工廠食堂工作，並設計了營養膏來節省所有人力</li>
-    <li>subject_story->由於疾病而失去了嗅覺，因此發明了一種廉價、無味的營養膏</li>
+    <li>subject_story->由於疾病而失去了[ANYPAWN_possessive]嗅覺，因此發明了一種廉價、無味的營養膏</li>
     <li>subject_story->提倡將所有有機物，甚至是屍體，回收成營養膏</li>
     <li>subject_gerund->建造營養膏合成機</li>
   </NutrientPaste.generalRules.rulesStrings>
@@ -408,7 +409,7 @@
     <li>subject->防腐食品</li>
     <li>subject_story->知道，當災難發生時，有足夠的食品包可以撐到救援人員到達</li>
     <li>subject_story->建立了一個公益廚房，向所有出港船隻捐贈生存食品包</li>
-    <li>subject_story->在有數百年歷史的山上發現了生存食品包</li>
+    <li>subject_story->在山裡發現了數百年前的生存食品包</li>
     <li>subject_gerund->準備生存食品包</li>
   </PackagedSurvivalMeal.generalRules.rulesStrings>
   
@@ -469,7 +470,7 @@
     <li>subject->太陽能</li>
     <li>subject_story->建立了多光譜太陽能發電場</li>
     <li>subject_story->研究了最大化太陽能捕獲比率的方法</li>
-    <li>subject_story->留在太陽探潛器上觀看恆星光球層的近天體飛行</li>
+    <li>subject_story->搭乘太陽探測艇出發，去近距離飛掠觀看恆星的光球層</li>
     <li>subject_gerund->建造太陽能板</li>
   </SolarPanels.generalRules.rulesStrings>
   
@@ -488,9 +489,9 @@
   <SterileMaterials.generalRules.rulesStrings>
     <li>subject->抗菌表層</li>
     <li>subject_story->透過堅持對所有設備進行有效、一致的消毒，而避免了許多死亡</li>
-    <li>subject_story->開設了一個飼料廚房，從系統外獨立運作，以不會發生食物中毒而聞名</li>
+    <li>subject_story->開設了一間飼料廚房，以身為全星系唯一從未出現食物中毒的廚房而聞名</li>
     <li>subject_story->建立了裝飾瓷磚廠，兼營醫療設備和抗菌地磚</li>
-    <li>subject_gerund->抗菌表層</li>
+    <li>subject_gerund->表面殺菌</li>
     <li>subject_gerund->鋪設抗菌地磚</li>
   </SterileMaterials.generalRules.rulesStrings>
   
@@ -529,7 +530,7 @@
     <li>subject_story->看著樹枝和樹葉被拉向下游，並想像到其中的力量</li>
     <li>subject_story->將電纜連接到封建世界的古老麵粉廠</li>
     <li>subject_story->將一艘明輪船擱淺在廢墟世界的海岸上，並將其改造成水力發電機</li>
-    <li>subject_gerund->水力發電機</li>
+    <li>subject_gerund->建造水力發電機</li>
   </WatermillGenerator.generalRules.rulesStrings>
   
 </LanguageData>

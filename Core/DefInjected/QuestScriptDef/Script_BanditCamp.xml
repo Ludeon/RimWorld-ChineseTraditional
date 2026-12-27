@@ -5,7 +5,7 @@
     <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] based in a nearby camp have been raiding their caravans. The camp is controlled by [siteFaction_name].\n\n[asker_nameDef] is asking us to destroy the camp, which means eliminating all enemies and turrets. [asker_label] says that [sitePart0_description].</li>
   -->
   <OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
-    <li>questDescription->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我們發送了一則訊息。根據情報，[siteFaction_pawnsPlural]附近的營地襲擊他們的旅隊。營地屬於[siteFaction_name]。\n\n[asker_nameDef]請求我們摧毀營地，意思就是殲滅所有的敵人、砲塔。 [asker_label]說[sitePart0_description]。</li>
+    <li>questDescription->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我們發送了一則訊息。根據情報，駐紮在附近營地的[siteFaction_pawnsPlural]一直在襲擊他們的旅隊。營地屬於[siteFaction_name]。\n\n[asker_nameDef]請求我們摧毀營地，意思就是殲滅所有的敵人、砲塔。[asker_label]說[sitePart0_description]。</li>
   </OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->The [bandit] [camp]</li>
@@ -25,17 +25,26 @@
     <li>bandit->Brigand</li>
   -->
   <OpportunitySite_BanditCamp.questNameRules.rulesStrings>
-    <li>questName->[asker_nameDef]的營地獎勵</li>
-    <li>questName->[enemyFaction_pawnsPlural]的營地</li>
-    <li>questName->土匪營地</li>
-    <li>questName->襲擊者營地</li>
-    <li>questName->摧毀營地</li>
-    <li>questName->幫助[asker_nameDef]</li>
+    <li>questName->那座[bandit][camp]</li>
+    <li>questName->[bandit][camp]</li>
+    <li>questName->[asker_nameDef]與[camp]</li>
+    <li>camp->營地</li>
+    <li>camp->哨站</li>
+    <li>camp->巢穴</li>
+    <li>camp->據點</li>
+    <li>bandit->土匪</li>
+    <li>bandit->襲擊者</li>
+    <li>bandit->不法之徒</li>
+    <li>bandit->亡命之徒</li>
+    <li>bandit->逃犯</li>
+    <li>bandit->掠奪者</li>
+    <li>bandit->強盜</li>
+    <li>bandit->匪徒</li>
   </OpportunitySite_BanditCamp.questNameRules.rulesStrings>
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>任務失效：[resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>
   <!-- EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired. -->
-  <OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>土匪們已經滿載而歸了。任務「[resolvedQuestName]」失效。</OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>土匪營地已收拾撤離。任務「[resolvedQuestName]」失效。</OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>任務失敗：[resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>
   <!-- EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended. -->

@@ -83,7 +83,7 @@
   <CustomGrip.traitAdjectives.3>高握力</CustomGrip.traitAdjectives.3>
   
   <!-- EN: EMP cannon -->
-  <EMPLauncher.label> EMP 加農砲</EMPLauncher.label>
+  <EMPLauncher.label>EMP 加農砲</EMPLauncher.label>
   <!-- EN: This weapon has an attached EMP shell launcher. The shell emits a burst of electromagnetic energy that stuns electronic targets like turrets and mechanoids. Once fired, it must be reloaded using steel. -->
   <EMPLauncher.description>此武器裝有一個 EMP 砲彈發射器。該彈發射出 EMP ，能夠使砲塔和機械族等的電子目標癱瘓。發射後，必須使用鋼鐵重新裝填。</EMPLauncher.description>
   <!-- EN: shell -->
@@ -93,9 +93,9 @@
   <!-- EN: EMP -->
   <EMPLauncher.traitAdjectives.0>EMP</EMPLauncher.traitAdjectives.0>
   <!-- EN: disabling -->
-  <EMPLauncher.traitAdjectives.1>停用中</EMPLauncher.traitAdjectives.1>
+  <EMPLauncher.traitAdjectives.1>癱瘓</EMPLauncher.traitAdjectives.1>
   <!-- EN: stunning -->
-  <EMPLauncher.traitAdjectives.2>癱瘓中</EMPLauncher.traitAdjectives.2>
+  <EMPLauncher.traitAdjectives.2>震暈</EMPLauncher.traitAdjectives.2>
   
   <!-- EN: EMP pulser -->
   <EMPPulser.label>EMP 脈衝器</EMPPulser.label>
@@ -108,14 +108,14 @@
   <!-- EN: pulse -->
   <EMPPulser.traitAdjectives.0>脈衝</EMPPulser.traitAdjectives.0>
   <!-- EN: EMP -->
-  <EMPPulser.traitAdjectives.1> EMP </EMPPulser.traitAdjectives.1>
+  <EMPPulser.traitAdjectives.1>EMP</EMPPulser.traitAdjectives.1>
   
   <!-- EN: EMP rounds -->
   <EMPRounds.label>EMP 子彈</EMPRounds.label>
   <!-- EN: This weapon fires rounds with embedded EMP capacitors, which will temporarily disable electronics and mechanoids. -->
   <EMPRounds.description>此武器發射嵌入了 EMP 電容的子彈，這會使電子設備和機械族暫時失靈。</EMPRounds.description>
   <!-- EN: EMP -->
-  <EMPRounds.traitAdjectives.0> EMP </EMPRounds.traitAdjectives.0>
+  <EMPRounds.traitAdjectives.0>EMP</EMPRounds.traitAdjectives.0>
   <!-- EN: electric -->
   <EMPRounds.traitAdjectives.1>電力</EMPRounds.traitAdjectives.1>
   <!-- EN: shocking -->
@@ -175,7 +175,7 @@
   <!-- EN: Special ammunition makes this weapon more powerful than normal. The heavy recoil makes it less accurate. -->
   <HighPowerRounds.description>特殊彈藥使此武器比普通武器更強大。但沉重的後座力降低了準確性。</HighPowerRounds.description>
   <!-- EN: atlas -->
-  <HighPowerRounds.traitAdjectives.0>圖冊</HighPowerRounds.traitAdjectives.0>
+  <HighPowerRounds.traitAdjectives.0>阿特拉斯</HighPowerRounds.traitAdjectives.0>
   <!-- EN: hi-power -->
   <HighPowerRounds.traitAdjectives.1>高威力</HighPowerRounds.traitAdjectives.1>
   <!-- EN: heavy-shot -->
@@ -252,7 +252,7 @@
   <!-- EN: This weapon fires ammunition that contains a flammable chemical. It has a chance to ignite targets. -->
   <IncendiaryRounds.description>這武器發射含有易燃化學物的彈藥，有機會點燃目標。</IncendiaryRounds.description>
   <!-- EN: red -->
-  <IncendiaryRounds.traitAdjectives.0>紅</IncendiaryRounds.traitAdjectives.0>
+  <IncendiaryRounds.traitAdjectives.0>紅色</IncendiaryRounds.traitAdjectives.0>
   <!-- EN: fiery -->
   <IncendiaryRounds.traitAdjectives.1>灼熱</IncendiaryRounds.traitAdjectives.1>
   <!-- EN: flaming -->
@@ -350,7 +350,7 @@
   <!-- EN: sharp -->
   <PiercingRounds.traitAdjectives.1>尖銳</PiercingRounds.traitAdjectives.1>
   <!-- EN: sabot -->
-  <PiercingRounds.traitAdjectives.2>穿甲彈</PiercingRounds.traitAdjectives.2>
+  <PiercingRounds.traitAdjectives.2>穿甲</PiercingRounds.traitAdjectives.2>
   <!-- EN: penetrating -->
   <PiercingRounds.traitAdjectives.3>突破</PiercingRounds.traitAdjectives.3>
   
@@ -368,7 +368,7 @@
   <!-- EN: This weapon is retrofitted with pulse-charge technology, imbuing bullets with unstable energy. The weapon was clearly not designed for this, dramatically lowering its accuracy. -->
   <PulseCharger.description>這武器加裝了脈衝充能技術，賦予子彈不穩定的能量。顯然，這種設計並不適合此武器，極大地降低了其準確性。</PulseCharger.description>
   <!-- EN: charged-shot -->
-  <PulseCharger.traitAdjectives.0>充能子彈</PulseCharger.traitAdjectives.0>
+  <PulseCharger.traitAdjectives.0>充能射擊</PulseCharger.traitAdjectives.0>
   <!-- EN: charged -->
   <PulseCharger.traitAdjectives.1>充能</PulseCharger.traitAdjectives.1>
   <!-- EN: pulse-charged -->
@@ -478,7 +478,7 @@
   <!-- EN: tox rounds -->
   <ToxRounds.label>毒性彈藥</ToxRounds.label>
   <!-- EN: This weapon fires rounds coated with toxic chemicals, which sicken wounded targets. -->
-  <ToxRounds.description>此武器發射塗有有毒化學物質的彈藥，對受傷目標造成更多痛苦。</ToxRounds.description>
+  <ToxRounds.description>此武器發射塗有毒性化學物質的彈藥，使受傷的目標中毒生病。</ToxRounds.description>
   <!-- EN: green -->
   <ToxRounds.traitAdjectives.0>綠色</ToxRounds.traitAdjectives.0>
   <!-- EN: poison -->

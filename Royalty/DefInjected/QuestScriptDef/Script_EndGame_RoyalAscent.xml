@@ -9,7 +9,7 @@
     <li>threatsInfo-></li>
   -->
   <EndGame_RoyalAscent.questDescriptionRules.rulesStrings>
-    <li>questDescription->[intro][asker_faction_name]的[asker_faction_leaderTitle]，[asker_nameFull]，將會應其轄下的執政官邀請進行日常訪問。邀請[asker_objective]前來訪問，並且在[shuttleDelayTicks_duration]內滿足[asker_possessive]各種需求，之後所有人都可以乘坐太空梭前往帝國艦隊駐地。你可以選擇加入帝國，或者逃離星球開始新生活。\n\n完成任務可以獲得[asker_faction_name]的[asker_faction_royalFavorLabel]頭銜。這也意味著你可能需要很多年才能完成這項事業。\n\n在[asker_possessive]訪問期間，你必須保證[asker_nameDef]的情緒程度高於[lodgersMoodThreshold_percent]。這也意味著你必須提供許多特權，例如準備一間豪華行宮等。[threatsInfo]\n\n[asker_nameDef]帶了幾位[asker_possessive]私人護衛將暫時聽命於你。雖然[asker_nameDef]毫不在乎這些人的死活，但你仍需要為這些護衛提供住處。\n\n你必須保證訪客們一直待在[map_definite]，也不能把他們送離。如果你這次任務失敗或者自行遷徙，也不會影響你以後獲取同樣任務的機會。</li>
+    <li>questDescription->[intro][asker_faction_name]的[asker_faction_leaderTitle]將會應其轄下的執政官邀請進行日常訪問。邀請他前來訪問，並且在[shuttleDelayTicks_duration]內滿足他的各種需求，之後所有人都可以乘坐太空梭前往帝國艦隊駐地。你可以選擇加入帝國，或者逃離星球開始新生活。\n\n要取得執政官頭銜，你必須完成任務來累積[asker_faction_name]的[asker_faction_royalFavorLabel]。這也意味著你可能需要很多年才能完成這項事業。\n\n在他訪問期間，你必須保證他的情緒程度高於[lodgersMoodThreshold_percent]。這也意味著你必須提供許多特權，例如準備一間豪華行宮等。[threatsInfo]\n\n[asker_faction_leaderTitle]將帶來四名他的私人護衛，暫時聽命於你。雖然[asker_faction_leaderTitle]毫不在乎這些人的死活，但你仍需要為這些護衛提供住處。\n\n你必須保證訪客們一直待在[map_definite]，也不能把他們送離。如果你這次任務失敗或者自行遷徙，也不會影響你以後獲取同樣任務的機會。</li>
     <li>intro(sameQuestsCount==0)->你現在知曉了一種逃離這個星球的方法！\n\n</li>
     <li>intro(sameQuestsCount>=1)->你又得到了一次榮譽提升的機會。\n\n</li>
     <li>threatsInfo(allowViolentQuests==true,priority=1)->\n\n其他人終於有機會殺死[asker_faction_leaderTitle]，你將會迎來猛烈的攻勢，趕快準備防禦力量吧！</li>
@@ -27,7 +27,7 @@
   -->
   <EndGame_RoyalAscent.questNameRules.rulesStrings>
     <li>questName(sameQuestsCount==0)->榮譽提升</li>
-    <li>questName(sameQuestsCount>=1)->榮譽[titleEnd]</li>
+    <li>questName(sameQuestsCount>=1)->皇家[titleEnd]</li>
     <li>titleEnd->高升</li>
     <li>titleEnd->升騰</li>
     <li>titleEnd->參觀者</li>
@@ -44,7 +44,7 @@
   <!-- EN: [asker_faction_leaderTitle] arrived -->
   <EndGame_RoyalAscent.LetterLabelAskerArrived.value.slateRef>[asker_faction_leaderTitle]已抵達</EndGame_RoyalAscent.LetterLabelAskerArrived.value.slateRef>
   <!-- EN: The [asker_faction_leaderTitle] of [asker_faction_name], has arrived.\n\nProtect him and satisfy his royal needs until the shuttle arrives in [shuttleDelayTicks_duration].\n\nAll of you can accompany the [asker_faction_leaderTitle] on the shuttle and travel to the Imperial flotilla to begin a new life. -->
-  <EndGame_RoyalAscent.LetterTextAskerArrived.value.slateRef>[asker_faction_name]的[asker_faction_leaderTitle]，[asker_nameDef]，已經抵達。\n\n你必須在太空梭抵達前[shuttleDelayTicks_duration]內為他提供護衛並且滿足他的各種需求。\n\n你們所有人都可以和[asker_faction_leaderTitle]同乘太空梭前往帝國艦隊駐地開始新生活。</EndGame_RoyalAscent.LetterTextAskerArrived.value.slateRef>
+  <EndGame_RoyalAscent.LetterTextAskerArrived.value.slateRef>[asker_faction_name]的[asker_faction_leaderTitle]已經抵達。\n\n你必須在太空梭抵達前[shuttleDelayTicks_duration]內為他提供護衛並且滿足他的各種需求。\n\n你們所有人都可以和[asker_faction_leaderTitle]同乘太空梭前往帝國艦隊駐地開始新生活。</EndGame_RoyalAscent.LetterTextAskerArrived.value.slateRef>
   <!-- EN: Guest died: {SUBJECT_definite} -->
   <EndGame_RoyalAscent.LetterLabelGuestDied.slateRef>訪客{SUBJECT_definite}死亡。</EndGame_RoyalAscent.LetterLabelGuestDied.slateRef>
   <!-- EN: {SUBJECT_definite}, who you were charged to protect, has died. [failLetterEndingCommon] -->
@@ -72,13 +72,13 @@
   <!-- EN: Unauthorized, violating surgery has been performed on {SUBJECT_definite}, who you were charged to protect. [failLetterEndingCommon] -->
   <EndGame_RoyalAscent.LetterTextUnauthorizedSurgery.slateRef>需要你護衛的{SUBJECT_definite}接受了一場未授權的多餘手術。[failLetterEndingCommon]</EndGame_RoyalAscent.LetterTextUnauthorizedSurgery.slateRef>
   <!-- EN: Xenogerm absorbed: {SUBJECT_definite} -->
-  <EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>異種基因被抽取︰{SUBJECT_definite}</EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>
+  <EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>異種細胞被吸收︰{SUBJECT_definite}</EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>
   <!-- EN: {SUBJECT_definite}, who you were charged to protect, has had {SUBJECT_possessive} xenogerm forcibly absorbed. [failLetterEndingCommon] -->
-  <EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>需要你護衛的{SUBJECT_definite}的異種細胞被強行抽取了。[failLetterEndingCommon]</EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>
+  <EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>需要你護衛的{SUBJECT_definite}，{SUBJECT_possessive}異種細胞被強行抽取了。[failLetterEndingCommon]</EndGame_RoyalAscent.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>
   <!-- EN: Guest lost: {SUBJECT_definite} -->
   <EndGame_RoyalAscent.LetterLabelGuestLost.slateRef>訪客失蹤：{SUBJECT_definite}</EndGame_RoyalAscent.LetterLabelGuestLost.slateRef>
   <!-- EN: {SUBJECT_definite}, who you were charged to protect, has left the assigned settlement. [failLetterEndingCommon] -->
-  <EndGame_RoyalAscent.LetterTextGuestLost.slateRef>需要你護衛的{SUBJECT_definite}在你的殖民地失蹤。[failLetterEndingCommon]</EndGame_RoyalAscent.LetterTextGuestLost.slateRef>
+  <EndGame_RoyalAscent.LetterTextGuestLost.slateRef>需要你護衛的{SUBJECT_definite}離開了指定的據點。[failLetterEndingCommon]</EndGame_RoyalAscent.LetterTextGuestLost.slateRef>
   <!-- EN: Shuttle destroyed -->
   <EndGame_RoyalAscent.LetterLabelShuttleDestroyed.slateRef>太空梭已損毀</EndGame_RoyalAscent.LetterLabelShuttleDestroyed.slateRef>
   <!-- EN: The shuttle sent to collect the [asker_faction_leaderTitle] has been destroyed. [failLetterEndingCommon] -->

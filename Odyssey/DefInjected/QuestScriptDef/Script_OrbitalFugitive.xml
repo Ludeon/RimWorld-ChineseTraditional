@@ -27,8 +27,8 @@
   -->
   <OrbitalFugitive.questDescriptionRules.rulesStrings>
     <li>questDescription(askerIsNull==true)->一個匿名的AI請求你的幫助，來對付一個名為[fugitive_nameDef]的不法之徒。AI聲稱[fugitive_nameDef]因[reason_AI]而被通緝。\n\n[fugitive_nameDef]偷了一個運輸艙，並逃到了一個廢棄的軌道平台。\n\n聽聞過你的重力船的事，AI請求你前往該廢棄平台並殺死[fugitive_nameDef]。作為回報，它將用一個重力科技裝置來獎勵你。\n\nAI警告你，[fugitive_nameDef]可能與敵對的軌道海盜為伍。</li>
-    <li>questDescription(asker_factionLeader==true)->[asker_faction_name]的領導者，[asker_faction_leaderTitle][asker_nameFull]，給我們發來了一條消息。名為[fugitive_nameDef]的一名逃犯從[asker_possessive]看管中逃脫，並使用一個運輸艙逃到了廢棄的軌道平台。[fugitive_nameDef]因[reason]而被拘留。\n\n聽聞過你的重力船的事，[asker_faction_leaderTitle]請求你前往該廢棄平台並殺死[fugitive_nameDef]。如果你這樣做，[asker_nameDef]將用一個重力科技裝置來獎勵你。\n\n[asker_nameDef]警告你，[fugitive_nameDef]可能與敵對的軌道海盜為伍。</li>
-    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull]，[asker_faction_name]的[asker_royalTitleInCurrentFaction]，請求你追捕並殺死一個名為[fugitive_nameDef]的危險逃犯。該逃犯因[reason_royal]被通緝。\n\n[fugitive_nameDef]目前藏身於廢棄的軌道平台，可能受到軌道海盜的保護。如果你殺死了該逃犯，[asker_nameDef]將用一個重力科技裝置來獎勵你。</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_name]的領導者，[asker_faction_leaderTitle][asker_nameFull]，給我們發來了一則訊息。名為[fugitive_nameDef]的一名逃犯從[asker_possessive]看管中逃脫，並使用一個運輸艙逃到了廢棄的軌道平台。[fugitive_nameDef]因[reason]而被拘留。\n\n聽聞過你的重力船的事，[asker_faction_leaderTitle]請求你前往該廢棄平台並殺死[fugitive_nameDef]。如果你這樣做，[asker_nameDef]將用一個重力科技裝置來獎勵你。\n\n[asker_nameDef]警告你，[fugitive_nameDef]可能與敵對的軌道海盜為伍。</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull]，[asker_faction_name]的[asker_royalTitleInCurrentFaction]，請求你追捕並殺死一個名為[fugitive_nameDef]的危險逃犯。該逃犯因[reason_royal]而被通緝。\n\n[fugitive_nameDef]目前藏身於廢棄的軌道平台，可能受到軌道海盜的保護。如果你殺死了該逃犯，[asker_nameDef]將用一個重力科技裝置來獎勵你。</li>
     <li>reason_AI->破壞多個高階次人格核心</li>
     <li>reason_AI->使一顆AI衛星脫軌</li>
     <li>reason_AI->在多個遙遠星球上的犯罪行為</li>
@@ -36,7 +36,7 @@
     <li>reason_AI->[reason]</li>
     <li>reason_royal->在婚禮演講中醉酒侮辱[asker_royalTitleInCurrentFaction]</li>
     <li>reason_royal->試圖暗殺[asker_royalTitleInCurrentFaction]</li>
-    <li>reason_royal->在帝國穿梭艇中不小心引爆了滅火泡沫包</li>
+    <li>reason_royal->在帝國太空梭中不小心引爆了滅火泡沫包</li>
     <li>reason_royal->在靠近帝國據點不當使用龍捲風生成器</li>
     <li>reason_royal->試圖策劃叛亂</li>
     <li>reason_royal->叛國</li>
@@ -62,7 +62,7 @@
   -->
   <OrbitalFugitive.questNameRules.rulesStrings>
     <li>questName->追捕[fugitive_nameDef]</li>
-    <li>questName->懸賞征服[fugitive_nameDef]</li>
+    <li>questName->懸賞緝拿[fugitive_nameDef]</li>
     <li>questName->[criminal][fugitive_nameDef]</li>
     <li>questName->軌道上的[criminal]</li>
     <li>criminal->罪犯</li>

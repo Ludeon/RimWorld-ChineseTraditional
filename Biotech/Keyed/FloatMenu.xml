@@ -37,7 +37,7 @@
   <CannotRepairMech>無法修復{0}</CannotRepairMech>
 
   <!-- EN: Extract xenogerm from {PAWN_nameDef} -->
-  <ExtractXenogermFrom>從{PAWN_nameDef}抽取異種基因</ExtractXenogermFrom>
+  <ExtractXenogermFrom>從{PAWN_nameDef}抽取異種細胞</ExtractXenogermFrom>
   <!-- EN: Enter {0_labelShort} -->
   <EnterBuilding>進入{0_labelShort}</EnterBuilding>
   <!-- EN: {PAWN_nameDef} has no genes -->
@@ -78,9 +78,9 @@
   <!-- EN: Carry to {0_labelShort} -->
   <CarryToSpecificThing>帶到{0_labelShort}</CarryToSpecificThing>
   <!-- EN: No reachable, un-reserved bed or deathrest casket in safe temperature. -->
-  <NoCasketOrBed>無法前往或沒有可用的床或絕息棺材。</NoCasketOrBed>
+  <NoCasketOrBed>沒有可抵達、未被預定且位於安全溫度中的床或絕息棺材。</NoCasketOrBed>
   <!-- EN: {PAWN_nameDef} is a temporary faction member. -->
-  <TemporaryFactionMember>{PAWN_nameDef}是臨時派系的成員。</TemporaryFactionMember>
+  <TemporaryFactionMember>{PAWN_nameDef}是派系的臨時成員。</TemporaryFactionMember>
 
   <!-- EN: Scanner not initiated -->
   <SubcoreScannerNotInit>掃描儀未啟動</SubcoreScannerNotInit>
@@ -124,7 +124,7 @@
   <!-- EN: {MOM_labelShort} is forbidden to {HAULER_labelShort} -->
   <BreastfeedFailReason_MomForbiddenToHauler>{MOM_labelShort}被禁止與{HAULER_labelShort}接觸</BreastfeedFailReason_MomForbiddenToHauler>
   <!-- EN: {MOM_labelShort} can breastfeed {BABY_labelShort} without help -->
-  <BreastfeedFailReason_MomIsMobile>{MOM_labelShort}無法獨自喂哺{BABY_labelShort}</BreastfeedFailReason_MomIsMobile>
+  <BreastfeedFailReason_MomIsMobile>{MOM_labelShort}可以不靠協助自行喂哺{BABY_labelShort}</BreastfeedFailReason_MomIsMobile>
   <!-- EN: {HAULER_labelShort} cannot go from {BABY_labelShort} to {MOM_labelShort} -->
   <BreastfeedFailReason_HaulerCannotReachMom>{HAULER_labelShort}無法從{BABY_labelShort}走到{MOM_labelShort}</BreastfeedFailReason_HaulerCannotReachMom>
   <!-- EN: {HAULER_labelShort} cannot reach {BABY_labelShort} -->

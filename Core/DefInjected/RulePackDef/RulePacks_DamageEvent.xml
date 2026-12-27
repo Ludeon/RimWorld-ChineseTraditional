@@ -24,15 +24,15 @@
   <!-- EN: damaged_present->lacerating -->
   <DamageEvent_Ceiling.rulePack.rulesStrings.10>damaged_present->壓傷</DamageEvent_Ceiling.rulePack.rulesStrings.10>
   <!-- EN: destroyed_present->shattering -->
-  <DamageEvent_Ceiling.rulePack.rulesStrings.11>damaged_present->割傷</DamageEvent_Ceiling.rulePack.rulesStrings.11>
+  <DamageEvent_Ceiling.rulePack.rulesStrings.11>destroyed_present->砸碎</DamageEvent_Ceiling.rulePack.rulesStrings.11>
   <!-- EN: destroyed_present->crushing -->
   <DamageEvent_Ceiling.rulePack.rulesStrings.12>destroyed_present->壓扁</DamageEvent_Ceiling.rulePack.rulesStrings.12>
   <!-- EN: destroyed_present->obliterating -->
   <DamageEvent_Ceiling.rulePack.rulesStrings.13>destroyed_present->砸扁</DamageEvent_Ceiling.rulePack.rulesStrings.13>
   <!-- EN: destroyed_present->annihilating -->
-  <DamageEvent_Ceiling.rulePack.rulesStrings.14>destroyed_present->砸死</DamageEvent_Ceiling.rulePack.rulesStrings.14>
+  <DamageEvent_Ceiling.rulePack.rulesStrings.14>destroyed_present->砸爛</DamageEvent_Ceiling.rulePack.rulesStrings.14>
   <!-- EN: destroyed_present->breaking -->
-  <DamageEvent_Ceiling.rulePack.rulesStrings.15>destroyed_present->壓死</DamageEvent_Ceiling.rulePack.rulesStrings.15>
+  <DamageEvent_Ceiling.rulePack.rulesStrings.15>destroyed_present->砸斷</DamageEvent_Ceiling.rulePack.rulesStrings.15>
   
   <!-- EN: damage_source->[fire] burned -->
   <DamageEvent_Fire.rulePack.rulesStrings.0>damage_source->[fire]燒到了</DamageEvent_Fire.rulePack.rulesStrings.0>
@@ -55,15 +55,15 @@
   <!-- EN: damaged_present->searing -->
   <DamageEvent_Fire.rulePack.rulesStrings.9>damaged_present->灼傷</DamageEvent_Fire.rulePack.rulesStrings.9>
   <!-- EN: damaged_present->singeing -->
-  <DamageEvent_Fire.rulePack.rulesStrings.10>damaged_present->燒傷</DamageEvent_Fire.rulePack.rulesStrings.10>
+  <DamageEvent_Fire.rulePack.rulesStrings.10>damaged_present->灼傷</DamageEvent_Fire.rulePack.rulesStrings.10>
   <!-- EN: destroyed_present->charring -->
-  <DamageEvent_Fire.rulePack.rulesStrings.11>destroyed_present->燒死</DamageEvent_Fire.rulePack.rulesStrings.11>
+  <DamageEvent_Fire.rulePack.rulesStrings.11>destroyed_present->燒焦</DamageEvent_Fire.rulePack.rulesStrings.11>
   <!-- EN: destroyed_present->roasting -->
-  <DamageEvent_Fire.rulePack.rulesStrings.12>destroyed_present->燙死</DamageEvent_Fire.rulePack.rulesStrings.12>
+  <DamageEvent_Fire.rulePack.rulesStrings.12>destroyed_present->烤焦</DamageEvent_Fire.rulePack.rulesStrings.12>
   <!-- EN: destroyed_present->cooking -->
-  <DamageEvent_Fire.rulePack.rulesStrings.13>destroyed_present->燒焦</DamageEvent_Fire.rulePack.rulesStrings.13>
+  <DamageEvent_Fire.rulePack.rulesStrings.13>destroyed_present->烤熟</DamageEvent_Fire.rulePack.rulesStrings.13>
   <!-- EN: destroyed_present->cremating -->
-  <DamageEvent_Fire.rulePack.rulesStrings.14>destroyed_present->烤熟</DamageEvent_Fire.rulePack.rulesStrings.14>
+  <DamageEvent_Fire.rulePack.rulesStrings.14>destroyed_present->焚毀</DamageEvent_Fire.rulePack.rulesStrings.14>
   
   <!-- EN: r_logentry->[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets]. -->
   <DamageEvent_Include.rulePack.rulesStrings.0>r_logentry->[damage_source][RECIPIENT_nameDef]，[destroyed_present]了[RECIPIENT_possessive][destroyed_targets]。</DamageEvent_Include.rulePack.rulesStrings.0>
@@ -77,9 +77,9 @@
   <!-- EN: damage_source->The [sky] opened up on -->
   <DamageEvent_PowerBeam.rulePack.rulesStrings.0>damage_source->[sky]張開一道裂口，天罰降臨於</DamageEvent_PowerBeam.rulePack.rulesStrings.0>
   <!-- EN: damage_source->A beam of incredible [power] [damaged_past] -->
-  <DamageEvent_PowerBeam.rulePack.rulesStrings.1>damage_source->一道不可思議的[power]光束[damaged_past]</DamageEvent_PowerBeam.rulePack.rulesStrings.1>
+  <DamageEvent_PowerBeam.rulePack.rulesStrings.1>damage_source->一道不可思議的[power]光束[damaged_past]了</DamageEvent_PowerBeam.rulePack.rulesStrings.1>
   <!-- EN: damage_source->A column of [light] [damaged_past] -->
-  <DamageEvent_PowerBeam.rulePack.rulesStrings.2>damage_source->一連串[light][damaged_past]</DamageEvent_PowerBeam.rulePack.rulesStrings.2>
+  <DamageEvent_PowerBeam.rulePack.rulesStrings.2>damage_source->一道[light]光柱[damaged_past]了</DamageEvent_PowerBeam.rulePack.rulesStrings.2>
   <!-- EN: sky->sky -->
   <DamageEvent_PowerBeam.rulePack.rulesStrings.3>sky->天空</DamageEvent_PowerBeam.rulePack.rulesStrings.3>
   <!-- EN: sky->clouds -->
@@ -93,26 +93,26 @@
   <!-- EN: power->heat -->
   <DamageEvent_PowerBeam.rulePack.rulesStrings.8>power->高溫</DamageEvent_PowerBeam.rulePack.rulesStrings.8>
   <!-- EN: light->light -->
-  <DamageEvent_PowerBeam.rulePack.rulesStrings.9>light->強光</DamageEvent_PowerBeam.rulePack.rulesStrings.9>
+  <DamageEvent_PowerBeam.rulePack.rulesStrings.9>light->耀眼</DamageEvent_PowerBeam.rulePack.rulesStrings.9>
   <!-- EN: light->heat -->
   <DamageEvent_PowerBeam.rulePack.rulesStrings.10>light->高溫</DamageEvent_PowerBeam.rulePack.rulesStrings.10>
   <!-- EN: light->flame -->
-  <DamageEvent_PowerBeam.rulePack.rulesStrings.11>light->火光</DamageEvent_PowerBeam.rulePack.rulesStrings.11>
+  <DamageEvent_PowerBeam.rulePack.rulesStrings.11>light->火焰</DamageEvent_PowerBeam.rulePack.rulesStrings.11>
   <!-- EN: light(p=0.2)->incandescence -->
   <DamageEvent_PowerBeam.rulePack.rulesStrings.12>light(p=0.2)->炙焰</DamageEvent_PowerBeam.rulePack.rulesStrings.12>
   
   <!-- EN: damage_source->A [spiraling] tornado [enveloped] -->
-  <DamageEvent_Tornado.rulePack.rulesStrings.0>damage_source->一道[spiraling]的龍捲風[enveloped]了</DamageEvent_Tornado.rulePack.rulesStrings.0>
+  <DamageEvent_Tornado.rulePack.rulesStrings.0>damage_source->一道[spiraling]龍捲風[enveloped]了</DamageEvent_Tornado.rulePack.rulesStrings.0>
   <!-- EN: destroyed_present(p=3)->tearing off -->
-  <DamageEvent_Tornado.rulePack.rulesStrings.1>destroyed_present(p=3)->撕碎</DamageEvent_Tornado.rulePack.rulesStrings.1>
+  <DamageEvent_Tornado.rulePack.rulesStrings.1>destroyed_present(p=3)->扯下</DamageEvent_Tornado.rulePack.rulesStrings.1>
   <!-- EN: spiraling->spiraling -->
   <DamageEvent_Tornado.rulePack.rulesStrings.2>spiraling->兇猛</DamageEvent_Tornado.rulePack.rulesStrings.2>
   <!-- EN: spiraling->whirling -->
   <DamageEvent_Tornado.rulePack.rulesStrings.3>spiraling->無情</DamageEvent_Tornado.rulePack.rulesStrings.3>
   <!-- EN: spiraling->spinning -->
-  <DamageEvent_Tornado.rulePack.rulesStrings.4>spiraling->凶狠</DamageEvent_Tornado.rulePack.rulesStrings.4>
+  <DamageEvent_Tornado.rulePack.rulesStrings.4>spiraling->盤旋的</DamageEvent_Tornado.rulePack.rulesStrings.4>
   <!-- EN: spiraling(p=10)-> -->
-  <DamageEvent_Tornado.rulePack.rulesStrings.5>spiraling(p=10)->兇殘</DamageEvent_Tornado.rulePack.rulesStrings.5>
+  <DamageEvent_Tornado.rulePack.rulesStrings.5>spiraling(p=10)-></DamageEvent_Tornado.rulePack.rulesStrings.5>
   <!-- EN: enveloped(p=8)->enveloped -->
   <DamageEvent_Tornado.rulePack.rulesStrings.6>enveloped(p=8)->吞噬</DamageEvent_Tornado.rulePack.rulesStrings.6>
   <!-- EN: enveloped->engulfed -->

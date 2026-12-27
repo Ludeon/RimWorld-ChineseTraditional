@@ -28,7 +28,7 @@
     <li>r_name->[celestial_prefix][celestial_name]</li>
     <li>r_name->[celestial_name][celestial_suffix]</li>
     <li>r_name->[world_name_numeric]</li>
-    <li>r_name->[celestial_name][world_name_numeric]</li>
+    <li>r_name->[world_name_numeric][celestial_suffix]</li>
     <li>r_name(p=0.5)->[celestial_name][RomanNumeral]</li>
     <li>r_name(p=0.5)->[celestial_name]-[RomanNumeral]</li>
     <li>r_name(p=0.5)->[celestial_name]-[numbers]</li>
@@ -43,7 +43,7 @@
     <li>numbers->[Digit][Digit]</li>
     <li>numbers->[Digit][Digit][Digit]</li>
     <li>planet->星</li>
-    <li>planet(p=0.5)-></li>
+    <li>planet->行星</li>
   </NamerWorld.rulePack.rulesStrings>
   
 </LanguageData>

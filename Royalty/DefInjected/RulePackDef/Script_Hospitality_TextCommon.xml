@@ -59,33 +59,33 @@
     <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
     <li>lodgersLabelSingOrPluralDef(lodgersCount>=2)->[lodgersLabelPlural]</li>
     <li>includesChildren(priority=-999)-></li>
-    <li>includesChildren(childCount==1)->\n\n其中一名 [lodgersLabelSingOrPluralDef]是個兒童。</li>
+    <li>includesChildren(childCount==1)->\n\n其中一名[lodgersLabelSingOrPluralDef]是個兒童。</li>
     <li>includesChildren(childCount>=2)->\n\n其中一些[lodgersLabelSingOrPluralDef]是兒童。</li>
     <li>healthInfo-></li>
     <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
     <li>healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo]</li>
     <li>healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo]</li>
     <li>paralyzedInfo->[lodgersLabelSingOrPluralDef][areIs]患有麻痺性重症，必須臥床休息。</li>
-    <li>bloodRotInfo->[lodgersLabelSingOrPluralDef][areIs]得了血腐病，需要每日治療。可以通過高品質的護理和藥物來減緩該疾病，但通常無法徹底治療。如果疾病變得嚴重[lodgersLabelSingOrPluralDef]將會死亡，因此請確保你有必要的醫療用品。</li>
+    <li>bloodRotInfo->[lodgersLabelSingOrPluralDef][areIs]得了血腐病，需要每日治療。可以透過高品質的護理和藥物來減緩該疾病，但通常無法徹底治療。如果疾病變得嚴重，[lodgersLabelSingOrPluralDef]將會死亡，因此請確保你有必要的醫療用品。</li>
     <li>minMoodInfo-></li>
     <li>minMoodInfo(lodgersCountWithMoodThreshold>0,priority=1)->\n\n你必須將[lodgersLabelSingOrPluralDef]的心情保持在[lodgersMoodThreshold_percent]以上。</li>
     <li>workInfo-></li>
     <li>workInfo(lodgersWillNotWork==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef]不會做任何工作。</li>
     <li>commonDescEnding->[helpersParagraph]</li>
     <li>enemyGroupsParagraph->[threatDescriptionParagraph]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->將會發生大約這個規模的(*Threat)襲擊(/Threat):\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->將會發生大約這個規模的(*Threat)襲擊(/Threat)：\n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->將進行一次強度為[threatSize]x的(*Threat)襲擊(/Threat)，大約為以下規模：\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->將會有大約這個規模的(*Threat)[threatCount]個襲擊(/Threat)：\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->將會有[threatCount]次(*Threat)襲擊(/Threat)，[threatSize]次襲擊敵兵力大約為以下：\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->將會有大約這個規模的(*Threat)[threatCount]次襲擊(/Threat)：\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->將會有[threatCount]次(*Threat)襲擊(/Threat)，強度為[threatSize]x，規模大約如下：\n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)一個機械軍團(/Threat)將部署在附近。</li>
     <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)兩個機械軍團(/Threat)將部署在附近。</li>
     <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->一個規模[threatSize]x的(*Threat)機械軍團(/Threat)將部署在附近。</li>
     <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->兩個規模[threatSize]x的(*Threat)機械軍團(/Threat)將部署在附近。</li>
-    <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef]近期[mechViolation]，已經被在軌道的大批機械軍團鎖定。</li>
-    <li>threatsInfoMechClustersMultiPrisoners->俘虜們近期[mechViolation]，已經被在軌道的大批機械軍團鎖定。</li>
+    <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef]近期[mechViolation]，已經被軌道上的大批機械軍團鎖定。</li>
+    <li>threatsInfoMechClustersMultiPrisoners->俘虜們近期[mechViolation]，已經被軌道上的大批機械軍團鎖定。</li>
     <li>threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef]近期[mechViolation]，已經被大批機械軍團鎖定。</li>
     <li>threatsInfoMechRaidsMultiHuman->他們近期[mechViolation]，已經被大批機械軍團鎖定。</li>
-    <li>mechViolation->激怒了一個人工智能</li>
+    <li>mechViolation->不知怎地激怒了一個機械人格</li>
     <li>mechViolation->妨礙了一個古老的超級電腦終端機</li>
     <li>mechViolation->謀殺了一個受遠古科技青睞的人類兒童</li>
     <li>mechViolation->企圖破解機械軍團控制節點</li>

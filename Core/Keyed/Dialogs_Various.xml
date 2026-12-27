@@ -56,7 +56,7 @@
   <!-- EN: An error occurred while loading game assets. See error log for more information. -->
   <ErrorWhileLoadingAssets>載入元件時發生錯誤。查看錯誤紀錄以獲得更多訊息。</ErrorWhileLoadingAssets>
   <!-- EN: The game is currently running with custom mods - they may or may not cause these problems. -->
-  <ErrorWhileLoadingAssets_ModsInfo>遊戲正以預設模組運行中，這有可能，也有可能不是導致這些問題的原因。</ErrorWhileLoadingAssets_ModsInfo>
+  <ErrorWhileLoadingAssets_ModsInfo>遊戲目前載入了自訂模組，這有可能是（也有可能不是）導致這些問題的原因。</ErrorWhileLoadingAssets_ModsInfo>
   <!-- EN: Error while generating a map -->
   <ErrorWhileGeneratingMapTitle>生成地圖時發生錯誤。</ErrorWhileGeneratingMapTitle>
   <!-- EN: An error occurred while generating a new map. See error log for more information. -->
@@ -70,13 +70,13 @@
   <!-- EN: The mod list has changed. The game will now restart automatically. -->
   <ModsChanged>模組設定已更動，遊戲將自動重啟。</ModsChanged>
   <!-- EN: Something went wrong while restarting the game. The game can't fully unload modified code from deactivated mods, so code from deactivated mods may still be active.\n\nIt's recommended that you quit and restart the game now to load all mods cleanly. -->
-  <FailedToRestart>遊戲無法完全卸除由模組導入的程式碼，因此來自某些已停用的模組的程式碼可能會繼續生效。\n\n我們建議你重新啟動遊戲，並停用所有使用中的模組後再次進行遊戲。</FailedToRestart>
+  <FailedToRestart>重新啟動遊戲時發生問題。遊戲無法完全卸除已停用模組修改過的程式碼，因此這些程式碼可能仍在生效。\n\n建議你立即離開並重新啟動遊戲，以便乾淨地載入所有模組。</FailedToRestart>
   <!-- EN: Restarting -->
   <Restarting>重新啟動中</Restarting>
   
   <!-- Missing Steam -->
   <!-- EN: Could not initialize Steam API. Possible causes:\n\n-Steam is not running.\n-Launched from outside Steam without steam_appid.txt in place.\n-Running with different privileges than Steam client (e.g. "as administrator").\n\nIn most cases, rebooting your computer will fix this problem.\n\nYou can play anyway, but no Steam stats will be recorded and Steam features won't be available. -->
-  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未運行。\n-外部Steam在沒有steam_appid.txt的狀態下運行。\n-以與Steam不同的權限運行(例如以系統管理員權限運行)。\n\n此Steam版的遊戲需要Steam才能運行，遊戲即將關閉。</SteamClientMissing>
+  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未運行。\n-外部Steam在沒有steam_appid.txt的狀態下運行。\n-以與Steam不同的權限運行(例如以系統管理員權限運行)。\n\n多數情況下，重新啟動電腦即可解決。\n\n你仍可繼續遊玩，但不會記錄Steam統計資料，也無法使用Steam功能。</SteamClientMissing>
   
   <!-- Long events -->
   <!-- EN: Initializing interface -->
@@ -234,7 +234,7 @@
 
   <!-- Confirm permanently disable dev mode -->
   <!-- EN: Do you really want to permanently disable development mode on this computer?\n\nThis option is for people who want a pure play experience without the temptation to use development tools to gain advantage in normal play.\n\nDevelopment mode can be re-enabled, but doing so requires manually editing configuration files. You'll need to search the Internet to find out how. -->
-  <ConfirmPermanentlyDisableDevMode>你確定要在這台電腦上永久禁用開發者模式嗎？</ConfirmPermanentlyDisableDevMode>
+  <ConfirmPermanentlyDisableDevMode>你確定要在這台電腦上永久停用開發者模式嗎？\n\n此選項適合想要純粹遊玩體驗、不想受誘惑而在正常遊戲中使用開發工具取得優勢的玩家。\n\n開發者模式仍可重新啟用，但必須手動編輯設定檔，方法需要自行上網搜尋。</ConfirmPermanentlyDisableDevMode>
 
   <!-- Confirm reset learning helper -->
   <!-- EN: Are you sure you want to reset the learning helper?\n\nAll records of which concepts have been learned will be erased and the system will teach everything from scratch. -->
@@ -256,7 +256,7 @@
   <!-- EN: Warning: You will be landing in winter. It may be hard or nearly impossible to survive. If you are not intending to face an extreme challenge, choose a different season. -->
   <MapWinterWarning>警告︰你將會在冬天著陸。這將會難以、甚至不可能生存。如果你並非打算進行極端挑戰，請選擇其他季節。</MapWinterWarning>
   <!-- EN: The game is designed to play on medium map sizes. These sizes provide plenty of space!\n\nLarge map sizes don't just degrade performance - they actually break the game design. The AI will make stupid decisions, and game balance will be badly affected in various ways. These sizes are included for tradition and testing reasons only, please do not use them without a specific reason. -->
-  <MapSizePerformanceWarning>警告：在大地圖下遊戲性能可能會有所下降。巨大尺寸沒有經過測試，幾乎可以肯定將會無法順暢遊玩。</MapSizePerformanceWarning>
+  <MapSizePerformanceWarning>本遊戲是為中型地圖設計的，這些尺寸已提供充足的空間！\n\n大型地圖不只會降低效能，還會破壞遊戲設計：AI會做出愚蠢的決定，遊戲平衡也會在多方面嚴重受損。這些尺寸僅因傳統與測試用途而保留，若無特定理由請勿使用。</MapSizePerformanceWarning>
   <!-- EN: Map size -->
   <MapSize>地圖大小</MapSize>
   <!-- EN: {0}x{0} ({1} cells) -->
@@ -397,7 +397,7 @@
   <!-- EN: Stopping power -->
   <StoppingPower>攔截力</StoppingPower>
   <!-- EN: Hits from this weapon will stagger targets, slowing their movement for several seconds.\n\nTargets with a body size larger than the stopping power will be unaffected. -->
-  <StoppingPowerExplanation>被此武器擊中會使目標站立不穩，降低他們的移動速度幾秒鐘。體型大的目標不受攔截力的影響。</StoppingPowerExplanation>
+  <StoppingPowerExplanation>被此武器擊中會使目標站立不穩，降低他們的移動速度幾秒鐘。\n\n體型大於攔截力的目標不受影響。</StoppingPowerExplanation>
   <!-- EN: Direct hit chance -->
   <DirectHitChance>直接命中率</DirectHitChance>
   <!-- EN: Miss radius -->
@@ -423,13 +423,13 @@
   <!-- EN: Minimum growing skill to sow -->
   <MinGrowingSkillToSow>最低種植等級</MinGrowingSkillToSow>
   <!-- EN: Fertility requirement -->
-  <FertilityRequirement>種植需求</FertilityRequirement>
+  <FertilityRequirement>肥沃度需求</FertilityRequirement>
   <!-- EN: Fertility sensitivity -->
-  <FertilitySensitivity>肥沃度需求</FertilitySensitivity>
+  <FertilitySensitivity>肥沃度敏感度</FertilitySensitivity>
   <!-- EN: Light requirement -->
   <LightRequirement>光線需求</LightRequirement>
   <!-- EN: Attributes -->
-  <Attributes>來源</Attributes>
+  <Attributes>屬性</Attributes>
   <!-- EN: Lifespan -->
   <LifeSpan>壽命</LifeSpan>
   <!-- EN: Nutrition -->
@@ -479,7 +479,7 @@
   <!-- EN: Tameness will never decay for animals of very low wildness. -->
   <TamenessWillNotDecay>野性非常低的動物馴服度永不衰減。</TamenessWillNotDecay>
   <!-- EN: Tameness will never decay for animals that can be kept behind fences. -->
-  <TamenessWillNotDecayFenceBlocked>可以被圍欄關起來的動物，訓練度不會衰減。</TamenessWillNotDecayFenceBlocked>
+  <TamenessWillNotDecayFenceBlocked>可以用圍欄圈住的動物，馴服度不會衰減。</TamenessWillNotDecayFenceBlocked>
   <!-- EN: Time -->
   <TimeRecordsCategory>經歷時間</TimeRecordsCategory>
   <!-- EN: Misc -->
@@ -623,7 +623,7 @@
   
   <!-- Trade -->
   <!-- EN: Positive numbers buy.\nNegative numbers sell. -->
-  <PositiveBuysNegativeSells>買入。\n賣出。</PositiveBuysNegativeSells>
+  <PositiveBuysNegativeSells>正數為買入。\n負數為賣出。</PositiveBuysNegativeSells>
   <!-- EN: Price you pay to buy this. -->
   <BuyPriceDesc>購買此貨物的價格。</BuyPriceDesc>
   <!-- EN: Price you receive for selling this. -->
@@ -771,7 +771,7 @@
   <!-- EN: Unlimited -->
   <InfiniteDaysWorthOfFoodInfo>食物充足</InfiniteDaysWorthOfFoodInfo>
   <!-- EN: The approximate number of days before at least one person or animal will be out of food. Different species have different diets, so one may run out of food before others. This value is calculated more accurately after the route is chosen.\n\nAffected by:\n  - Current pawn inventory\n  - Carried food type and amount\n  - Caravan members and their diets\n  - Foraging rate\n  - Whether animals can graze\n  - Time until food rots\n  - Hot weather rots food faster -->
-  <DaysWorthOfFoodTooltip>人或動物沒有食物的情況下可支撐的大約天數。不同的物種有不同的飲食，所以有物種可能會先把食物消耗光。選擇路線後，再做好精心準備。\n\n影響因素：\n - 當前的攜帶貨物\n - 攜帶的食物種類、數量\n - 旅隊人員和他們的飲食\n - 覓食效率\n - 動物是否可以放牧\n - 食物腐爛的時間\n - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
+  <DaysWorthOfFoodTooltip>至少有一個人或動物會斷糧的大約天數。不同的物種有不同的飲食，所以有些可能會先把食物消耗光。選定路線後，計算結果會更準確。\n\n影響因素：\n  - 當前的攜帶貨物\n  - 攜帶的食物種類、數量\n  - 旅隊人員和他們的飲食\n  - 覓食效率\n  - 動物是否可以放牧\n  - 食物腐爛的時間\n  - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
   <!-- EN: (only the first waypoint is taken into account) -->
   <DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(只考慮第一個目的地)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
   <!-- EN: Your caravan only has {0} days worth of food and will become hungry quickly. -->
@@ -851,7 +851,7 @@
   <!-- EN: None -->
   <TilesPerDayImmobileShort>無</TilesPerDayImmobileShort>
   <!-- EN: Movement speed depends on carried mass, ridden animals, and terrain movement difficulty. -->
-  <CaravanMovementSpeedTip>移動速度取決於全部人類和動物的平均速度、負重量、地形移動的困難度。</CaravanMovementSpeedTip>
+  <CaravanMovementSpeedTip>移動速度取決於負重量、騎乘的動物，以及地形通行難易度。</CaravanMovementSpeedTip>
   <!-- EN: Animals will be able to graze -->
   <AnimalsWillBeAbleToGraze>動物可以放牧</AnimalsWillBeAbleToGraze>
   <!-- EN: Animals can graze -->
@@ -863,7 +863,7 @@
   <!-- EN: ({0}) -->
   <CantGrazeBecauseOfBiome>({0})</CantGrazeBecauseOfBiome>
   <!-- EN: (too cold for {0} more days) -->
-  <CantGrazeBecauseOfTemp>({0}天後將變冷)</CantGrazeBecauseOfTemp>
+  <CantGrazeBecauseOfTemp>(天氣過冷，還會再持續{0}天)</CantGrazeBecauseOfTemp>
   <!-- EN: Total nutrition -->
   <TotalNutrition>總營養值</TotalNutrition>
   <!-- EN: Not moving -->
@@ -945,7 +945,7 @@
   
   <!-- Policies -->
   <!-- EN: Available policies -->
-  <AvailablePolicies>允許計畫</AvailablePolicies>
+  <AvailablePolicies>可用計畫</AvailablePolicies>
   <!-- EN: Unnamed -->
   <UnnamedPolicy>未命名</UnnamedPolicy>
   <!-- EN: New... -->
@@ -1145,7 +1145,7 @@
   <!-- EN: {1_labelShort} will most likely die. -->
   <ConfirmBanishPawnDialog_LeftToDie>{1_labelShort}很可能會死掉。</ConfirmBanishPawnDialog_LeftToDie>
   <!-- EN: {1_labelShort} will take the following items with {1_objective}: -->
-  <ConfirmBanishPawnDialog_Items>{1_labelShort}將會攜帶以下物品：</ConfirmBanishPawnDialog_Items>
+  <ConfirmBanishPawnDialog_Items>{1_labelShort}將會讓以下物品跟著{1_objective}一起離開：</ConfirmBanishPawnDialog_Items>
   <!-- EN: All colonists will get the following thoughts: -->
   <ConfirmBanishPawnDialog_AllColonistsThoughts>所有殖民者將會獲得以下心情：</ConfirmBanishPawnDialog_AllColonistsThoughts>
   <!-- EN: Banishing {1_labelShort} will cause the following people to get the following thoughts: -->
@@ -1163,7 +1163,7 @@
   
   <!-- Cleanup translation files -->
   <!-- EN: Are you sure you want to cleanup all translation files for language {0}?\n\nThis will:\n  - Add placeholders for missing keyed translations, def-injected translations, and backstories\n  - Add or update comments containing the original, untranslated text\n  - Move all keyed and def-injected translations to the appropriate XML files\n  - Apply automatic formatting to all XML files\n  - Update back-compatible def names\n  - Remove all existing XML comments (except in full-list injections)\n\nNon-XML files will not be removed or modified.\n\nRemember to restart the game after modifying the language files before running this tool in order to reload all data.\n\nMake sure to back up all translation files before using this tool. -->
-  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯文件？\n\n這將會：\n  - 為keyed、def-injected和backstories添加佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯文件至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既存的XML文件(除非在輸入清單內)\n\n非XML文件將不被移除或修改。\n\n修改語言文件後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對文件已經進行備份。</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯文件？\n\n這將會：\n  - 為keyed、def-injected和backstories添加佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯文件至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既有的XML註解(完整清單注入內的註解除外)\n\n非XML文件將不被移除或修改。\n\n修改語言文件後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對文件已經進行備份。</ConfirmCleanupTranslationFiles>
   <!-- EN: Yes, I have a backup -->
   <ConfirmCleanupTranslationFiles_Confirm>是，我已經備份</ConfirmCleanupTranslationFiles_Confirm>
 
@@ -1241,7 +1241,7 @@
   <!-- EN: {0_labelShort} must be sick or injured. -->
   <AbilityMustBeSickOrInjured>{0_labelShort}必須是生病或受傷的人。</AbilityMustBeSickOrInjured>
   <!-- EN: {0} can only counsel {1}s. -->
-  <AbilityMustBeSameIdeoCounsel>{0}只能審議{1}。</AbilityMustBeSameIdeoCounsel>
+  <AbilityMustBeSameIdeoCounsel>{0}只能輔導{1}。</AbilityMustBeSameIdeoCounsel>
   <!-- EN: {0_labelShort} is already considered guilty. -->
   <AbilityMustBeNotGuilty>{0_labelShort}已被視為有罪。</AbilityMustBeNotGuilty>
   <!-- EN: Must target a human. -->

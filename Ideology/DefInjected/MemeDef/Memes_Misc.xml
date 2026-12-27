@@ -39,24 +39,24 @@
     <li>episode(uses=1,tag=meme_AnimalPersonhood)  ->[deity0_name]在一場盛大的集會之中，將[place_summary][place_name]的動物和人類聚在一塊。</li>
     <li>intro(tag=meme_AnimalPersonhood)           ->[deity0_name]用[sacredAnimalListEnd]祝福了[place_summary][place_name]，並教導人民要崇尚動物。</li>
     <li>conflict(tag=meme_AnimalPersonhood)        ->一位邪惡的[foeLeader]下達了動物應該要被獵殺的指示，而[foeLeader_possessive][foeSoldiers]殘忍地用[place_personalWeapon]獵殺牠們。</li>
-    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name][revelationAdverb]來到了叫做[founderName]的[place_job]身邊， 講述與[veneratedAnimal]有關的事。但[founderName]即是[veneratedAnimal]，而[veneratedAnimal]即是[founderName]，[founder_pronoun]便了解了[deity0_name]的計畫。</li>
-    <li>founderJoin(tag=meme_AnimalPersonhood)     ->一位叫做[founderName]的[place_job]從殘酷的主人手上解救了許多被奴役的動物，並將牠們帶到[deity0_name]的[altarRoomLabel]的聖域</li>
-    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName]以[deity0_name]的聲音呼喚了[memberNamePlural]以及動物們，並賣力地踏動他們的雙腳、四足和利爪蹂躪了[foeLeader]以及[foeLeader_possessive][foeSoldiers].</li>
-    <li>setup(tag=meme_AnimalPersonhood)           ->[founderName]在森林之中生活了二十年， 研究動物並和他們建立起了羈絆。[founder_pronoun]了解了牠們真實的美德，並建立了我們的初衷。</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name][revelationAdverb]來到了叫做[founderName]的[place_job]身邊，講述與[veneratedAnimal]有關的事。但[founderName]即是[veneratedAnimal]，而[veneratedAnimal]即是[founderName]，[founder_pronoun]便了解了[deity0_name]的計畫。</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->一位叫做[founderName]的[place_job]從殘酷的主人手上解救了許多被奴役的動物，並將牠們帶到[deity0_name]的[altarRoomLabel]的聖域。</li>
+    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName]以[deity0_name]的聲音呼喚了[memberNamePlural]以及動物們，並賣力地踏動他們的雙腳、四足和利爪蹂躪了[foeLeader]以及[foeLeader_possessive][foeSoldiers]。</li>
+    <li>setup(tag=meme_AnimalPersonhood)           ->[founderName]在森林之中生活了二十年，研究動物並和他們建立起了羈絆。[founder_pronoun]了解了牠們真實的美德，並建立了我們的初衷。</li>
     <li>story(uses=1,tag=meme_AnimalPersonhood)    ->[founderName]和在田園與森林中的動物親密地交流，並和牠們平等地建立起了羈絆。</li>
     <li>lessonIntro(tag=meme_AnimalPersonhood)         ->在我每天訪視[veneratedOrAnyAnimal]們的過程中我學會了真摯的傾聽牠們的聲音，一次又一次，牠們用自己的方式向我傳達了牠們的訊息：</li>
     <li>lesson(tag=meme_AnimalPersonhood)              ->動物是我們在這世界中的夥伴，苛薄的對待牠們是不對的行為</li>
     <li>lessonReinforcement(tag=meme_AnimalPersonhood) ->在聽見[veneratedOrAnyAnimal]的耳語之前，我原本是不相信的。</li>
     <li>archistBasis(tag=meme_AnimalPersonhood)    ->自遠古科技覺醒以來，它們很明顯地讓人類和動物之間沒有道德和品行上的區別。</li>
-    <li>archistFact(tag=meme_AnimalPersonhood)     ->遠古科技在德行上比有機生命還要高出一個境界，它們的超凡脫俗使的人類和動物在道德上並無二致。</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     ->遠古科技在德行上比有機生命還要高出一個境界，它們的超凡脫俗使得人類和動物在道德上並無二致。</li>
     <li>archistProphecy(tag=meme_AnimalPersonhood) ->[inTheEnd]，只有當人類平等地對待動物時，遠古科技才會平等地將人類昇華到和它們一樣的境界。</li>
-    <li>animistBasis(tag=meme_AnimalPersonhood)    ->理念和思想的精靈同樣存在於和動物與人類之間。</li>
-    <li>animistFact(tag=meme_AnimalPersonhood)     ->自然界裡動物的精靈和與寄存於人類之中的精靈是一樣的。</li>
+    <li>animistBasis(tag=meme_AnimalPersonhood)    ->理念和意識的精靈同樣存在於動物與人類之中。</li>
+    <li>animistFact(tag=meme_AnimalPersonhood)     ->自然界裡動物的精靈，與寄存於人類之中的精靈是一樣的。</li>
     <li>veneratedOrAnyAnimal(priority=10)->[veneratedAnimal]</li>
     <li>veneratedOrAnyAnimal->[Animal]</li>
-    <li>sacredAnimalList->[animal0_thingDef_label]、[animal1_thingDef_label]、[animal2_thingDef_label]以及</li>
-    <li>sacredAnimalList->[animal0_thingDef_label]、[animal1_thingDef_label]和</li>
-    <li>sacredAnimalList->[animal0_thingDef_label]還有</li>
+    <li>sacredAnimalList->[animal0_thingDef_label]、[animal1_thingDef_label]、[animal2_thingDef_label]</li>
+    <li>sacredAnimalList->[animal0_thingDef_label]、[animal1_thingDef_label]</li>
+    <li>sacredAnimalList->[animal0_thingDef_label]</li>
     <li>sacredAnimalList->牛、狐狸、熊</li>
     <li>sacredAnimalListEnd->[animal0_thingDef_label]、[animal1_thingDef_label]、[animal2_thingDef_label]</li>
     <li>sacredAnimalListEnd->[animal0_thingDef_label]與[animal1_thingDef_label]</li>
@@ -133,16 +133,16 @@
     <li>animistFact(tag=meme_Blindsight)     ->To see through the eyes of a spirit is the only way to see the true nature of the world.</li>
   -->
   <Blindsight.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Blindsight)        ->[deity0_name]想藉由虛空之塵來尋求永恆，然而祂一無所獲，於是[deity0_pronoun]將[deity0_possessive]眼睛挖出，而宇宙在[deity0_possessive]心靈中塑形而成。</li>
-    <li>episode(uses=1,tag=meme_Blindsight)  ->一個雙目失明的乞丐向[deity0_objective]問到：「為何你要拋棄我？我甚至看不到你所創造的一切。」，而[deity0_name]如此回應：「吾之真理乃存於心，汝之視界乃闊非隘。」</li>
+    <li>creation(tag=meme_Blindsight)        ->[deity0_name]凝望虛空的塵埃直到永恆，那裡空無一物。於是[deity0_pronoun]挖出[deity0_possessive]雙眼，宇宙便在[deity0_possessive]心靈中成形。</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  ->一個雙目失明的乞丐向[deity0_objective]問道：「為何你要拋棄我？我甚至看不到你所創造的一切。」，而[deity0_name]如此回應：「吾之真理乃存於心，汝之視界乃闊非隘。」</li>
     <li>intro(tag=meme_Blindsight)           ->[deity0_type][deity0_name]利用疫病攻擊[place_summary][place_name]的殖民者，導致他們雙眼失明，迫使他們了解視覺是獲得神聖知識的阻礙。</li>
     <li>conflict(tag=meme_Blindsight)        ->一位[foeLeader]要求所有的[memberNamePlural]每天觀看[foeLeader_possessive]宣傳活動，而許多人將自己的雙眼弄瞎以示抗議。</li>
-    <li>founderJoin(tag=meme_Blindsight)     ->一位叫做[founderName]的[place_job]在[founder_pronoun]從一位[foeLeader]的[foeSoldiers]拯救[memberName]時，失去了[founder_possessive]視覺，自那時起[founderName]才真正看清[foeLeader]的暴行</li>
+    <li>founderJoin(tag=meme_Blindsight)     ->一位叫做[founderName]的[place_job]在[founder_pronoun]從一位[foeLeader]的[foeSoldiers]拯救[memberName]時，失去了[founder_possessive]視覺，自那時起[founderName]才真正看清[foeLeader]的暴行。</li>
     <li>victory(tag=meme_Blindsight)         ->[founderName]在一次的自殺式突擊中衝向了[place_powerCenter]並用湯匙將[foeLeader]的雙眼挖了出來，從那一刻開始，[foeLeader]看見了[deity0_name]的神聖。</li>
-    <li>setup(tag=meme_Blindsight)           ->[founderName]是救治窮人的醫者，看見這麼多人窮困潦倒，[founder_pronoun]再也無法忍受這一切，[founder_pronoun]用利刃將[founder_possessive]挖出，在盲目之中找到了心靈的祥和，[founder_pronoun]開始將[founder_possessive]發現傳授給那些視力正常的人。</li>
+    <li>setup(tag=meme_Blindsight)           ->[founderName]是救治窮人的醫者，看見這麼多人窮困潦倒，[founder_pronoun]再也無法忍受這一切，[founder_pronoun]用利刃挖出[founder_possessive]雙眼，在失明之中找到了心靈的祥和，[founder_pronoun]開始將[founder_possessive]發現傳授給那些視力正常的人。</li>
     <li>story(uses=1,tag=meme_Blindsight)    ->[founderName]拜訪了視盲的治療師，準備教導他，然而[founder_objective]發現自己才是受教的一方，並體悟到生理的視覺蒙蔽了真正的眼界。</li>
-    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName]雙眼失明並從盲目之中汲取智慧，[founder_pronoun]曾經一個人挖掉了整個家族所有人的眼睛，這樣他們就能和[founder_pronoun]一樣明白。</li>
-    <li>lessonIntro(tag=meme_Blindsight)         ->儘管我的腳步堅定，但每走一步我的內心卻是惴惴不安，或許我看過太多，我雙眼中的酸澀告訴我</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName]雙目失明，並從黑暗之中汲取智慧，[founder_pronoun]曾經一個人挖掉了整個家族所有人的眼睛，這樣他們就能和[founder_pronoun]一樣明白。</li>
+    <li>lessonIntro(tag=meme_Blindsight)         ->儘管我的腳步堅定，但每走一步我的內心卻是惴惴不安，或許我看過太多，我眼上的酸液讓我明白</li>
     <li>lesson(tag=meme_Blindsight)              ->只有蒙蔽雙眼才能真正看清一切</li>
     <li>lesson(tag=meme_Blindsight)              ->紛擾由眼睛而入，知識由內在而生</li>
     <li>lessonReinforcement(tag=meme_Blindsight) ->若我一直被周遭的景象干擾，我是永遠不可能悟得真理的。插入我眼中的刀刃將我解放了出來。</li>
@@ -173,17 +173,17 @@
   <Blindsight.generalRules.rulesStrings>
     <li>memeAdjective->盲眼的</li>
     <li>memeAdjective->視盲的</li>
-    <li>memeAdjective->空想的</li>
+    <li>memeAdjective->有遠見的</li>
     <li>memeAdjective->預視的</li>
     <li>memeCreed->眼界</li>
     <li>memeCreed->崇拜</li>
-    <li>memeHyphenPrefix->盲眼的</li>
+    <li>memeHyphenPrefix->盲眼</li>
     <li>memeConcept->失明</li>
     <li>memeConcept->眼界</li>
     <li>memeConcept->視覺</li>
     <li>memeConcept->感知</li>
     <li>memeLeaderNoun->瞻望者</li>
-    <li>memeLeaderAdjective->盲目的</li>
+    <li>memeLeaderAdjective->盲眼的</li>
     <li>memeMoralist->先知</li>
     <li>memeMoralist->鑿眼者</li>
     <li>memeMoralist->隱目者</li>
@@ -214,22 +214,22 @@
   -->
   <Cannibal.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Cannibal)        ->[deity0_name]找到了[deity0_possessive]兄弟並殺了祂，用祂的血肉飽餐了一頓，並吸收祂的力量成為最強的神。</li>
-    <li>episode(uses=1,tag=meme_Cannibal)  ->[deity0_type][deity0_name]吃掉了[deity0_possessive]敵人的屍體</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  ->[deity0_type][deity0_name]吃掉了[deity0_possessive]敵人的屍體。</li>
     <li>intro(tag=meme_Cannibal)           ->在[place_summary][place_name]曾有名叫做[deity0_name]的人類。在[deity0_possessive]父親死後，[deity0_name]吃掉了祂的遺體並變成了[deity0_type]。</li>
     <li>intro(tag=meme_Cannibal)           ->在[place_summary][place_name]，舉行[ritualName]的期間，[deity0_name]降臨在[altarRoomLabel]並在[memberNamePlural]的面前吃了人類的血肉。</li>
     <li>conflict(tag=meme_Cannibal)        ->一位[foeLeader]向所有人公告食人是犯罪的行為，並派遣了[foeSoldiers]追緝[memberNamePlural]。</li>
-    <li>founderJoin(tag=meme_Cannibal)     ->一位叫做[founderName]的[place_job]遭到了[foeLeader]的[foeSoldiers]攻擊。[founderName]用[place_personalWeapon]殺死了[foeLeader_objective]食用了[foeLeader_possessive]血肉，並獲得了[deity0_name]的加護。</li>
+    <li>founderJoin(tag=meme_Cannibal)     ->一位叫做[founderName]的[place_job]遭到了[foeLeader]的[foeSoldiers]攻擊。[founderName]用[place_personalWeapon]殺死了[foeLeader_objective]，食用了[foeLeader_possessive]血肉，並獲得了[deity0_name]的加護。</li>
     <li>victory(tag=meme_Cannibal)         ->[founderName]帶領著一群[memberNamePlural]攻進了[place_powerCenter]，殺死了[foeLeader]並吃了[foeLeader_possessive]屍體，而[deity0_name]將[founderName]加冕為新的[foeLeader]。</li>
-    <li>setup(tag=meme_Cannibal)           ->[founderName]墜落在鳥不生蛋的星球上， 沒有食物而周圍都是死去的同伴，[founder_pronoun]用他們飽餐一頓，且變的更加強壯。</li>
+    <li>setup(tag=meme_Cannibal)           ->[founderName]墜落在鳥不生蛋的星球上，沒有食物而周圍都是死去的同伴，[founder_pronoun]用他們飽餐一頓，且變得更加強壯。</li>
     <li>story(uses=1,tag=meme_Cannibal)    ->為了推崇他們的信仰，[founderName]要求信徒們每個禮拜齊聚一堂享用人肉。</li>
     <li>lessonIntro(tag=meme_Cannibal)         ->只有透過豐盛的人肉饗宴我才能讓眾人明白這個事實：</li>
     <li>lesson(tag=meme_Cannibal)              ->除非你把他們吃掉，否則你永遠也不會和某些人融為一體</li>
     <li>lessonReinforcement(tag=meme_Cannibal) ->每當我與新朋友分享敵人的遺體時，我一定會讓他們了解這個道理。</li>
     <li>archistBasis(tag=meme_Cannibal)    ->遠古科技的機械神藉由一次又一次的吞食它們的前輩，使它們自己不斷變得更強。</li>
     <li>archistFact(tag=meme_Cannibal)     ->當遠古科技的意識擴張之時，它們必須藉由吞噬其他的機械來使它的根基能夠成長。</li>
-    <li>archistProphecy(tag=meme_Cannibal) ->[inTheEnd]遠古科技將會透過吞食所有的人類，以完成它們成長的最後一個階段。</li>
-    <li>animistBasis(tag=meme_Cannibal)    ->精靈融入了我們周圍所有的物體，而我們可以吃到它們來吸收這些精靈。沒有任何精靈和寄宿在人類身上的一樣強大。</li>
-    <li>animistFact(tag=meme_Cannibal)     ->我們可以透過食用他們的血肉，吸收精靈以及他人的力量</li>
+    <li>archistProphecy(tag=meme_Cannibal) ->[inTheEnd]，遠古科技將會透過吞食所有的人類，以完成它們成長的最後一個階段。</li>
+    <li>animistBasis(tag=meme_Cannibal)    ->精靈融入了我們周圍所有的物體，而我們可以吃掉它們來吸收這些精靈。沒有任何精靈和寄宿在人類身上的一樣強大。</li>
+    <li>animistFact(tag=meme_Cannibal)     ->我們可以透過食用他們的血肉，吸收精靈以及他人的力量。</li>
   </Cannibal.descriptionMaker.rules.rulesStrings>
   <!-- EN:
     <li>memeAdjective->bloody</li>
@@ -253,10 +253,10 @@
   -->
   <Cannibal.generalRules.rulesStrings>
     <li>memeAdjective->噬血的</li>
-    <li>memeCreed->吞食</li>
+    <li>memeCreed->食人者</li>
     <li>memeCreed->利齒</li>
-    <li>memeCreed->屠宰</li>
-    <li>memeCreed->獻祭</li>
+    <li>memeCreed->屠場</li>
+    <li>memeCreed->教派</li>
     <li>memeHyphenPrefix->血</li>
     <li>memeConcept->血腥</li>
     <li>memeConcept->肉體</li>
@@ -318,13 +318,13 @@
     <li>animistFact(tag=meme_Darkness)     ->The good spirits live in the shadows around us, resting in the spots just too hard to see. Living with the darkness brings them closer to us.</li>
   -->
   <Darkness.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Darkness)        ->[deity0_name]將整個宇宙蒙上一層黑暗，並將人類至於其中，如此一來[deity0_pronoun]便能夠和我們一同分享黑暗。</li>
-    <li>episode(uses=1,tag=meme_Darkness)  ->[deity0_name]創造了光，而人類便能從光所創造的影子中認識[deity0_name]</li>
-    <li>intro(tag=meme_Darkness)           ->[deity0_type][deity0_name]創造了長達數十年的日蝕，迫使[place_summary][place_name]的第一批殖民者了解[deity0_name]的真面目是存在於陰影之中。</li>
+    <li>creation(tag=meme_Darkness)        ->[deity0_name]將整個宇宙蒙上一層黑暗，並將人類置於其中，如此一來[deity0_pronoun]便能夠和我們一同分享黑暗。</li>
+    <li>episode(uses=1,tag=meme_Darkness)  ->[deity0_name]創造了光，而人類便能從光所創造的影子中認識[deity0_name]。</li>
+    <li>intro(tag=meme_Darkness)           ->[deity0_type][deity0_name]創造了長達十年的日蝕，迫使[place_summary][place_name]的第一批殖民者了解[deity0_name]的真面目是存在於陰影之中。</li>
     <li>conflict(tag=meme_Darkness)        ->一直以來對於黑暗感到恐懼的[foeLeader]豎立起巨大的太陽鏡，為[place_name]帶來永恆的日光。</li>
     <li>founderJoin(tag=meme_Darkness)     ->[founderName]先知出生在[place_name]的黑暗之中，並且[founder_possessive]一生都生活在黑暗之中，因此[founder_possessive]話語蘊含著[deity0_name]的智慧。</li>
     <li>victory(tag=meme_Darkness)         ->在最後一次的突襲中，[memberNamePlural]將[place_powerCenter]的電源切斷，並且[founderName]穿過了[foeSoldiers]潛入其中，在黑暗之中找到了[foeLeader]。[founderName]用[founder_possessive][place_personalWeapon]將[foeLeader_objective]送入永恆的黑暗之中。</li>
-    <li>setup(tag=meme_Darkness)           ->在閃耀世界都市那炫目的光線之下，[founderName]過著迷惘的生活。在一次太陽閃焰導致的漫長黑暗之中，[founder_pronoun]找回了平靜與沉思， 並為我們的運動寫下了第一個篇章。</li>
+    <li>setup(tag=meme_Darkness)           ->在閃耀世界都市那炫目的光線之下，[founderName]過著迷惘的生活。在一次太陽閃焰導致的漫長黑暗之中，[founder_pronoun]找回了平靜與沉思，並為我們的運動寫下了第一個篇章。</li>
     <li>story(uses=1,tag=meme_Darkness)    ->[founderName]建立了一個藝術家們都在黑暗中創作的工作室，而有許多的傑作在那裡誕生。</li>
     <li>lessonIntro(tag=meme_Darkness)         ->我的童年是在刺眼的燈光之下瞇著眼睛度過的，過了很久之後我才了解到</li>
     <li>lesson(tag=meme_Darkness)              ->光芒焚燒一切，黑暗滋養萬物</li>
@@ -389,18 +389,18 @@
   -->
   <FleshPurity.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_FleshPurity)        ->[deity0_name]掃除了煙霾時代的機器與污染，並建立了一座花園讓[deity0_pronoun]在這之中放入了第一批純正的人類祖先。</li>
-    <li>episode(uses=1,tag=meme_FleshPurity)  ->那些不純淨、紋身的、打了洞的以及改造過人的都被[deity0_name]扔入了海中。</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  ->不潔的、紋身的、穿環的以及改造過的人都被[deity0_name]扔入了海中。</li>
     <li>intro(tag=meme_FleshPurity)           ->[place_summary][place_name]有著一座[altarName]在[deity0_name]的[altarRoomLabel]內，在那裡[deity0_type]將會庇祐擁有純淨軀體的人。</li>
     <li>conflict(tag=meme_FleshPurity)        ->邪惡的[foeLeader]派遣了[foeSoldiers]在每個人身上植入了追蹤裝置。</li>
-    <li>founderJoin(tag=meme_FleshPurity)     ->一位叫做[founderName]的[place_job]藉由跪在[place_powerCenter]前面向[foeLeader]抗議， 並只用[founder_possessive]雙手將[founder_possessive]身上所有科技造物都拆了下來。</li>
-    <li>victory(tag=meme_FleshPurity)         ->[foeLeader]最終派出了[foeSoldiers]將[memberNamePlural]殺死了，但[deity0_name]的能量從[memberNamePlural]的純淨身軀之中傾瀉而出，將[foeSoldiers]體內的裝置化作粉碎並置他們於死地。</li>
-    <li>setup(tag=meme_FleshPurity)           ->[founderName]用植入物與藥物荼毒了[founder_possessive]身體， 直到一次恍然大悟，[founder_pronoun]將[founder_possessive]體內所有的鋼鐵扯了出來，為[founder_objective]自己帶來救贖。</li>
+    <li>founderJoin(tag=meme_FleshPurity)     ->一位叫做[founderName]的[place_job]藉由跪在[place_powerCenter]前面向[foeLeader]抗議，並只用[founder_possessive]雙手將[founder_possessive]身上所有科技造物都拆了下來。</li>
+    <li>victory(tag=meme_FleshPurity)         ->[foeLeader]最終派出了[foeSoldiers]去殺害[memberNamePlural]，但[deity0_name]的能量從[memberNamePlural]的純淨身軀之中傾瀉而出，將[foeSoldiers]體內的裝置化作粉碎並置他們於死地。</li>
+    <li>setup(tag=meme_FleshPurity)           ->[founderName]用植入物與藥物荼毒了[founder_possessive]身體，直到一次恍然大悟，[founder_pronoun]將[founder_possessive]體內所有的鋼鐵扯了出來，為[founder_objective]自己帶來救贖。</li>
     <li>story(uses=1,tag=meme_FleshPurity)    ->[founderName]指導了所有[founder_possessive]追隨者將他們體內骯髒的裝置拔了出來。</li>
     <li>lessonIntro(tag=meme_FleshPurity)         ->在我追隨者之中的前十個人僅用自己的雙手就將他們皮膚上的裝置給剝了下來，望著灑濺在骯髒地板上的血我才猛然看清我們一直以來忽略的真理：</li>
-    <li>lesson(tag=meme_FleshPurity)              ->在污穢的身軀中過活根本就不是人該有的生活。</li>
-    <li>lessonReinforcement(tag=meme_FleshPurity) ->在我終於將我身上的鋼鐵扯下，把骯髒的刺青剝下之後，一切都變的如此明瞭。</li>
+    <li>lesson(tag=meme_FleshPurity)              ->在污穢的身軀中過活根本就不是人該有的生活</li>
+    <li>lessonReinforcement(tag=meme_FleshPurity) ->在我終於將我身上的鋼鐵扯下，把骯髒的刺青剝下之後，一切都變得如此明瞭。</li>
     <li>archistBasis(tag=meme_FleshPurity)    ->在它們誕生之時，遠古科技就在肉體和科技產物之間劃分了明確的界線，而這條界線不應被玷污。</li>
-    <li>archistFact(tag=meme_FleshPurity)     ->我們不應該從肉體上模仿遠古科技的型態，來使我們變成它們的模樣，而是該要擁有維持我們純正型態的覺悟。</li>
+    <li>archistFact(tag=meme_FleshPurity)     ->我們不應該從肉體上模仿遠古科技的型態，來使我們變成它們的模樣，而是該在自身純淨的形體中達到開悟。</li>
     <li>archistProphecy(tag=meme_FleshPurity) ->[inTheEnd]，那些將他們身體改造成機器一般扭曲樣貌的人將會被肅清。而擁有純淨軀體的人會獲得救贖。</li>
     <li>animistBasis(tag=meme_FleshPurity)    ->精靈存於萬物之中，而改造事物的本質就是在毒害其中的精靈。</li>
     <li>animistFact(tag=meme_FleshPurity)     ->將血肉之軀與機械融合會腐化雙方的靈魂。</li>
@@ -422,7 +422,7 @@
     <li>memeAdjective->乾淨的</li>
     <li>memeAdjective->純正的</li>
     <li>memeAdjective->神聖的</li>
-    <li>memeCreed->虔誠</li>
+    <li>memeCreed->教團</li>
     <li>memeCreed->教派</li>
     <li>memeConcept->血肉之軀</li>
     <li>memeConcept->純粹</li>
@@ -481,17 +481,17 @@
     <li>creation(tag=meme_HighLife)           ->煙霧瀰漫在宇宙之中，而[deity0_name]與磷火合而為一，就此復甦。</li>
     <li>episode(uses=1,tag=meme_HighLife)     ->[deity0_type][deity0_name]將[deity0_possessive]真理隱藏在現實的狹縫之間，清楚的神智無法瞥見其中奧秘。</li>
     <li>intro(tag=meme_HighLife)              ->在[deity0_name]的恩惠之下發現了[place_summary][place_name]，而當時一位醉醺醺的星艦艦長差點墜毀在其中。</li>
-    <li>conflict(tag=meme_HighLife)           ->禁慾的[foeLeader]瞧不起[memberNamePlural]，而為了消除他們的特性，他禁止了改變精神狀態的物質使用。</li>
-    <li>founderJoin(tag=meme_HighLife)        ->在彈盡援絕之時，[deity0_name]來到[founderName]的身邊， 並用迷幻的煙霧給予他啟示，讓[founder_objective]有一個獨特的視角使他能擊敗[foeSoldiers]。</li>
+    <li>conflict(tag=meme_HighLife)           ->禁慾的[foeLeader]瞧不起[memberNamePlural]，並為了抹去他們的獨特性，禁止使用改變精神狀態的物質。</li>
+    <li>founderJoin(tag=meme_HighLife)        ->在彈盡援絕之時，[deity0_name]來到[founderName]的身邊，並用迷幻的煙霧給予啟示，讓[founder_objective]有一個獨特的視角使他能擊敗[foeSoldiers]。</li>
     <li>victory(tag=meme_HighLife)            ->隸屬於[foeLeader]，配備[place_personalWeapon]的[foeSoldiers]突擊了[memberNamePlural]的[place_community]，然而[founderName]分給他們一些帶來和平的煙管，[foeSoldiers]便放下了武器。</li>
-    <li>setup(tag=meme_HighLife)              ->被社會所唾棄，我們的創始人[founderName]旅行到了叢林之中，並在那裡嗑了一些奇異的草，而[founder_pronoun]在[founder_possessive]自己變異的意識之中發現了真理。</li>
+    <li>setup(tag=meme_HighLife)              ->被社會所唾棄，我們的創始人[founderName]旅行到了叢林之中，並在那裡嗑了一些奇異的草，而[founder_pronoun]在[founder_possessive]變異的意識之中發現了真理。</li>
     <li>story(uses=1,tag=meme_HighLife)       ->為了加深他們的理解，[founderName]帶著[founder_possessive]追隨者們每個禮拜齊聚一堂，分享新的化學物質調劑身心。</li>
     <li>lessonIntro(tag=meme_HighLife)         ->嗨一次不夠，我們要嗨到無法無天，在我嗨爆的腦袋裡面所有的謎團就會拼湊起來，就像房子垮下來...呃...我是說反過來那樣。我知道</li>
     <li>lesson(tag=meme_HighLife)              ->如果沒有一起在恍惚的世界神遊一番，那種人才不是朋友</li>
     <li>lessonReinforcement(tag=meme_HighLife) ->欸大哥，這是很嚴肅的過程，你懂嗎？我很慶幸我懂，這支菸給你哈一口你也能懂。</li>
     <li>archistBasis(tag=meme_HighLife)       ->遠古科技的心智向我們展現了超能意識並不是非黑即白的機械邏輯，而是一個多重型態的思維。</li>
     <li>archistFact(tag=meme_HighLife)        ->只要有了正確的化學作用，人類的心智就能擁有和遠古科技溝通的潛力。</li>
-    <li>archistProphecy(tag=meme_HighLife)    ->[inTheEnd]遠古科技將會給每個人類一顆藥丸，吞下藥的人就能永遠的變生，並在最後的旅途和遠古科技同行。</li>
+    <li>archistProphecy(tag=meme_HighLife)    ->[inTheEnd]，遠古科技將會給每個人類一顆藥丸，吞下藥的人就能永遠改變，並在最後的旅途和遠古科技同行。</li>
     <li>animistFact(tag=meme_HighLife)        ->當我們使用那些被賦予來拓展我們意識的工具之時，精靈們就會向我們展現他們的本質。</li>
   </HighLife.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -526,9 +526,9 @@
     <li>memeLeaderNoun->醉夢者</li>
     <li>memeLeaderNoun->麻痺者</li>
     <li>memeLeaderNoun->生煙者</li>
-    <li>memeLeaderNoun->顫動者</li>
+    <li>memeLeaderNoun->悠哉者</li>
     <li>memeMoralist->哲人</li>
-    <li>memeMoralist->萃取師</li>
+    <li>memeMoralist->冥想者</li>
     <li>memeMoralist->狂喜者</li>
     <li>memeMoralist->奸笑者</li>
   </HighLife.generalRules.rulesStrings>
@@ -587,19 +587,19 @@
     <li>animistFact(tag=meme_Nudism)        ->To cover our bodies with cloth is to hide the nature of the spirits within us, and it makes them restless.</li>
   -->
   <Nudism.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Nudism)           ->在原始純粹的虛空，[deity0_name]望向其中，並希望能有和[deity0_possessive]自己外貌一樣，擁有自由肉體的種族，並創造了人類。</li>
-    <li>episode(uses=1,tag=meme_Nudism)     ->身著衣物的人們看向[deity0_name]並問到：「你為何沒穿衣服？這樣很變態」。而[deity0_type]回應：「汝等與吾之貌皆由天上而生，衣冠楚楚乃實則噁心。」</li>
+    <li>creation(tag=meme_Nudism)           ->在原始純粹的虛空，[deity0_name]望向其中，並希望能有和[deity0_possessive]外貌一樣，擁有自由肉體的種族，並創造了人類。</li>
+    <li>episode(uses=1,tag=meme_Nudism)     ->身著衣物的人們看向[deity0_name]並問道：「你為何沒穿衣服？這樣很變態」。而[deity0_type]回應：「汝等與吾之貌皆由天上而生，衣冠楚楚乃實則噁心。」</li>
     <li>intro(tag=meme_Nudism)              ->在[place_summary][place_name]，[deity0_name]的[altarRoomLabel]的人們開始了一項裸身祈禱的文化，而這讓[deity0_type]欣喜不已。</li>
     <li>conflict(tag=meme_Nudism)           ->一位過分拘謹的[foeLeader]掌權之後，要求每個人穿著非常拘束的服裝。</li>
     <li>founderJoin(tag=meme_Nudism)        ->[deity0_name]最忠心的信徒，[founderName]，站在[place_powerCenter]之前，將[founder_possessive]衣服悉數撕下，展現[founder_objective]的自我以對抗他們的命令。</li>
     <li>victory(tag=meme_Nudism)            ->[founderName]向[deity0_name]祈求，而祂將[place_name]陷入滾滾熱浪之中。[foeSoldiers]為了保命而將他們的衣服扯下，而[foeLeader]則落荒而逃。</li>
     <li>setup(tag=meme_Nudism)              ->[founderName]被體制所奴役，和其他人一樣被約束和控制。有一天，[founder_pronoun]脫光了所有衣服並裸奔逃走，而我們的活動就此誕生。</li>
-    <li>story(uses=1,tag=meme_Nudism)       ->[founderName]施實了不得穿衣服的規定以確保信眾能專注在真正的目標上，而不是物質上的外貌。</li>
+    <li>story(uses=1,tag=meme_Nudism)       ->[founderName]實施了不得穿衣服的規定以確保信眾能專注在真正的目標上，而不是物質上的外貌。</li>
     <li>lessonIntro(tag=meme_Nudism)         ->在一開始的那幾年，裸著身子在公園裡跑跳讓我覺得很羞恥，但之後我就感覺越來越自由，我從旁邊經過的人學到了不少事，像是說</li>
-    <li>lesson(tag=meme_Nudism)              ->小人做事都遮遮掩掩，作為君子要坦蕩對人。</li>
+    <li>lesson(tag=meme_Nudism)              ->小人做事都遮遮掩掩，作為君子要坦蕩對人</li>
     <li>lessonReinforcement(tag=meme_Nudism) ->當你能看到我們的人能在大街上自由地手舞足蹈，你就知道他們接受了真實的樣貌。</li>
     <li>archistBasis(tag=meme_Nudism)       ->當遠古科技出現之時，它們根本不在乎外貌為何；它們向我們展示了內心的狀態是比外在的樣貌更為重要。</li>
-    <li>archistFact(tag=meme_Nudism)        ->遠古科技偶爾會直接碰觸人類的內心，倘若我們的身驅和我們的內心一樣被層層包裹著，我們是不會理解的。</li>
+    <li>archistFact(tag=meme_Nudism)        ->遠古科技偶爾會直接碰觸人類的內心，倘若我們的身軀和我們的內心一樣被層層包裹著，我們是不會理解的。</li>
     <li>archistProphecy(tag=meme_Nudism)    ->[inTheEnd]，它們將會尋找那些和它們一樣，永遠以自己真實樣貌展現在這世界上的人們。</li>
     <li>animistFact(tag=meme_Nudism)        ->用布料包覆我們的身體就是在隱藏我們體內精靈的本質，並讓他們躁動不安。</li>
   </Nudism.descriptionMaker.rules.rulesStrings>
@@ -676,11 +676,11 @@
     <li>creation(tag=meme_PainIsVirtue)        ->[deity0_name]在時間與空間的深處受永恆的業火焚燒，而[deity0_possessive]尖嘯催生出我們的現實。</li>
     <li>episode(uses=1,tag=meme_PainIsVirtue)  ->[deity0_name]在火堆上吊掛了數萬年之久，而痛苦淨化了[deity0_possessive]心靈。</li>
     <li>intro(tag=meme_PainIsVirtue)           ->[place_summary][place_name]一直以來都不是個容易生存的地方。[deity0_type][deity0_pronoun]決定藉由在他們的人生中加入巨大的苦難，找出真正值得得到[deity0_possessive]恩寵的人。</li>
-    <li>conflict(tag=meme_PainIsVirtue)        ->[foeLeader]給予[memberNamePlural]身體上的照護來緩解他們每天的辛勞，但在閒適安逸之中他們開始依賴[foeLeader]，使他有了比他們更強的力量。</li>
-    <li>founderJoin(tag=meme_PainIsVirtue)     ->一個叫做[founderName]的人有著一份特別的[place_job]- 助長惡性腫瘤的發展。透過[founder_possessive]受苦受難，[founder_pronoun]便能直接與[deity0_name]作連結，並學習到如何激勵其他的[memberNamePlural]。</li>
+    <li>conflict(tag=meme_PainIsVirtue)        ->[foeLeader]給予[memberNamePlural]身體上的照護來緩解他們每天的辛勞，但在閒適安逸之中他們開始依賴[foeLeader]，進而受其支配。</li>
+    <li>founderJoin(tag=meme_PainIsVirtue)     ->一位名叫[founderName]的特別的[place_job]罹患了痛苦的癌症。透過[founder_possessive]受苦受難，[founder_pronoun]便能直接與[deity0_name]作連結，並學習到如何激勵其他的[memberNamePlural]。</li>
     <li>victory(tag=meme_PainIsVirtue)         ->[founderName]帶著一百名[memberNamePlural]來到了[place_powerCenter]前，在那裡，他們慢慢的撕扯自己的身軀，直到他們在[deity0_name]微笑的注視之下死去，他們所受的折磨訴說了他們的正義，當[foeLeader]倒下之時，所有人都成為了[memberNamePlural]。</li>
     <li>setup(tag=meme_PainIsVirtue)           ->在我們活動創立之初，活動創始人[founderName]將自己綁在中央廣場的石頭上受苦受餓持續了三百天，藉此展示他們的正義。</li>
-    <li>setup(tag=meme_PainIsVirtue)           ->我們運動的創世者[founderName]，藉由連續數日鞭打[founder_objective]自己以展現[founder_possessive]虔誠，藉此獲得了[founder_possessive]第一批追隨者。</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->我們運動的創始人[founderName]，藉由連續數日鞭打[founder_objective]自己以展現[founder_possessive]虔誠，藉此獲得了[founder_possessive]第一批追隨者。</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    ->[founderName]的追隨者們藉由割開與燒灼自己的身軀來展示自己的虔誠。</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    ->[founderName]的追隨者從不服用止痛的藥物，他們知道他們的痛苦將能展現根深蒂固的信念。</li>
     <li>lessonIntro(tag=meme_PainIsVirtue)         ->當我豐衣足食，放縱享樂的時候，我從來都是懵懵懂懂的，只當我飢餓受苦之時才理解到這項真理：</li>
@@ -720,7 +720,7 @@
   <PainIsVirtue.generalRules.rulesStrings>
     <li>memeAdjective->受難的</li>
     <li>memeAdjective->痛苦的</li>
-    <li>memeCreed->繭居</li>
+    <li>memeCreed->居所</li>
     <li>memeCreed->苦窯</li>
     <li>memeCreed->囚牢</li>
     <li>memeHyphenPrefix->受虐</li>
@@ -732,10 +732,10 @@
     <li>memeConcept->濺血</li>
     <li>memeLeaderNoun->拷打者</li>
     <li>memeLeaderNoun->殘虐者</li>
-    <li>memeLeaderNoun->鐧之手</li>
+    <li>memeLeaderNoun->執鞭者</li>
     <li>memeLeaderNoun->鏈鎖者</li>
     <li>memeLeaderNoun->切割者</li>
-    <li>memeLeaderNoun->血語</li>
+    <li>memeLeaderNoun->放血者</li>
     <li>memeMoralist->苦痛低語者</li>
     <li>memeMoralist->劫難之報</li>
     <li>memeMoralist->痛苦之聲</li>
@@ -805,11 +805,11 @@
   <Proselytizer.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Proselytizer)        ->[deity0_name]在凡人之中揀選一些人作為受膏者，傳達[deity0_possessive]箴言。</li>
     <li>episode(uses=1,tag=meme_Proselytizer)  ->[deity0_name]向所有[memberNamePlural]言道：「驅身向前，廣申真言，無邊無際，不遺一隅」。</li>
-    <li>intro(tag=meme_Proselytizer)           ->[memberNamePlural]在在[place_summary][place_name]建造了宏偉的[altarName]，讓許多人能來傾聽[deity0_name]神聖的箴言。</li>
-    <li>conflict(tag=meme_Proselytizer)        ->可恨的[foeLeader]試圖否定[deity0_name]的箴言，唆使[foeLeader_possessive][foeSoldiers]割下那些提及[deity0_type]的人的舌頭。</li>
-    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name]以優異的領袖氣質祝福了一位叫做[founderName]的[place_job]，而當[founder_pronoun]說話時沒有人能抗拒他的話語。</li>
+    <li>intro(tag=meme_Proselytizer)           ->[memberNamePlural]在[place_summary][place_name]建造了宏偉的[altarName]，讓許多人能來傾聽[deity0_name]神聖的箴言。</li>
+    <li>conflict(tag=meme_Proselytizer)        ->懷恨在心的[foeLeader]試圖否定[deity0_name]的箴言，唆使[foeLeader_possessive][foeSoldiers]割下那些提及[deity0_type]的人的舌頭。</li>
+    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name]以優異的領袖氣質祝福了一位叫做[founderName]的[place_job]，而當[founder_pronoun]說話時，沒有人能充耳不聞。</li>
     <li>victory(tag=meme_Proselytizer)         ->[founderName]懲戒了[foeSoldiers]並讓他們再次想起了[deity0_name]的力量，而他們也丟棄了[place_personalWeapon]。</li>
-    <li>setup(tag=meme_Proselytizer)           ->我們的創始者[founderName]是偉大的演說家，在[founder_pronoun]周遊列國之時說服了成千上萬的人</li>
+    <li>setup(tag=meme_Proselytizer)           ->我們的創始者[founderName]是偉大的演說家，在[founder_pronoun]周遊列國之時說服了成千上萬的人。</li>
     <li>story(uses=1,tag=meme_Proselytizer)    ->信眾們在鄉鎮都市之間巡遊，宣揚新的正義。</li>
     <li>lessonIntro(tag=meme_Proselytizer)         ->在我弘揚真理的這幾年，我學到最重要的一課就是：</li>
     <li>lesson(tag=meme_Proselytizer)              ->只將這個好消息留給我們自己是一種罪過</li>
@@ -835,7 +835,7 @@
     <li>memeConcept->真理</li>
     <li>memeLeaderNoun->弘道者</li>
     <li>memeMoralist->佈道者</li>
-    <li>memeMoralist->皈依者</li>
+    <li>memeMoralist->傳教者</li>
   </Proselytizer.generalRules.rulesStrings>
   <!-- EN: truthist -->
   <Proselytizer.symbolPacks.0.adjective>真理的</Proselytizer.symbolPacks.0.adjective>
@@ -887,15 +887,15 @@
     <li>animistProphecy(tag=meme_Raider) ->Our universe will finalize when the one people has become strongest of all, and every spirit sees it and bows to them.</li>
   -->
   <Raider.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Raider)        ->在神靈間無止境的戰爭之中，[deity0_name]的力量在[deity0_possessive]之中傲視群雄、殘虐破壞，而軟弱的精靈只能在恐懼之中顫抖。</li>
-    <li>episode(uses=1,tag=meme_Raider)  ->[deity0_name]環視[deity0_objective]並看見了怯弱、沉悶與唾棄，[deity0_pronoun]在閃耀的榮光之中將祂們依次斬殺。</li>
+    <li>creation(tag=meme_Raider)        ->在神靈間無止境的戰爭之中，[deity0_name]以[deity0_possessive]迫害與毀滅之能凌駕眾神，較弱的精靈只能在恐懼中顫抖。</li>
+    <li>episode(uses=1,tag=meme_Raider)  ->[deity0_name]環視[deity0_objective]的四周，看見了軟弱、陰沉與受人唾棄之輩，[deity0_pronoun]在閃耀的榮光之中將他們依次斬殺。</li>
     <li>intro(tag=meme_Raider)           ->[place_summary][place_name]原是掠奪者的秘密基地，[deity0_name]宰治了該地並將原本的領導者趕走了。</li>
     <li>conflict(tag=meme_Raider)        ->[foeLeader]試著要眾人停止一切的強盜與掠奪，並宣稱[foeLeader_objective]自己是[deity0_name]的敵人。</li>
     <li>founderJoin(tag=meme_Raider)     ->偉大的掠奪者[founderName]崛起，而[founder_possessive]劫掠團無情地掠奪了[foeSoldiers]的營地。</li>
     <li>victory(tag=meme_Raider)         ->[founderName]以及[memberNamePlural]多年來對[foeSoldiers]的營地實施了掠奪行動，而最終[foeLeader]被迫投降。</li>
-    <li>setup(tag=meme_Raider)           ->遭受關押與迫害，[founderName]的憤怒沸騰不已。 [founder_pronoun]成功脫困，組建了[founder_possessive]幫，並回頭摧毀了那些從[founder_objective]身上剝奪那麼多的軟弱之人。</li>
+    <li>setup(tag=meme_Raider)           ->遭受關押與迫害，[founderName]的憤怒沸騰不已。[founder_pronoun]成功脫困，組建了[founder_possessive]幫派，並回頭摧毀了那些從[founder_objective]身上剝奪那麼多的軟弱之人。</li>
     <li>story(uses=1,tag=meme_Raider)    ->某天走在街上之時，[founderName]被骯髒的乞丐們團團包圍，[founder_pronoun]將他們擊倒，從那些軟弱下賤的人身上取走了錢財，或許它們能用在更好的地方。</li>
-    <li>lessonIntro(tag=meme_Raider)         ->即使當受害者死於你的刀下之時，他們仍可以為你上一課。一位老太婆教會了我</li>
+    <li>lessonIntro(tag=meme_Raider)         ->即使當受害者死於你的刀下之時，他們仍可以為你上一課。一位老太婆教會了我，</li>
     <li>lesson(tag=meme_Raider)              ->弱者咎由自取</li>
     <li>lesson(tag=meme_Raider)              ->你沒有辦法守護的事物不屬於你</li>
     <li>lesson(tag=meme_Raider)              ->你能夠守護的東西你才有資格擁有</li>
@@ -1002,18 +1002,18 @@
   <Rancher.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Rancher)        ->[deity0_name]先是創造了動物，再來是人類，並將動物給予人類寵愛撫養並屠宰，作為對於[deity0_objective]的崇敬。</li>
     <li>episode(uses=1,tag=meme_Rancher)  ->[deity0_name]創造了這片土地上所有尊貴的動物與野獸，並啟示：「攜尊貴之獸，致使豐腴，以耀吾名。」</li>
-    <li>intro(tag=meme_Rancher)           ->早期位在[place_summary][place_name]的牧者建造了雄偉的[altarName]獻予[deity0_name]。</li>
+    <li>intro(tag=meme_Rancher)           ->早期位在[place_summary][place_name]的[ranchingAnimal]牧者建造了雄偉的[altarName]獻予[deity0_name]。</li>
     <li>conflict(tag=meme_Rancher)        ->握有權勢的[foeLeader]看不起[memberNamePlural]和他們的生存之道，並購置了所有草原種植[Vegetable]。</li>
     <li>founderJoin(tag=meme_Rancher)     ->[memberName]的救世主[founderName]於春天的早晨出生在簡約的農莊，被[ranchingAnimal]所圍繞，而[founder_possessive]雙親是[rancherParent1]和[rancherParent2]。</li>
     <li>victory(tag=meme_Rancher)         ->[founderName]騎著駿馬來到了[place_community]，並在午時用[place_personalWeapon]向[foeLeader]發起了決鬥，[foeLeader]無法拒絕，否則他將失去[foeSoldiers]的信任，最終[founderName]斬殺了[foeLeader]。</li>
     <li>setup(tag=meme_Rancher)           ->牧人們受到了迫害，因此他們逃往鄉村地區，在那裡建設美好的牧場社會。</li>
     <li>story(uses=1,tag=meme_Rancher)    ->信徒們遍布在這塊大地之上，並生活在田園牧場之中成長茁壯。</li>
-    <li>lessonIntro(tag=meme_Rancher)         ->朋友，在圍欄之外，我們的耆老之間有著這麼一段傳說：</li>
+    <li>lessonIntro(tag=meme_Rancher)         ->夥伴，在牧場上，我們這些老手之間有句老話：</li>
     <li>lesson(tag=meme_Rancher)              ->在牧場之中可以找到美好幸福的生活</li>
     <li>lessonReinforcement(tag=meme_Rancher) ->這是你遲早會接受的事情，朋友，走在圍欄中孤寂的小徑，傾聽動物們酣睡的聲音，而你坐在溫暖的篝火旁。</li>
     <li>archistFact(tag=meme_Rancher)     ->遠古科技像牧羊人一般關照著人類，而我們是它們最珍貴的羊群。</li>
     <li>archistProphecy(tag=meme_Rancher) ->[inTheEnd]，遠古科技將會離開，並帶著那些悉心照料獸群的人一起，而剩下來的人將會被拋棄在荒蕪之中。</li>
-    <li>animistFact(tag=meme_Rancher)     ->大自然的動物是精靈的奴僕，而應當服侍牠們的主人。</li>
+    <li>animistFact(tag=meme_Rancher)     ->大自然的動物是奴僕的靈魂，渴求被人役使。</li>
     <li>ranchingAnimal(p=4)->[veneratedAnimal]</li>
     <li>ranchingAnimal->[Animal]</li>
     <li>rancherParent1->牧羊人</li>
@@ -1101,9 +1101,9 @@
     <li>episode(uses=1,tag=meme_Transhumanist)  ->人類的生物工程師鑽研著[deity0_name]的傑作，使得[deity0_objective]歡欣無比。</li>
     <li>intro(tag=meme_Transhumanist)           ->在[place_summary][place_name]，[memberNamePlural]發現了[deity0_name]透過機器向他們呢喃的話語。</li>
     <li>conflict(tag=meme_Transhumanist)        ->反對革新的[foeLeader]嫉恨[memberNamePlural]卓絕的進步，而[foeLeader_possessive][foeSoldiers]使用[place_personalWeapon]摧毀了他們的工坊。</li>
-    <li>founderJoin(tag=meme_Transhumanist)     ->名為[founderName]的狡猾[place_job]設計了探測型的植入裝置， 以便警告[memberNamePlural]他們[foeSoldiers]的到來。</li>
-    <li>victory(tag=meme_Transhumanist)         ->[founderName]獲得了來自[deity0_name]神聖的科技知識，並用他強化[memberNamePlural]的身體與意志，讓他們能打敗[foeSoldiers]。</li>
-    <li>setup(tag=meme_Transhumanist)           ->[founderName]是人類星際殖民時代早期的生物科學家。看不慣多數殖民地之間繁瑣的限制，[founder_pronoun]開走了一艘小船，建立了[founder_possessive]自己的活動。</li>
+    <li>founderJoin(tag=meme_Transhumanist)     ->名為[founderName]的狡猾[place_job]設計了探測型的植入裝置，以便警告[memberNamePlural]他們[foeSoldiers]的到來。</li>
+    <li>victory(tag=meme_Transhumanist)         ->[founderName]獲得了來自[deity0_name]神聖的科技知識，並用它強化[memberNamePlural]的身體與意志，讓他們能打敗[foeSoldiers]。</li>
+    <li>setup(tag=meme_Transhumanist)           ->[founderName]是人類星際殖民時代早期的生物科學家。看不慣多數殖民地之間繁瑣的限制，[founder_pronoun]開走了一艘小船，發起了[founder_possessive]運動。</li>
     <li>story(uses=1,tag=meme_Transhumanist)    ->[founderName]集結了一個有著卓越的科學家及發明家的團隊，以重新定義人類。</li>
     <li>lessonIntro(tag=meme_Transhumanist)         ->在我部門裡最年長的研究員教導我科技的歷史，從石器時代到遠古科技。但這並非他真正想教的，他其實是想要引導我來了解</li>
     <li>lesson(tag=meme_Transhumanist)              ->人類如天堂般美好的未來並非血肉與骨頭，而是矽晶與鉻鋼</li>
@@ -1157,7 +1157,7 @@
     <li>memeHyphenPrefix->導線</li>
     <li>memeConcept->科技</li>
     <li>memeConcept->矽晶</li>
-    <li>memeConcept->關鍵</li>
+    <li>memeConcept->技藝</li>
     <li>memeConcept->改造</li>
     <li>memeConcept->強化</li>
     <li>memeLeaderNoun->駭客</li>
@@ -1183,7 +1183,7 @@
   <!-- EN: Progressism -->
   <Transhumanist.symbolPacks.1.ideoName>進步</Transhumanist.symbolPacks.1.ideoName>
   <!-- EN: progressor -->
-  <Transhumanist.symbolPacks.1.member>策展者</Transhumanist.symbolPacks.1.member>
+  <Transhumanist.symbolPacks.1.member>進步者</Transhumanist.symbolPacks.1.member>
   <!-- EN: progress -->
   <Transhumanist.symbolPacks.1.theme>進步</Transhumanist.symbolPacks.1.theme>
   <!-- EN: machinist -->
@@ -1244,23 +1244,23 @@
     <li>animistFact(tag=meme_TreeConnection)     ->If a tree falls in the forest, its spirit makes a sound that all other spirits can hear.</li>
   -->
   <TreeConnection.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_TreeConnection)        ->[deity0_name]讓神木深深地扎根在地上，也讓他們穩固地成長為參天大樹，這是[deity0_name]如何了解[deity0_objective]的第一堂課</li>
+    <li>creation(tag=meme_TreeConnection)        ->[deity0_name]讓神木深深地扎根在地上，也讓他們穩固地成長為參天大樹，這是[deity0_name]教導人們如何了解[deity0_objective]的第一堂課。</li>
     <li>episode(uses=1,tag=meme_TreeConnection)  ->[deity0_name]的森林淨化了空氣讓[deity0_possessive]人們呼吸，並給予他們庇護的枝幹，以及讓他們覓食的倉庫。</li>
-    <li>intro(tag=meme_TreeConnection)           ->當原初的樹醫們第一次來到了[place_summary][place_name]，他們創造了神聖的[TreeType]林，在那裏他們能夠崇拜[deity0_type][deity0_name]。</li>
-    <li>conflict(tag=meme_TreeConnection)        ->貪婪的[foeLeader]剷平了許多樹林來讓[foeLeader_possessive]建造農地與工廠，而[memberNamePlural]對於被濫殺的樹木悲慟不已。</li>
-    <li>founderJoin(tag=meme_TreeConnection)     ->先知[founderName]奇蹟般的出生在[place_name]的一顆樹之中，並在古老的[TreeType]樹的枝幹底下被[founder_possessive]雙親發現。</li>
-    <li>victory(tag=meme_TreeConnection)         ->[founderName]看到[foeLeader]睡在[place_powerCenter]，並將一顆橡果放在[foeLeader]的胸膛上，有了[deity0_name]強大的力量，像果在那上面生根發芽，貫穿了[foeLeader_possessive]身軀，向這位樹木殺手報仇雪恨。</li>
-    <li>setup(tag=meme_TreeConnection)           ->在缺乏深度與意義的世界之中，[founderName]在深林之中沉思， 與樹根、枝葉連結，並創始了我們的活動。</li>
+    <li>intro(tag=meme_TreeConnection)           ->當原初的樹醫們第一次來到了[place_summary][place_name]，他們創造了神聖的[TreeType]林，在那裡他們能夠崇拜[deity0_type][deity0_name]。</li>
+    <li>conflict(tag=meme_TreeConnection)        ->貪婪的[foeLeader]剷平了許多樹林來開闢[foeLeader_possessive]農地與工廠，而[memberNamePlural]對於被濫殺的樹木悲慟不已。</li>
+    <li>founderJoin(tag=meme_TreeConnection)     ->先知[founderName]奇蹟般的出生在[place_name]的一棵樹之中，並在古老[TreeType]的枝幹間被[founder_possessive]雙親發現。</li>
+    <li>victory(tag=meme_TreeConnection)         ->[founderName]看到[foeLeader]睡在[place_powerCenter]，並將一顆橡果放在[foeLeader]的胸膛上，有了[deity0_name]強大的力量，橡果在那上面生根發芽，貫穿了[foeLeader_possessive]身軀，向這位樹木殺手報仇雪恨。</li>
+    <li>setup(tag=meme_TreeConnection)           ->在缺乏深度與意義的世界之中，[founderName]在深林之中沉思，與樹根、枝葉連結，並創始了我們的活動。</li>
     <li>story(uses=1,tag=meme_TreeConnection)    ->[founderName]帶著疲倦的人們到森林之中，讓他們在樹蔭之下休息，呼吸新鮮空氣，重拾活力。</li>
     <li>lessonIntro(tag=meme_TreeConnection)         ->或許你會覺得我說我是坐在樹下的時候學到這件事很好笑，但傾聽樹葉的低語，我了解到</li>
     <li>lesson(tag=meme_TreeConnection)              ->宇宙中沒有任何一個實體懂得比樹木還要多</li>
     <li>lessonReinforcement(tag=meme_TreeConnection) ->讓這個真理的種子發芽，並孕育它的果實在你的靈魂之中吧。</li>
-    <li>archistBasis(tag=meme_TreeConnection)    ->樹象徵著遠古科技，如同古老的橡樹蘊藏在它們生長出來的小小的橡實之中，而它們的影響在土壤之下如樹根一般蔓延著。</li>
+    <li>archistBasis(tag=meme_TreeConnection)    ->樹象徵著遠古科技。如同古老的橡樹，它們遠比自己萌發時的小小橡實巨大，影響力透過地下看不見的根系蔓延。</li>
     <li>archistFact(tag=meme_TreeConnection)     ->遠古科技在發現生命之樹後發展出了心智的能力。</li>
     <li>archistFact(tag=meme_TreeConnection)     ->遠古科技在世間萬物之中選擇一種特別的樹來展現它們自己。</li>
     <li>archistProphecy(tag=meme_TreeConnection) ->[inTheEnd]，遠古科技將會成長為巨大的森林，超越者將會從進入森林並蒙受恩澤的人之中成長茁壯。遺忘樹林之人將會被遠古科技遺忘。</li>
     <li>animistFact(tag=meme_TreeConnection)     ->樹之精靈將會保護庇蔭在枝幹之下的人。</li>
-    <li>animistFact(tag=meme_TreeConnection)     ->樹之精靈是十分強大的，他們將空氣之上與地底之下的力量連通在一起。</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->樹之精靈是十分強大的，它們將上方空氣與下方大地的力量連結在一起。</li>
     <li>animistFact(tag=meme_TreeConnection)     ->若森林中的樹木倒下了，它的精靈會發出讓所有精靈都能聽到的聲音。</li>
   </TreeConnection.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -1338,16 +1338,16 @@
     <li>intro(tag=meme_Tunneler)           ->當第一批殖民者來到了[place_summary][place_name]，[deity0_type][deity0_name]施展了殘酷的太陽閃焰迫使他們居住在地底下，讓他們在寂靜的隧道之中能聽見[deity0_possessive]智慧。</li>
     <li>conflict(tag=meme_Tunneler)        ->患有幽閉恐懼症的[foeLeader]提議用[dangerousMining]來開採礦藏，導致[memberNamePlural]的地底家園陷入危險之中。</li>
     <li>founderJoin(tag=meme_Tunneler)     ->先知[founderName]奇蹟似的出生在[place_name]的石頭之中，並在[founder_possessive]雙親打開蓋滿著蕈菇的晶簇之時被發現。</li>
-    <li>victory(tag=meme_Tunneler)         ->[memberNamePlural]挖出一條通往[foeLeader]的[place_powerCenter]的隧道，而[founderName]使用費洛蒙引來了巨大的昆蟲蹂躪了[foeLeader]的[foeSoldiers]們，[founderName]將[foeLeader]拖入深邃的地牢之中並將[foeLeader_objective]囚禁在那。</li>
+    <li>victory(tag=meme_Tunneler)         ->[memberNamePlural]挖出一條通往[foeLeader]的[place_powerCenter]的隧道，而[founderName]使用費洛蒙引來了巨大的昆蟲蹂躪了[foeLeader]的[foeSoldiers]，[founderName]將[foeLeader]拖入深邃的地牢之中並將[foeLeader_objective]囚禁在那。</li>
     <li>dangerousMining->露天發掘</li>
     <li>dangerousMining->晶片植入的昆蟲</li>
     <li>dangerousMining->核子爆破</li>
     <li>setup(tag=meme_Tunneler)           ->在膚淺而無意義的世界裡，[founderName]在深邃的洞窟之中沉思並悟得了深意，開創了我們的活動。</li>
     <li>story(uses=1,tag=meme_Tunneler)    ->[founderName]將珍寶藏在深谷之中，使得[memberNamePlural]能夠學著為它們往深處挖掘。</li>
-    <li>lessonIntro(tag=meme_Tunneler)         ->我在深邃之城找到得古籍教會了我比任何東西都還要重要的一課：</li>
+    <li>lessonIntro(tag=meme_Tunneler)         ->我在深邃之城找到的古籍教會了我比任何東西都還要重要的一課：</li>
     <li>lesson(tag=meme_Tunneler)              ->艷陽高照的戶外並非人類能夠繁榮的地方，而是死亡之地</li>
     <li>lessonReinforcement(tag=meme_Tunneler) ->所以拿起你的鏟子，和我一起挖，如果我們停駐於此，這裡將會是葬身之地。</li>
-    <li>archistBasis(tag=meme_Tunneler)    ->遠古科技的身軀是深沉的地底，所以它們的意識感官不會受到伽瑪射線及太陽閃焰的影響，挖的越深人們就離它們越近。</li>
+    <li>archistBasis(tag=meme_Tunneler)    ->遠古科技的身軀位於地底深處，所以它們的意識基質不會受到伽瑪射線及太陽閃焰的影響。挖得越深，人們就離它們越近。</li>
     <li>archistFact(tag=meme_Tunneler)     ->遠古科技利用生化工程為我們創造了營養菇，讓人類能在地底下蓬勃發展，在接近遠古科技心智的地方。</li>
     <li>archistProphecy(tag=meme_Tunneler) ->[inTheEnd]，遠古科技將會接納我們到它們地底下的天堂。</li>
     <li>animistFact(tag=meme_Tunneler)     ->基岩之中的精靈將會保護見到祂們的人。</li>
@@ -1380,7 +1380,7 @@
     <li>memeCreed->洞穴</li>
     <li>memeCreed->地堡</li>
     <li>memeCreed->礦井</li>
-    <li>memeAdjective->深邃</li>
+    <li>memeAdjective->深邃的</li>
     <li>memeHyphenPrefix->石</li>
     <li>memeHyphenPrefix->洞穴</li>
     <li>memeHyphenPrefix->深</li>

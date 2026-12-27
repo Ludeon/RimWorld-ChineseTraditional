@@ -20,14 +20,14 @@
     <li>scraped_present->擦</li>
     <li>scraped_present->滑</li>
     <li>scraped_present->滑</li>
-    <li>scraped_present->彈</li>
-    <li>scraped_present->彈</li>
+    <li>scraped_present->掠</li>
+    <li>scraped_present->掠</li>
     <li>scraped_past->擦</li>
     <li>scraped_past->擦</li>
     <li>scraped_past->滑</li>
     <li>scraped_past->滑</li>
-    <li>scraped_past->彈</li>
-    <li>scraped_past->彈</li>
+    <li>scraped_past->掠</li>
+    <li>scraped_past->掠</li>
   </Combat_DeflectIncludes.rulePack.rulesStrings>
   
   <!-- EN:
@@ -50,14 +50,14 @@
     <li>action->[INITIATOR_definite][tried][damaged_inf]傷[RECIPIENT_definite]</li>
     <li>action->[INITIATOR_definite][tried]用[implement][damaged_inf]傷[RECIPIENT_definite]</li>
     <li>action->[INITIATOR_definite]用[implement][tried][damaged_inf]傷[RECIPIENT_definite]</li>
-    <li>action->[INITIATOR_definite]對[RECIPIENT_definite]揮舞[WEAPON_label]</li>
+    <li>action->[INITIATOR_definite]對[RECIPIENT_definite]揮舞[INITIATOR_possessive][WEAPON_label]</li>
     <li>action(p=0.3)->[INITIATOR_definite][towardsat][RECIPIENT_definite][verb_genericattack]著[implement]</li>
-    <li>action(p=0.3)->[INITIATOR_definite][verb_genericattack][towardsat][RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite][towardsat][RECIPIENT_definite]一陣[verb_genericattack]</li>
     <li>action(p=0.3)->[INITIATOR_definite][verb_genericattack]著[implement]</li>
     <li>towardsat->對</li>
     <li>towardsat->朝</li>
     <li>verb_genericattack->揮舞</li>
-    <li>verb_genericattack->舞動</li>
+    <li>verb_genericattack->亂揮</li>
     <li>verb_genericattack->揮動</li>
     <li>tried->試圖</li>
     <li>tried->嘗試</li>
@@ -143,8 +143,8 @@
     <li>implement(IMPLEMENTOWNER_type==hediff,p=1)->[INITIATOR_possessive][TOOL_label]</li>
     <li>targetlist(recipient_part_count==1)->[recipient_part0_label]</li>
     <li>targetlist(recipient_part_count==2)->[recipient_part0_label]和[recipient_part1_label]</li>
-    <li>targetlist(recipient_part_count==3)->[recipient_part0_label]，[recipient_part1_label]和[recipient_part2_label]</li>
-    <li>targetlist->[recipient_part0_label]，[recipient_part1_label]，[recipient_part2_label]和[recipient_part3_label]</li>
+    <li>targetlist(recipient_part_count==3)->[recipient_part0_label]、[recipient_part1_label]和[recipient_part2_label]</li>
+    <li>targetlist->[recipient_part0_label]、[recipient_part1_label]、[recipient_part2_label]和[recipient_part3_label]</li>
     <li>damaged_present(deflected!=True)->打傷</li>
     <li>damaged_present(deflected!=True)->傷害</li>
     <li>destroyed(p=0.5)->毀壞</li>
@@ -162,13 +162,13 @@
     <li>painstate->感到</li>
     <li>painstate->覺得</li>
     <li>painstate->因為</li>
-    <li>painevent(RECIPIENT_flesh!=Mechanoid)->因為疼痛</li>
-    <li>painevent(RECIPIENT_flesh!=Mechanoid)->因為痛苦</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate]疼痛</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate]痛苦</li>
     <li>painevent(RECIPIENT_flesh==Normal)->因為劇痛</li>
     <li>painevent->因為受傷</li>
     <li>painevent->因為傷口</li>
-    <li>to->to</li>
-    <li>to->into</li>
+    <li>to->成</li>
+    <li>to->成</li>
   </Combat_MeleeIncludes.rulePack.rulesStrings>
   
   <!-- EN:
@@ -222,8 +222,8 @@
     <li>skillAdv(INITIATOR_flesh==Mechanoid)->directly</li>
   -->
   <Combat_SkillIncludes.rulePack.rulesStrings>
-    <li>skillDescMelee->[wielding][INITIATOR_possessive][WEAPON_label][skillAdv]</li>
-    <li>skillDescMelee->[using][implement][skillAdv]</li>
+    <li>skillDescMelee->[skillAdv][wielding][INITIATOR_possessive][WEAPON_label]</li>
+    <li>skillDescMelee->[skillAdv][using][implement]</li>
     <li>wielding(p=4)->拿著</li>
     <li>wielding(p=3)->用著</li>
     <li>wielding(p=2)->握著</li>
@@ -241,9 +241,9 @@
     <li>skillAdv(INITIATOR_skill&lt;=3)->搖搖擺擺地</li>
     <li>skillAdv(INITIATOR_skill&lt;=4)->尷尬地</li>
     <li>skillAdv(INITIATOR_skill&lt;=4)->笨拙地</li>
-    <li>skillAdv(INITIATOR_skill&lt;=5)->虛張聲勢地</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)->害怕地</li>
     <li>skillAdv(INITIATOR_skill&lt;=5)->顫抖地</li>
-    <li>skillAdv(INITIATOR_skill&lt;=5)->愚蠢的</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)->愚蠢地</li>
     <li>skillAdv(INITIATOR_skill&lt;=6)->猶豫地</li>
     <li>skillAdv(INITIATOR_skill&lt;=6)->勉強地</li>
     <li>skillAdv(INITIATOR_skill&lt;=6)->緩慢地</li>
@@ -267,9 +267,9 @@
     <li>skillAdv(INITIATOR_skill>=14)->不費吹灰之力地</li>
     <li>skillAdv(INITIATOR_skill>=16)->如舞一般地</li>
     <li>skillAdv(INITIATOR_skill>=16)->優雅地</li>
-    <li>skillAdv(initiator_flesh==Mechanoid)->機械地</li>
-    <li>skillAdv(initiator_flesh==Mechanoid)->機械地</li>
-    <li>skillAdv(initiator_flesh==Mechanoid)->直接地</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->機械地</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->機械地</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->直接地</li>
   </Combat_SkillIncludes.rulePack.rulesStrings>
   
   <!-- EN:

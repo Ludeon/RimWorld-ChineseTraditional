@@ -33,15 +33,15 @@
     <li>r_logentry->[INITIATOR_nameDef][spokeof][speechtopic]。</li>
     <li>speechtopic->[INITIATOR_possessive]新職位</li>
     <li>speechtopic->[INITIATOR_possessive]新職位的責任</li>
-    <li>speechtopic->[INITIATOR_possessive]新職位的舉足輕重</li>
+    <li>speechtopic->[INITIATOR_possessive]新職位的重要性</li>
     <li>speechtopic->[INITIATOR_possessive]長處</li>
     <li>speechtopic->[INITIATOR_possessive]強項以及如何發揮它們</li>
     <li>speechtopic->[INITIATOR_possessive]短處</li>
     <li>speechtopic->[INITIATOR_possessive]弱項以及如何克服它們</li>
-    <li>speechtopic->[INITIATOR_possessive]服務社會的心</li>
-    <li>speechtopic->[INITIATOR_possessive]多麼致力於[INITIATOR_possessive]信念</li>
-    <li>speechtopic->[INITIATOR_possessive]對於未來的信念</li>
-    <li>speechtopic->[INITIATOR_possessive]為更大的理想服務的心</li>
+    <li>speechtopic->[INITIATOR_possessive]社會服務熱忱</li>
+    <li>speechtopic->[INITIATOR_possessive]信念以及[INITIATOR_possessive]奉獻之心</li>
+    <li>speechtopic->[INITIATOR_possessive]未來觀</li>
+    <li>speechtopic->[INITIATOR_possessive]理想以及為之服務的心</li>
     <li>speechtopic->[INITIATOR_possessive][PersonalCharacteristic]以及它如何關係到職位</li>
     <li>speechtopic->[INITIATOR_possessive][PersonalCharacteristic]怎樣使[INITIATOR_objective]勝任</li>
     <li>speechtopic->[INITIATOR_pronoun]會如何利用[INITIATOR_possessive][PersonalCharacteristic]克服障礙</li>
@@ -181,16 +181,16 @@
     <li>praisetopic->痛苦之死</li>
     <li>praisetopic->光榮之死</li>
     <li>praisetopic->光榮之戰</li>
-    <li>praisetopic->毅力與爭扎</li>
+    <li>praisetopic->毅力與掙扎</li>
     <li>praisetopic->[AdjectiveBadass]武器和鬥士</li>
     <li>praisetopic->刀劍交鋒的純潔</li>
     <li>praisetopic->以死傳遞愛</li>
     <li>praisetopic->為生命驅逐憎恨</li>
-    <li>praisetopic->一山還有一山高</li>
+    <li>praisetopic->凌駕他人的力量</li>
     <li>praisetopic->宇宙間亙古的爭鬥</li>
     <li>praisetopic->血與塵土</li>
     <li>praisetopic->人生如戲</li>
-    <li>praisetopic->憤怒與祈禱</li>
+    <li>praisetopic->憤怒與希望</li>
     <li>praisetopic->狂暴與力量</li>
   </Speech_Duel.logRulesInitiator.rulesStrings>
   
@@ -298,13 +298,13 @@
     <li>speechtopic->如何變得[AdjectiveFriendly]</li>
     <li>speechtopic->迴避[AnimalBadass]</li>
     <li>speechtopic->人生如[Game]</li>
-    <li>speechtopic->[Weapon]的思維</li>
+    <li>speechtopic->將心智作為[Weapon]</li>
     <li>speechtopic->探索[TerrainFeature]和[TerrainFeature]</li>
-    <li>speechtopic->承諾向著[Direction]</li>
+    <li>speechtopic->對[Direction]的承諾</li>
     <li>speechtopic->模仿[Animal]生活</li>
     <li>speechtopic->[NaturalObject]和[NaturalObject]的象徵意義</li>
     <li>speechtopic->大家都是[PersonFamily]和[PersonFamily]</li>
-    <li>speechtopic->如何變成好[PersonAlly]</li>
+    <li>speechtopic->如何成為稱職的[PersonAlly]</li>
     <li>speechtopic->[PersonJob]的重要性</li>
     <li>speechtopic->避免成為[PersonBadass]</li>
     <li>speechtopic->心懷[ConceptPositive]打倒[Enemy]</li>
@@ -315,10 +315,10 @@
     <li>speechtopic->如何變得[AdjectiveBadass]而不[AdjectiveBadass]</li>
     <li>speechtopic->殖民地有多麼[AdjectiveBadass]</li>
     <li>speechtopic->[AdjectiveNatural]的[TerrainFeature]</li>
-    <li>speechtopic->殖民地的[AdjectiveLarge]潛質</li>
+    <li>speechtopic->殖民地[AdjectiveLarge]的潛質</li>
     <li>speechtopic->每位居民的[PersonalCharacteristic]</li>
     <li>speechtopic->敵方可怕的[PersonalCharacteristic]</li>
-    <li>speechtopic(p=0.25)->聚首一堂</li>
+    <li>speechtopic(p=0.25)->團結一心</li>
     <li>speechtopic(p=0.25)->跨越萬難的道路</li>
     <li>speechtopic(p=0.25)->社會的重要性</li>
     <li>speechtopic(p=0.25)->生存VS生活</li>
@@ -354,16 +354,16 @@
   -->
   <Speech_RemoveRole.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef][spokeof][speechtopic]。</li>
-    <li>speechtopic->[INITIATOR_possessive]過往的職位</li>
+    <li>speechtopic->[INITIATOR_possessive]過往職位</li>
     <li>speechtopic->[INITIATOR_possessive]舊職的責任</li>
     <li>speechtopic->[INITIATOR_possessive]舊職的難處</li>
     <li>speechtopic->[INITIATOR_possessive]短處</li>
     <li>speechtopic->[INITIATOR_possessive]弱項以及如何克服它們</li>
-    <li>speechtopic->[INITIATOR_possessive]對社會的失望</li>
-    <li>speechtopic->[INITIATOR_possessive]多麼致力於[INITIATOR_possessive]信念</li>
-    <li>speechtopic->[INITIATOR_possessive]對於未來的信念</li>
-    <li>speechtopic->[INITIATOR_possessive]追求[INITIATOR_possessive]個人目標的心</li>
-    <li>speechtopic->[INITIATOR_possessive]缺乏[PersonalCharacteristic]</li>
+    <li>speechtopic->[INITIATOR_possessive]挫折與對社會的失望</li>
+    <li>speechtopic->[INITIATOR_possessive]信念以及[INITIATOR_possessive]奉獻之心</li>
+    <li>speechtopic->[INITIATOR_possessive]未來觀</li>
+    <li>speechtopic->[INITIATOR_possessive]個人目標以及[INITIATOR_possessive]追求</li>
+    <li>speechtopic->[INITIATOR_possessive][PersonalCharacteristic]有何不足</li>
     <li>speechtopic->[INITIATOR_possessive]過去</li>
     <li>speechtopic->表示謙虛</li>
     <li>speechtopic->一生的使命</li>
@@ -415,12 +415,12 @@
     <li>speechtopic->慘叫的交響曲</li>
     <li>speechtopic->滿地的內臟</li>
     <li>crazy->瘋狂尖叫</li>
-    <li>crazy->突然反複念誦</li>
+    <li>crazy->突然反覆念誦</li>
     <li>crazy->向天堂念誦</li>
     <li>crazy->向祭品的眼睛吐口水</li>
-    <li>crazy->嘎嘎咯咯</li>
+    <li>crazy->咯咯怪笑</li>
     <li>crazy->揮舞匕首</li>
-    <li>crazy->反複地喃喃自語</li>
+    <li>crazy->反覆地喃喃自語</li>
   </Speech_Sacrifice.logRulesInitiator.rulesStrings>
   
   <!-- EN: scarification speech -->
@@ -461,11 +461,11 @@
     <li>speechtopic->血的魅力</li>
     <li>speechtopic->慘叫的交響曲</li>
     <li>crazy->瘋狂尖叫</li>
-    <li>crazy->突然反複念誦</li>
+    <li>crazy->突然反覆念誦</li>
     <li>crazy->向天堂念誦</li>
-    <li>crazy->嘎嘎咯咯</li>
+    <li>crazy->咯咯怪笑</li>
     <li>crazy->揮舞匕首</li>
-    <li>crazy->反複地喃喃自語</li>
+    <li>crazy->反覆地喃喃自語</li>
   </Speech_Scarification.logRulesInitiator.rulesStrings>
   
   <!-- EN: tree connection speech -->
@@ -492,7 +492,7 @@
     <li>speechtopic->樹精</li>
     <li>speechtopic->高嵐樹的生命循環</li>
     <li>speechtopic->高嵐樹的精神意義</li>
-    <li>speechtopic->樹木精神療法</li>
+    <li>speechtopic->與樹木的心靈共感</li>
     <li>speechtopic->樹精有多麼可愛</li>
     <li>speechtopic->樹精的高貴</li>
     <li>speechtopic->樹木的年齡</li>

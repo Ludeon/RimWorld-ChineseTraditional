@@ -49,8 +49,8 @@
     <li>problems->recent difficulties</li>
   -->
   <Counsel_Success.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]開解了[RECIPIENT_nameDef]的[problems]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]幫助[RECIPIENT_nameDef]渡過了[problems]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]針對[problems]開解了[RECIPIENT_nameDef]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]幫助[RECIPIENT_nameDef]面對[problems]。</li>
     <li>r_logentry->[INITIATOR_nameDef]給予[RECIPIENT_nameDef]跨過難關的建議。</li>
     <li>problems->[RECIPIENT_possessive]問題</li>
     <li>problems->[RECIPIENT_possessive]困擾</li>
@@ -67,10 +67,10 @@
     <li>preaching_topic->[RECIPIENT_possessive] purpose of existence</li>
   -->
   <PreachHealth.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]通過[preaching_topic]的講道強化了[RECIPIENT_nameDef]的治癒效果。</li>
-    <li>preaching_topic->關於生命意義</li>
-    <li>preaching_topic->關於高尚的理念目標</li>
-    <li>preaching_topic->[RECIPIENT_possessive]存在的意義</li>
+    <li>r_logentry->[INITIATOR_nameDef]藉由關於[preaching_topic]的講道，增強了[RECIPIENT_nameDef]的健康。</li>
+    <li>preaching_topic->生命意義</li>
+    <li>preaching_topic->高尚的理念目標</li>
+    <li>preaching_topic->[RECIPIENT_possessive]存在意義</li>
   </PreachHealth.logRulesInitiator.rulesStrings>
   
   <!-- EN: reassurance -->
@@ -105,14 +105,14 @@
   <Trial_Accuse.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef]舉出一些證據。</li>
     <li>r_logentry->[INITIATOR_nameDef]喚起旁觀者的情緒。</li>
-    <li>r_logentry->[INITIATOR_nameDef]指控[RECIPIENT_nameDef][wrongdoing].</li>
+    <li>r_logentry->[INITIATOR_nameDef]指控[RECIPIENT_nameDef][wrongdoing]。</li>
     <li>wrongdoing->破壞殖民地</li>
-    <li>wrongdoing->過份懶散</li>
+    <li>wrongdoing->過分懶散</li>
     <li>wrongdoing->吃光食物</li>
     <li>wrongdoing->偷竊</li>
     <li>wrongdoing->是一個可怕的人</li>
-    <li>wrongdoing->不尊重崇高的理念disrespecting sacred ideas</li>
-    <li>wrongdoing->不尊重聖像</li>
+    <li>wrongdoing->不尊重神聖的理念</li>
+    <li>wrongdoing->對德高望重的人不敬</li>
     <li>wrongdoing->是異教徒</li>
     <li>wrongdoing->是殺人犯</li>
     <li>wrongdoing->褻瀆神明</li>

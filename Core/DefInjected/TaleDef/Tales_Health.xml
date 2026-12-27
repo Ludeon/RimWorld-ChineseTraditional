@@ -43,13 +43,13 @@
   <Downed.rulePack.rulesStrings>
     <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label]給打傷了</li>
-    <li>tale_noun->[VICTIM_nameDef]的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label][wound_name_present]</li>
+    <li>tale_noun->[VICTIM_nameDef]被[wound_name_present]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
     <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull]下手粗暴，[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull]被對方[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->放倒</li>
     <li>wound_name_past->放倒</li>
     <li>wound_name_past->打倒</li>
@@ -65,15 +65,15 @@
     <li>circumstance_phrase->憤怒而激動地</li>
     <li>circumstance_phrase->迅速俐落地</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>circumstance_phrase->用陰險的手段</li>
-    <li>circumstance_phrase->意外地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
-    <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
+    <li>circumstance_phrase->迫於無奈地</li>
+    <li>circumstance_phrase->畏畏縮縮地</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
+    <li>desc_sentence->[VICTIM_nameDef]雙眼緊閉。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </Downed.rulePack.rulesStrings>
@@ -104,14 +104,14 @@
     <li>image->[PAWN_nameFull]躺在床上，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]癱在沙發上，[circumstance_group]</li>
     <li>image->[PAWN_nameFull]睡死了過去，[circumstance_group]</li>
-    <li>circumstance_phrase->眼皮像吊了鉛塊一般的沉重</li>
+    <li>circumstance_phrase->雙眼緊閉</li>
     <li>circumstance_phrase->明顯疲勞過度</li>
     <li>circumstance_phrase->滿身大汗</li>
     <li>circumstance_phrase->累得一根手指也動不了了</li>
     <li>desc_sentence->[PAWN_nameDef]最新的工作成果就擺在一旁，全數完成。</li>
     <li>desc_sentence->一個驚豔的工作成果擺在[PAWN_nameDef]身旁。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]對[PAWN_nameDef]的努力奉獻表示感激。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]像[PAWN_nameDef]一樣倒在附近。</li>
+    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]以類似的狀態倒在附近。</li>
     <li>desc_sentence->這幅景象出現在一座新建的[Community]。</li>
   </Exhausted.rulePack.rulesStrings>
   
@@ -138,17 +138,17 @@
   <GaveBirth.rulePack.rulesStrings>
     <li>tale_noun->[MOTHER_nameDef]生下了[CHILD_nameDef]</li>
     <li>image->[MOTHER_nameFull]生下了[circumstance_group]</li>
-    <li>image->[MOTHER_nameFull]摟著[MOTHER_possessive][baby]，[circumstance_group]</li>
-    <li>image->[MOTHER_nameFull]躺在[MOTHER_possessive][baby]身邊，[circumstance_group]</li>
-    <li>image->[MOTHER_nameFull]坐在[MOTHER_possessive][baby]身邊，[circumstance_group]</li>
+    <li>image->[MOTHER_nameFull]摟著[MOTHER_possessive][baby]（[circumstance_group]）</li>
+    <li>image->[MOTHER_nameFull]躺在床上，身旁是[MOTHER_possessive][baby]（[circumstance_group]）</li>
+    <li>image->[MOTHER_nameFull]癱坐在椅子上，抱著[MOTHER_possessive][baby]（[circumstance_group]）</li>
     <li>baby->寶寶</li>
     <li>baby->寶寶</li>
     <li>baby->寶寶</li>
     <li>circumstance_phrase->渾身血跡、哭聲嘹亮的[CHILD_nameFull]</li>
-    <li>circumstance_phrase->散發著微弱光芒的[CHILD_nameFull]</li>
-    <li>circumstance_phrase->好動的[CHILD_nameFull]</li>
+    <li>circumstance_phrase->散發著微弱[Color]色光芒的[CHILD_nameFull]</li>
+    <li>circumstance_phrase->已經試著讓[CHILD_objective]自己四處移動的[CHILD_nameFull]</li>
     <li>circumstance_phrase->靜靜觀察四周的[CHILD_nameFull]</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]靜靜的睡在一旁。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]靜靜的睡在一旁。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]凝視著現場。</li>
     <li>desc_sentence->一名[PersonJob]在遠處看著這一幕。</li>
     <li>desc_sentence->這幅景象出現在一座新建的[Community]。</li>
@@ -180,7 +180,7 @@
     <li>tale_noun->[PAWN_nameDef]中暑了</li>
     <li>tale_noun->[PAWN_nameDef]熱壞身體了</li>
     <li>image->[PAWN_nameFull][circumstance_group]走在沙地上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]縮在一處蔭涼處</li>
+    <li>image->[PAWN_nameFull][circumstance_group]縮在[TerrainFeature]的陰影下</li>
     <li>image->[PAWN_nameFull][circumstance_group]尋找著水源</li>
     <li>image->[PAWN_nameFull][circumstance_group]尋找著蔭涼處</li>
     <li>image->[PAWN_nameFull][circumstance_group]爬過被高溫烤得炙熱的地面</li>
@@ -193,8 +193,8 @@
     <li>desc_sentence->隱約可見到熱辣辣的太陽無慈悲的閃耀著光芒。</li>
     <li>desc_sentence->這景象就像是在一座熱氣騰騰的沙漠。</li>
     <li>desc_sentence->這景象就像是在室內一台電暖爐旁。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭一動也不動的[Animal]圍繞在現場。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭死掉的[Animal]倒在地面上。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻一動也不動的[Animal]圍繞在現場。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻垂死的[Animal]倒在地面上。</li>
   </HeatstrokeRevealed.rulePack.rulesStrings>
   
   <!-- EN: hypothermia revealed -->
@@ -221,21 +221,21 @@
   <HypothermiaRevealed.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]出現了低溫症</li>
     <li>image->[PAWN_nameFull][circumstance_group]，穿過雪地</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，縮在溫暖處</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，尋找著溫暖的衣服</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，臥倒在火焰旁</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，縮在[TerrainFeature]旁</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，尋找著溫暖的[Apparel]</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，蹲在火堆旁</li>
     <li>image->[PAWN_nameFull][circumstance_group]，嘗試生火</li>
-    <li>circumstance_phrase->的臉色漸漸鐵青</li>
+    <li>circumstance_phrase->在[PAWN_possessive]臉色漸漸鐵青時</li>
     <li>circumstance_phrase->無法控制的顫抖著</li>
     <li>circumstance_phrase->披著冰雪</li>
     <li>circumstance_phrase->每一口呼氣都散發著白霧</li>
     <li>desc_sentence->[Quantity_adjphrase]具凍成冰棒的[Animal]屍體散佈在周圍。</li>
     <li>desc_sentence->[PAWN_nameDef]的衣服已經破爛不堪。</li>
-    <li>desc_sentence->隱約可見淡藍色的月亮冷冷的照耀的地面。</li>
+    <li>desc_sentence->隱約可見淡藍色的月亮冷冷地照耀著地面。</li>
     <li>desc_sentence->這景象就像是在一片覆蓋著冰雪的[TreeType]林中。</li>
     <li>desc_sentence->這景象就像是在冷凍庫中。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭瑟瑟發抖的[Animal]圍繞在現場。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭死掉的[Animal]倒在地面上。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻瑟瑟發抖的[Animal]圍繞在現場。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻死掉的[Animal]倒在地面上。</li>
   </HypothermiaRevealed.rulePack.rulesStrings>
   
   <!-- EN: illness revealed -->
@@ -263,24 +263,24 @@
   -->
   <IllnessRevealed.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]染上了[ILLNESS_label]</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，步履蹣跚的行走在田野上。</li>
-    <li>image->[PAWN_nameFull][circumstance_group]倒在地上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]倒在床上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]倒在病床上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]倒在椅子上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]臥倒在火焰旁</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，步履蹣跚的行走在田野上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，倒在地上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，倒在床上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，倒在病床上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，倒在椅子上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，蹲在火堆旁</li>
     <li>circumstance_phrase->不由自主的出著汗</li>
     <li>circumstance_phrase->無法控制的顫抖著</li>
     <li>circumstance_phrase->不由自主的出汗和顫抖著</li>
-    <li>circumstance_phrase->嘴唇乾裂地</li>
-    <li>circumstance_phrase->頻頻嘔吐地</li>
+    <li>circumstance_phrase->嘴唇乾裂</li>
+    <li>circumstance_phrase->頻頻嘔吐</li>
     <li>circumstance_phrase->身上長出了皮疹</li>
     <li>circumstance_phrase->被醫生照料著</li>
     <li>desc_sentence->[Quantity_adjphrase]具飛蠅環繞的[Animal]屍體散佈在周圍。</li>
-    <li>desc_sentence->周圍的景象彷彿扭曲。</li>
+    <li>desc_sentence->四周環繞著[Quantity_adjphrase]處扭曲的[Color]色[TerrainFeature]。</li>
     <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]也有類似的狀況。</li>
     <li>desc_sentence->這景象就像是在一片[TreeType]林中。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭死掉的[Animal]倒在地面上。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻死掉的[Animal]倒在地面上。</li>
   </IllnessRevealed.rulePack.rulesStrings>
   
   <!-- EN: killed -->
@@ -317,10 +317,10 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <KilledCapacity.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>image->[KILLER_nameFull]用[with_weapon_optional][cap_removal][VICTIM_nameFull]的[CAPACITY_label]</li>
-    <li>image->[KILLER_nameFull]用[with_weapon_optional][cap_removal]他們的[CAPACITY_label]，[wound_name_present][VICTIM_nameFull]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][cap_removal][VICTIM_nameFull]的[CAPACITY_label]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]，[cap_removal][VICTIM_possessive][CAPACITY_label]</li>
     <li>cap_removal->破壞了</li>
     <li>cap_removal->破壞了</li>
     <li>cap_removal->摧毀了</li>
@@ -338,12 +338,12 @@
     <li>circumstance_phrase->冷血地</li>
     <li>circumstance_phrase->迅速俐落地</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </KilledCapacity.rulePack.rulesStrings>
@@ -386,8 +386,8 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <KilledLongRange.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef]從遠處[wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]從遠處[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]從遠處[wound_name_present]</li>
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]從遠處用[WEAPON_label][wound_name_present]</li>
     <li>image->[KILLER_nameFull][with_weapon_optional]瞄準了[VICTIM_nameFull]</li>
@@ -408,15 +408,15 @@
     <li>circumstance_phrase->從遠處</li>
     <li>circumstance_phrase->從高處</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>circumstance_phrase->意外地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
+    <li>circumstance_phrase->畏畏縮縮地</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </KilledLongRange.rulePack.rulesStrings>
@@ -462,14 +462,14 @@
     <li>desc_sentence->[KILLER_nameDef] is glowing with a heroic aura.</li>
   -->
   <KilledMajorThreat.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]下手粗暴，[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull]被對方[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺害了</li>
@@ -481,22 +481,22 @@
     <li>circumstance_phrase->冷血地</li>
     <li>circumstance_phrase->迅速俐落地</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>circumstance_phrase->拚盡全力地</li>
     <li>circumstance_phrase->英勇地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
+    <li>circumstance_phrase->以驚人的力量</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[VICTIM_nameDef]和[KILLER_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[VICTIM_nameDef]聳立在[KILLER_nameDef]身上。</li>
-    <li>desc_sentence->[VICTIM_nameDef]舉大的身體應聲倒地。</li>
-    <li>desc_sentence->[VICTIM_nameDef]的眼神只剩下空洞。</li>
+    <li>desc_sentence->[VICTIM_nameDef]的屍體高高矗立在[KILLER_nameDef]面前。</li>
+    <li>desc_sentence->[VICTIM_nameDef]巨大的屍體橫臥在[TerrainFeature]上。</li>
+    <li>desc_sentence->[VICTIM_nameDef]的雙眼散發著[Color]色的光芒。</li>
     <li>desc_sentence->[KILLER_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
-    <li>desc_sentence->[KILLER_nameDef]鬆了一口氣。</li>
+    <li>desc_sentence->[KILLER_nameDef]露出[AdjectiveBadass]的神情。</li>
     <li>desc_sentence->[KILLER_nameDef]充滿了英雄氣息。</li>
   </KilledMajorThreat.rulePack.rulesStrings>
   
@@ -541,14 +541,14 @@
     <li>desc_sentence->[KILLER_nameDef] wears a feral expression.</li>
   -->
   <KilledMelee.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中[wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]在近戰中用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]下手粗暴，[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull]被對方[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺死了</li>
     <li>wound_name_past->殺害了</li>
@@ -563,17 +563,17 @@
     <li>circumstance_phrase->冷血地</li>
     <li>circumstance_phrase->迅速俐落地</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>circumstance_phrase->意外地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
+    <li>circumstance_phrase->畏畏縮縮地</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流失。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[VICTIM_nameDef]和[KILLER_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[KILLER_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
     <li>desc_sentence->[KILLER_nameDef]露出狂野的表情。</li>
@@ -611,17 +611,17 @@
     <li>image->[circumstance_group]，[KILLER_nameFull]正在紙上計算彈道</li>
     <li>image->[circumstance_group]，[KILLER_nameFull]正在測風向</li>
     <li>circumstance_phrase->當[VICTIM_nameFull]在大爆炸中粉身碎骨時</li>
-    <li>circumstance_phrase->當砲彈在空中畫出一到弧形向[VICTIM_nameFull]飛去時</li>
-    <li>circumstance_phrase->當[VICTIM_nameFull]在亂竄時</li>
+    <li>circumstance_phrase->當砲彈在空中畫出一道弧線向[VICTIM_nameFull]飛去時</li>
+    <li>circumstance_phrase->當[VICTIM_nameFull]渾然不覺地四處走動時</li>
     <li>circumstance_phrase->當[VICTIM_nameFull]死命狂奔時</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
     <li>desc_sentence->[VICTIM_nameDef]被爆炸包圍著。</li>
     <li>desc_sentence->[VICTIM_nameDef]被彈坑包圍著。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </KilledMortar.rulePack.rulesStrings>
@@ -653,9 +653,9 @@
   <ToxicityRevealed.rulePack.rulesStrings>
     <li>tale_noun->[PAWN_nameDef]的身體漸漸被毒素侵蝕</li>
     <li>tale_noun->[PAWN_nameDef]中毒了</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，步履蹣跚地走在田野上</li>
     <li>image->[PAWN_nameFull][circumstance_group]，倒在地上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，倒在床上</li>
-    <li>image->[PAWN_nameFull][circumstance_group]，倒在病床上</li>
+    <li>image->[PAWN_nameFull][circumstance_group]，躺在床上</li>
     <li>image->[PAWN_nameFull][circumstance_group]，臥倒在火焰旁</li>
     <li>image->[PAWN_nameFull][circumstance_group]，嘗試點燃火焰</li>
     <li>image->[PAWN_nameFull][circumstance_group]，無意識的脫去[PAWN_possessive]衣服</li>
@@ -667,10 +667,10 @@
     <li>circumstance_phrase->身上長出了皮疹</li>
     <li>desc_sentence->[Quantity_adjphrase]具扭曲的[Animal]屍體散佈在附近。</li>
     <li>desc_sentence->[PAWN_nameDef]的衣服已經破爛不堪。</li>
-    <li>desc_sentence->天空中籠罩著朦朧的綠色。</li>
-    <li>desc_sentence->周圍的景象彷彿扭曲。</li>
-    <li>desc_sentence->[Quantity_adjphrase]名[PersonJob]也有類似的狀況。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭死掉的[Animal]倒在地面上。</li>
+    <li>desc_sentence->天空呈現一片混濁的[Color]色。</li>
+    <li>desc_sentence->四周環繞著[Quantity_adjphrase]處扭曲的[Color]色[TerrainFeature]。</li>
+    <li>desc_sentence->這一幕發生在一片扭曲的[TreeType]林中。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻死掉的[Animal]倒在地面上。</li>
   </ToxicityRevealed.rulePack.rulesStrings>
   
   <!-- EN: wounded -->
@@ -718,15 +718,15 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <Wounded.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present]了[VICTIM_nameDef]</li>
-    <li>tale_noun->[KILLER_nameDef]造成了[VICTIM_nameDef]身上的[wound_name_present]</li>
-    <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label]給打傷了</li>
-    <li>tale_noun->[VICTIM_nameDef]的[wound_name_present]</li>
-    <li>image->[VICTIM_nameFull]被[circumstance_group][KILLER_nameFull][with_weapon_optional][wound_name_past]了</li>
-    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[KILLER_nameFull]粗暴的[with_weapon_optional][wound_name_present]了[VICTIM_nameFull]</li>
-    <li>image->[VICTIM_nameFull]被[with_weapon_optional][wound_name_past]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef]用[WEAPON_label][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[KILLER_nameDef][wound_name_present][VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef]被[WEAPON_label][wound_name_present]</li>
+    <li>tale_noun->[VICTIM_nameDef]被[wound_name_present]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][with_weapon_optional][wound_name_past]</li>
+    <li>image->[KILLER_nameFull][with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull]下手粗暴，[with_weapon_optional][wound_name_present][VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull]被對方[with_weapon_optional][wound_name_past]</li>
     <li>wound_name_past->打傷了</li>
     <li>wound_name_past->打傷了</li>
     <li>wound_name_past->打傷了</li>
@@ -744,18 +744,18 @@
     <li>circumstance_phrase->憤怒而激動地</li>
     <li>circumstance_phrase->迅速俐落地</li>
     <li>circumstance_phrase->冷酷無情地</li>
-    <li>circumstance_phrase->用陰險的手段</li>
-    <li>circumstance_phrase->意外地</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
-    <li>desc_sentence->一名[PersonJob]從遠處沉默的望著這一幕。</li>
+    <li>circumstance_phrase->迫於無奈地</li>
+    <li>circumstance_phrase->畏畏縮縮地</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->一名[PersonJob]在[side_position]沉默的望著這一幕。</li>
     <li>desc_sentence->[VICTIM_nameDef]倒在血泊中。</li>
     <li>desc_sentence->[VICTIM_nameDef]全身覆滿[Gore]。</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來相當懊悔。</li>
+    <li>desc_sentence->[VICTIM_nameDef]露出[AdjectiveAngsty]的神情。</li>
     <li>desc_sentence->[VICTIM_nameDef]痛苦的扭曲身體。</li>
     <li>desc_sentence->[VICTIM_nameDef]痛苦的縮起身體。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
     <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </Wounded.rulePack.rulesStrings>

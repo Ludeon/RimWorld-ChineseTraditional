@@ -35,7 +35,7 @@
   -->
   <BrainWiring.generalRules.rulesStrings>
     <li>subject->腦部植入物</li>
-    <li>subject_story->寫了一篇關於虐待狂邪教如何使用顱釘提升士氣的論文</li>
+    <li>subject_story->寫了一篇關於被虐狂邪教如何使用顱釘提升士氣的論文</li>
     <li>subject_story->幫突擊隊植入了止痛晶片。他們雖消滅了一批規模更大的部隊，但全都受了致命傷或死亡</li>
     <li>subject_story->安裝了樂絲晶片。儘管安裝後感到快樂，但生活卻變得毫無目標</li>
     <li>subject_gerund->製作腦部植入物</li>
@@ -75,14 +75,14 @@
     <li>subject->小型武器</li>
     <li>subject_story->被聘為偵探，過程中膝釘不止一次救了他的命</li>
     <li>subject_story->花了一個夏天從逃跑奴隸的手爪抓傷中康復</li>
-    <li>subject_story->正在安全部門工作，掃描大廳的訪客，而此時機器人正嘗試進入</li>
+    <li>subject_story->正在安全部門工作，掃描大廳的訪客，而此時改造人正試圖進入</li>
     <li>subject_gerund->製作小型仿生武器</li>
   </CompactWeaponry.generalRules.rulesStrings>
   
   <!-- EN: flesh shaping -->
   <FleshShaping.label>軀體整形</FleshShaping.label>
   <!-- EN: Craft bionics which induce the reshaping of natural flesh, usually for the purposes of aesthetic enhancement or personal pleasure. -->
-  <FleshShaping.description>製作仿造自然軀體的仿生產品。通常用於提升美感或個人樂趣。</FleshShaping.description>
+  <FleshShaping.description>製作能誘使天然肉體重塑的仿生體，通常用於美容或個人享樂。</FleshShaping.description>
   <!-- EN:
     <li>subject->aesthetic surgery</li>
     <li>subject_story->halted the population decline on the urbworld, by distributing free love enhancers and lavish drugs</li>
@@ -92,8 +92,8 @@
   -->
   <FleshShaping.generalRules.rulesStrings>
     <li>subject->美學手術</li>
-    <li>subject_story->藉由分發免費的情愛增強裝置和藥物，阻止了城市世界人口的下降</li>
-    <li>subject_story->被聘為美容診所的首席塑形師，整日製作美觀的肢體</li>
+    <li>subject_story->藉由分發免費的情愛增強裝置和藥物，阻止了都市世界人口的下降</li>
+    <li>subject_story->被聘為美容診所的首席塑形師，把[ANYPAWN_possessive]日子都花在製作美觀的肢體上</li>
     <li>subject_story->將閃耀世界的孩子們聚集在營火邊，講述把他們的美型鼻拿下來的恐怖故事</li>
     <li>subject_gerund->製作美容相關的仿生體</li>
   </FleshShaping.generalRules.rulesStrings>
@@ -111,7 +111,7 @@
   -->
   <HealingFactors.generalRules.rulesStrings>
     <li>subject->癒合仿生體</li>
-    <li>subject_story->研究帝國皇室，從血統確認是否擁有貴族血統。他們沒有，但他們的血液凝結速度令人難以置信的快</li>
+    <li>subject_story->研究帝國皇族，看他們是否真的流著藍色的血。結果並沒有，但他們的血凝固得快到不可思議</li>
     <li>subject_story->確保所有角鬥士都有癒合增強裝置和癒合相關的異種細胞，這樣他們就可以更頻繁地進行戰鬥</li>
     <li>subject_story->研究在休眠艙發現的古代屍體，並從中獲得了癒合增強裝置</li>
     <li>subject_gerund->製作癒合相關的仿生體</li>
@@ -132,7 +132,7 @@
     <li>subject->分子分析仿生體</li>
     <li>subject_story->和烹飪學校的廚師們解釋絕不能安裝美型鼻，否則美食分析裝置會失效</li>
     <li>subject_story->安裝了免疫增強裝置，能夠在隔離的殖民地自由活動</li>
-    <li>subject_story->講授關於仿生部位與分子分析植物物的硬體衝突</li>
+    <li>subject_story->講授仿生部位與分子分析植入物之間的潛在硬體衝突</li>
     <li>subject_gerund->製作分子分析相關的仿生體</li>
   </MolecularAnalysis.generalRules.rulesStrings>
   
@@ -190,7 +190,7 @@
   <SpecializedLimbs.generalRules.rulesStrings>
     <li>subject->特殊義肢</li>
     <li>subject_story->在封建世界採訪契約農民關於安裝了務農手的前後差別</li>
-    <li>subject_story->觀賞裝有手爪的角鬥士與裝了一對挖掘臂的角鬥士之間的對決</li>
+    <li>subject_story->觀賞裝有動力爪的角鬥士，與裝了一對挖掘臂的礦工之間的對決</li>
     <li>subject_story->在邊緣世界擔任外科醫生，用木手到動力爪來取代安裝者失去的手臂</li>
     <li>subject_gerund->製作特殊仿生手臂</li>
   </SpecializedLimbs.generalRules.rulesStrings>
@@ -209,7 +209,7 @@
   <VenomSynthesis.generalRules.rulesStrings>
     <li>subject->有毒仿生體</li>
     <li>subject_story->研究可以縮小並安裝在體內，小尺度的化學反應器</li>
-    <li>subject_story->研究在垃圾世界的荒地鼠並寫了一篇關於他們咬傷中獨特毒素的論文</li>
+    <li>subject_story->研究在垃圾世界的荒地鼠並寫了一篇關於牠們咬傷中獨特毒素的論文</li>
     <li>subject_story->喜歡上了銳利的刀口，僅需輕輕劃傷就能致人於死</li>
     <li>subject_gerund->製作有毒的仿生武器</li>
   </VenomSynthesis.generalRules.rulesStrings>

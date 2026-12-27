@@ -84,7 +84,7 @@
   <CommandCancelPsychicRitualConfirm>你確定要取消{0}心靈儀式嗎？</CommandCancelPsychicRitualConfirm>
 
   <!-- EN: {PAWN_labelShort} vanished -->
-  <PsychicRitualLeaveReason_Vanished>{PAWN_labelShort}被放逐</PsychicRitualLeaveReason_Vanished>
+  <PsychicRitualLeaveReason_Vanished>{PAWN_labelShort}消失了</PsychicRitualLeaveReason_Vanished>
   <!-- EN: {PAWN_labelShort} is incapacitated -->
   <PsychicRitualLeaveReason_Incapped>{PAWN_labelShort}無法行動</PsychicRitualLeaveReason_Incapped>
   <!-- EN: {PAWN_labelShort} is dead -->
@@ -106,7 +106,7 @@
   <!-- EN: the temperature near the target is not safe for {PAWN_labelShort} -->
   <PsychicRitualLeaveReason_ExtremeTemperature>目標附近的溫度對{PAWN_labelShort}不安全</PsychicRitualLeaveReason_ExtremeTemperature>
   <!-- EN: {PAWN_labelShort} cannot participate from inside {BUILDING} -->
-  <PsychicRitualLeaveReason_InsideBuilding>{PAWN_labelShort}無法從內部參與{BUILDING}</PsychicRitualLeaveReason_InsideBuilding>
+  <PsychicRitualLeaveReason_InsideBuilding>{PAWN_labelShort}待在{BUILDING}內，無法參與</PsychicRitualLeaveReason_InsideBuilding>
   <!-- EN: {PAWN_labelShort} is humanlike -->
   <PsychicRitualLeaveReason_Humanlike>{PAWN_labelShort}是人類</PsychicRitualLeaveReason_Humanlike>
   <!-- EN: {PAWN_labelShort} is not humanlike -->
@@ -130,7 +130,7 @@
   <!-- EN: {PAWN_labelShort} is not psychically sensitive -->
   <PsychicRitualLeaveReason_NoPsychicSensitivity>{PAWN_labelShort}並非心靈敏感</PsychicRitualLeaveReason_NoPsychicSensitivity>
   <!-- EN: {PAWN_labelShort} is a temporary faction member -->
-  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort}是臨時派系的成員</PsychicRitualLeaveReason_TemporaryFactionMember>
+  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort}是派系的臨時成員</PsychicRitualLeaveReason_TemporaryFactionMember>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
   <PsychicRitualLeaveReason_PawnBusyWithLord>{PAWN_labelShort}有其他職責需要處理</PsychicRitualLeaveReason_PawnBusyWithLord>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
@@ -181,7 +181,7 @@
   <!-- EN: Ideoligion offset -->
   <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>理念偏移</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>
   <!-- EN: How affected the psychic ritual is by ideoligious beliefs. -->
-  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>心靈儀式受到裡面信仰的影響。</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>心靈儀式受理念信仰影響的程度。</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>
 
   <!-- PsychicRitualDef_InvokationCircle messages -->
   <!-- EN: {0} has begun performing the {1} psychic ritual. -->
@@ -211,7 +211,7 @@
   
   <!-- Philophagy -->
   <!-- EN: {INVOKER_labelShort} will steal {1} {SKILL_label} XP from {TARGET_labelShort}. -->
-  <PhilophagyTransferReport>{INVOKER_labelShort}將會{TARGET_labelShort}從身上竊取{1}點{SKILL_label}經驗值。</PhilophagyTransferReport>
+  <PhilophagyTransferReport>{INVOKER_labelShort}將會從{TARGET_labelShort}身上竊取{1}點{SKILL_label}經驗值。</PhilophagyTransferReport>
   <!-- EN: {TARGET_labelShort} has no skills to transfer. -->
   <NoSkillsToTransfer>{TARGET_labelShort}沒有可轉移的技能。</NoSkillsToTransfer>
 </LanguageData>

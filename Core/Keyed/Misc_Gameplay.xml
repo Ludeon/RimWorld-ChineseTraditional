@@ -39,7 +39,7 @@
   <!-- EN: walk speed {0} -->
   <WalkSpeed>行走速度{0}</WalkSpeed>
   <!-- EN: fert. -->
-  <FertShort>生長速度</FertShort>
+  <FertShort>肥沃</FertShort>
   <!-- EN: dying -->
   <DyingLower>瀕死</DyingLower>
   <!-- EN: Filth on feet: -->
@@ -51,7 +51,7 @@
   <!-- EN: Nothing -->
   <Nothing>無</Nothing>
   <!-- EN: Adapted -->
-  <Adapted>免疫</Adapted>
+  <Adapted>已適應</Adapted>
   <!-- EN: fresh -->
   <FreshMissingBodyPart>新鮮</FreshMissingBodyPart>
   <!-- EN: developed immunity -->
@@ -117,7 +117,7 @@
   <!-- EN: This action will make {PAWN_nameDef} lose {PAWN_possessive} {TITLE} title. You will receive no compensation for renouncing the title.\n\nThis will have the following effects:\n\n{EFFECTS} -->
   <RenounceTitleDescription>此操作將讓{PAWN_nameDef}失去{PAWN_possessive}{TITLE}頭銜。放棄頭銜不會獲得任何補償。\n\n這將會產生以下影響:\n\n{EFFECTS}</RenounceTitleDescription>
   <!-- EN: {PAWN_pronoun} will lose these permissions -->
-  <RenounceTitleWillLoosePermits>{PAWN_possessive}將失去這些權限</RenounceTitleWillLoosePermits>
+  <RenounceTitleWillLoosePermits>{PAWN_pronoun}將失去這些權限</RenounceTitleWillLoosePermits>
   <!-- EN: {PAWN_nameDef} will lose {POINTS} unspent permit points with {FACTION_name}. -->
   <RenounceTitleWillLosePermitPoints>{PAWN_nameDef}會失去{POINTS}點{FACTION_name}的未使用的許可點數。</RenounceTitleWillLosePermitPoints>
   <!-- EN: {PAWN_pronoun} will keep all {PAWN_possessive} psylink levels and psycasts. -->
@@ -133,7 +133,7 @@
   <!-- EN: Power -->
   <PowerSwitch_Power>電力</PowerSwitch_Power>
   <!-- EN: Recreation type tolerances -->
-  <JoyTolerances>娛樂類型</JoyTolerances>
+  <JoyTolerances>娛樂類型耐受度</JoyTolerances>
   <!-- EN: Milk fullness -->
   <MilkFullness>產奶進度</MilkFullness>
   <!-- EN: Wool growth -->
@@ -423,7 +423,7 @@
   <!-- EN: {0} with {1} -->
   <ProximitySingleGoodwillChange>{0}和{1}</ProximitySingleGoodwillChange>
   <!-- EN: Too dangerous to re-enter for {0}. -->
-  <EnterCooldown>還有{0}天才能再次進入。</EnterCooldown>
+  <EnterCooldown>此地過於危險，{0}內無法再次進入。</EnterCooldown>
   <!-- EN: Caravan -->
   <Caravan>旅隊</Caravan>
   <!-- EN: there may be danger there. -->
@@ -513,7 +513,7 @@
   <!-- EN: Initiates in -->
   <InitiatesIn>開始於</InitiatesIn>
   <!-- EN: Activates in {0} -->
-  <SendSignalOnCountdownCompTime>在{0}中啟動</SendSignalOnCountdownCompTime>
+  <SendSignalOnCountdownCompTime>{0}後啟動</SendSignalOnCountdownCompTime>
   <!-- EN: Neural heat -->
   <PsychicEntropy>神經熱</PsychicEntropy>
   <!-- EN: Heat -->
@@ -537,7 +537,7 @@
   <!-- EN: Natural goodwill range -->
   <NaturalGoodwillRange>平常友好度範圍</NaturalGoodwillRange>
   <!-- EN: Natural goodwill is based on faction identities and beliefs. If current goodwill is far from natural goodwill, it will slowly shift towards natural goodwill over time.\n\nAll goodwill effects are multiplied by {0} when moving towards natural goodwill. -->
-  <NaturalGoodwillDescription>平常友好度基於派系的身份和信仰而得。如果當前友好度與平常友好度差距太大，就會隨著時間慢慢趨向平常友好度。所有趨向平常有好度的變化會乘以{0}。</NaturalGoodwillDescription>
+  <NaturalGoodwillDescription>平常友好度基於派系的身份和信仰而得。如果當前友好度與平常友好度差距太大，就會隨著時間慢慢趨向平常友好度。所有趨向平常友好度的變化會乘以{0}。</NaturalGoodwillDescription>
   <!-- EN: reducing resistance of {0_nameIndef} -->
   <JobReport_ReduceResistance>化解{0_nameIndef}的心防</JobReport_ReduceResistance>
   <!-- EN: Too large -->
@@ -772,9 +772,9 @@
   <!-- EN: Not enclosed - build fences -->
   <PenSizeDesc_Unenclosed>尚未圍住 - 請建造柵欄</PenSizeDesc_Unenclosed>
   <!-- EN: {ANIMALDEF_label} capacity -->
-  <PenCapacityDesc>{ANIMALDEF_label}</PenCapacityDesc>
+  <PenCapacityDesc>{ANIMALDEF_label}容量</PenCapacityDesc>
   <!-- EN: Example animals -->
-  <PenExampleAnimals>可容納動物</PenExampleAnimals>
+  <PenExampleAnimals>範例動物</PenExampleAnimals>
   <!-- EN: No exterior access - Animals cannot be moved in or out. -->
   <NoExteriorAccess>沒有對外出入口 - 動物們無法進出。</NoExteriorAccess>
   
@@ -865,7 +865,7 @@
   <!-- EN: Minimum range -->
   <MinimumRange>最小距離</MinimumRange>
   <!-- EN: Can fire in -->
-  <CanFireIn>開火時機</CanFireIn>
+  <CanFireIn>可開火倒數</CanFireIn>
   <!-- EN: Cannot fire -->
   <CannotFire>無法開火</CannotFire>
   <!-- EN: roofed -->
@@ -969,7 +969,7 @@
   <!-- EN: Darkness -->
   <Darkness>黑暗</Darkness>
   <!-- EN: Target lying down -->
-  <TargetProne>目標動作</TargetProne>
+  <TargetProne>目標倒臥</TargetProne>
   <!-- EN: Target size -->
   <TargetSize>目標大小</TargetSize>
   <!-- EN: Weather -->
@@ -1051,7 +1051,7 @@
   <!-- EN: Carrying -->
   <Carrying>攜帶</Carrying>
   <!-- EN: Affected by: -->
-  <AffectedBy>影響：</AffectedBy>
+  <AffectedBy>受以下影響：</AffectedBy>
   <!-- EN: Queued -->
   <Queued>等候處理中</Queued>
   <!-- EN: State -->
@@ -1083,7 +1083,7 @@
   <!-- EN: Not connected to power. -->
   <PowerNotConnected>未連結電源。</PowerNotConnected>
   <!-- EN: Grid excess: {0} W ({1} Wd stored) -->
-  <PowerConnectedRateStored>電網發電量: {0}W(儲電量: {1}Wd)</PowerConnectedRateStored>
+  <PowerConnectedRateStored>電網剩餘電力: {0}W(儲電量: {1}Wd)</PowerConnectedRateStored>
   <!-- EN: Power needed -->
   <PowerNeeded>電力需求</PowerNeeded>
   <!-- EN: Power output -->
@@ -1285,7 +1285,7 @@
   <!-- EN: Lock the rotation of the camera so the north pole is always up. -->
   <LockNorthUpToggleButton>鎖定攝影機使北方永遠朝上。</LockNorthUpToggleButton>
   <!-- EN: Toggle day/night lighting on the planet view. -->
-  <UsePlanetDayNightSystemToggleButton>日夜光照系統</UsePlanetDayNightSystemToggleButton>
+  <UsePlanetDayNightSystemToggleButton>切換星球畫面的日夜光照。</UsePlanetDayNightSystemToggleButton>
   <!-- EN: Toggle displaying expanding icons for settlements belonging to other factions. -->
   <ShowBasesExpandingIconsToggleButton>顯示其他派系的據點圖示。</ShowBasesExpandingIconsToggleButton>
   <!-- EN: Toggle displaying expanding icons for important locations, such as your colony, quest locations, and active maps. -->
@@ -1313,7 +1313,7 @@
   <!-- EN: time left -->
   <TimeLeft>剩餘時間</TimeLeft>
   <!-- EN: impact date -->
-  <ImpactDate>影響發生日</ImpactDate>
+  <ImpactDate>撞擊日期</ImpactDate>
   <!-- EN: Source unknown. -->
   <SourceUnknown>來源未知</SourceUnknown>
   <!-- EN: Click to jump to the source. -->
@@ -1387,7 +1387,7 @@
   <!-- EN: requires -->
   <ShipReportMissingPartRequires>需要</ShipReportMissingPartRequires>
   <!-- EN: No full cryptosleep caskets -->
-  <ShipReportNoFullPods>真空休眠艙沒有裝滿</ShipReportNoFullPods>
+  <ShipReportNoFullPods>沒有已載人的休眠艙</ShipReportNoFullPods>
   <!-- EN: Hibernating component -->
   <ShipReportHibernating>待機中的部件</ShipReportHibernating>
   <!-- EN: Component not yet ready -->
@@ -1469,7 +1469,7 @@
   <!-- EN: You've launched the ship! -->
   <GameOverShipLaunchedIntro>你發射了逃生船！</GameOverShipLaunchedIntro>
   <!-- EN: Your machine persona will now try to guide the ship to a safe place. It might find a prosperous planet in this system. Or, it may undertake a centuries-long journey to another star. It might even decide to hide under ice on an asteroid for a few thousand years, waiting for someone to build a new glitterworld here.\n\nYou'll find out when you wake up. -->
-  <GameOverShipLaunchedEnding>現在，AI將會將這艘船導向某個安全的地方。也許它會將你帶到這個星系裡一個更好的星球上。也許它會花一個世紀來旅行到另一個星系去。它甚至會在一個流動的冰層下隱藏數千年，等待某人在此打造一個新的閃耀世界。\n\n一切只有在你醒來後才會知道。</GameOverShipLaunchedEnding>
+  <GameOverShipLaunchedEnding>現在，你的機械人格將嘗試把星艦導向安全的地方。它也許會在本星系找到一顆繁榮的行星，也可能踏上長達數百年的旅程前往另一個星系。它甚至可能決定在某顆小行星的冰層下躲藏數千年，等待有人在這裡建立新的閃耀世界。\n\n等你醒來就會知道了。</GameOverShipLaunchedEnding>
   <!-- EN: These colonists escaped:\n\n{0} -->
   <GameOverColonistsEscaped>以下殖民者離開了:\n\n{0}</GameOverColonistsEscaped>
   <!-- EN: These colonists were left behind:\n\n{0} -->
@@ -1491,7 +1491,7 @@
   <!-- EN: cannot reach any destination -->
   <NoWandererDestination>無法接觸任何目的地</NoWandererDestination>
   <!-- EN: must wait {0}h -->
-  <GameOverCreateNewWanderersWait>創作新的流浪者(必須等待{0}小時)</GameOverCreateNewWanderersWait>
+  <GameOverCreateNewWanderersWait>必須等待{0}小時</GameOverCreateNewWanderersWait>
 
   <!-- Generic lifespan -->
   <!-- EN: Expires in: -->
@@ -1521,13 +1521,13 @@
   <!-- EN: Usable now. -->
   <MarriageSpotUsable>現可使用。</MarriageSpotUsable>
   <!-- EN: Not usable: {0}. -->
-  <MarriageSpotNotUsable>以下設施無法運作：{0}。</MarriageSpotNotUsable>
+  <MarriageSpotNotUsable>無法使用：{0}。</MarriageSpotNotUsable>
   <!-- EN: blocked -->
   <MarriageSpotNotStandable>受到阻擋</MarriageSpotNotStandable>
   <!-- EN: too dangerous for {1_labelShort} -->
-  <MarriageSpotDangerous>不安全的{1_labelShort}</MarriageSpotDangerous>
+  <MarriageSpotDangerous>對{1_labelShort}而言過於危險</MarriageSpotDangerous>
   <!-- EN: forbidden for {1_labelShort} -->
-  <MarriageSpotForbidden>{1_labelShort}已禁止互動</MarriageSpotForbidden>
+  <MarriageSpotForbidden>對{1_labelShort}禁用</MarriageSpotForbidden>
   <!-- EN: reserved -->
   <MarriageSpotReserved>預留</MarriageSpotReserved>
   <!-- EN: unreachable for {1_labelShort} -->
@@ -1677,11 +1677,11 @@
 
   <!-- Rewards -->
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive in a transport pod {0_relationInfoInParentheses} -->
-  <Reward_Pawn_DropPod>一位名叫{0_nameDef}，{0_age}歲的{0_titleIndef}，將乘坐運輸艙抵達{0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+  <Reward_Pawn_DropPod>一位名叫{0_nameDef}，{0_age}歲的{0_title}，將乘坐運輸艙抵達{0_relationInfoInParentheses}</Reward_Pawn_DropPod>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive and join you {0_relationInfoInParentheses} -->
-  <Reward_Pawn_WalkIn>一位名叫{0_nameDef}，{0_age}歲的{0_titleIndef}，將抵達並加入{0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
+  <Reward_Pawn_WalkIn>一位名叫{0_nameDef}，{0_age}歲的{0_title}，將抵達並加入{0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will join you {0_relationInfoInParentheses} -->
-  <Reward_Pawn_Caravan>一位名叫{0_nameDef}，{0_age}歲的{0_titleIndef}，將加入{0_relationInfoInParentheses}</Reward_Pawn_Caravan>
+  <Reward_Pawn_Caravan>一位名叫{0_nameDef}，{0_age}歲的{0_title}，將加入{0_relationInfoInParentheses}</Reward_Pawn_Caravan>
   <!-- EN: transport pods with the following resources will arrive (total value {1}):\n\n{0} -->
   <Reward_Items>運輸艙會把以下資源送達(總價值{1})：\n\n{0}</Reward_Items>
   <!-- EN: you will receive (total value {1}):\n\n{0} -->
@@ -1691,7 +1691,7 @@
   <!-- EN: you will be taken to the stars -->
   <Reward_PassageOffworld>你將進入星空</Reward_PassageOffworld>
   <!-- EN: Passage offworld -->
-  <Reward_PassageOffworld_Label>穿越世界</Reward_PassageOffworld_Label>
+  <Reward_PassageOffworld_Label>進入星空的機會</Reward_PassageOffworld_Label>
   <!-- EN: you can loot everything from the camp -->
   <Reward_CampLoot>你可以從營地裡掠奪一切</Reward_CampLoot>
   <!-- EN: Camp loot -->
@@ -1859,7 +1859,7 @@
   <!-- EN: No reachable appropriate place to speak. -->
   <AbilitySpeechDisabledNoSpot>沒有合適的位置來交談。</AbilitySpeechDisabledNoSpot>
   <!-- EN: {0_labelShort} is incapable of {1}. -->
-  <AbilityDisabledNoCapacity>{0_labelShort}的{1}不足。</AbilityDisabledNoCapacity>
+  <AbilityDisabledNoCapacity>{0_labelShort}無法{1}。</AbilityDisabledNoCapacity>
   <!-- EN: Everyone participating in the ritual gains {0} mood for {1} days. -->
   <RitualOutcomeExtraDesc_Mood>每個儀式的參與者都會獲得持續{1}天的{0}點心情。</RitualOutcomeExtraDesc_Mood>
   <!-- EN: This ritual has no quality offsets, so the best outcome is always expected -->
@@ -1891,7 +1891,7 @@
   <!-- EN: {PAWN_labelShort}'s expectations -->
   <RitualPredictedOutcomeDescPawnExpectations>{PAWN_labelShort}的期望</RitualPredictedOutcomeDescPawnExpectations>
   <!-- EN: Loved one present -->
-  <RitualOutcomeLovedOnePresentLabel>親友獻禮</RitualOutcomeLovedOnePresentLabel>
+  <RitualOutcomeLovedOnePresentLabel>愛人在場</RitualOutcomeLovedOnePresentLabel>
   <!-- EN: Any person that {PAWN_labelShort} considers their friend or more. -->
   <RitualOutcomeLovedOnePresentTip>任何{PAWN_labelShort}認為是朋友或更親密的人。</RitualOutcomeLovedOnePresentTip>
 
@@ -1973,7 +1973,7 @@
 
   <!-- Shields -->
   <!-- EN: A personal shield that will attempt to stop incoming projectiles or shrapnel. It prevents the wearer from firing out, and shuts down instantly if hit by an EMP. -->
-  <ShieldPersonalTip>可以阻截射來的槍彈或利器。它能在槍林彈雨間保護穿戴者，及防止因 EMP 攻擊而即時倒地。</ShieldPersonalTip>
+  <ShieldPersonalTip>一種會嘗試擋下來襲彈射物或破片的個人護盾。它會使穿戴者無法向外射擊，且一旦被 EMP 擊中就會立即失效。</ShieldPersonalTip>
 
   <!-- EN: {PAWN_nameDef} is so loyal to {PAWN_possessive} home that {PAWN_pronoun} will refuse to be recruited if taken prisoner. -->
   <UnrecruitableDesc>{PAWN_nameDef}對{PAWN_possessive}家鄉十分忠誠，因此即使{PAWN_pronoun}被俘虜，也會拒絕任何招募。</UnrecruitableDesc>
@@ -2011,7 +2011,7 @@
   <!-- EN: Was driven into a mental break after reading {0}. -->
   <BookMentalBreakMessage>閱讀{0}後陷入精神崩潰。</BookMentalBreakMessage>
   <!-- EN: {0} done (complete in {1} hours) -->
-  <BookReadProgress>{0}完成(花費{1}小時)</BookReadProgress>
+  <BookReadProgress>已讀{0}(還需{1}小時)</BookReadProgress>
   
   <!-- EN: learning speed -->
   <BookLearningModifier>學習速度</BookLearningModifier>
@@ -2031,7 +2031,7 @@
   <BookMaxLevel>最高{0}級</BookMaxLevel>
   
   <!-- EN: Reading {0}: {1} done (complete in {2} hours) -->
-  <ReadingReportHeader>閱讀{0}︰{1}完成(花費{2}小時)</ReadingReportHeader>
+  <ReadingReportHeader>閱讀{0}︰已完成{1}(還需{2}小時)</ReadingReportHeader>
   
   <!-- EN: Assign reading -->
   <ReadingDialogTitle>指派閱讀</ReadingDialogTitle>
@@ -2177,7 +2177,7 @@
   <!-- EN: Blocked by roof -->
   <CannotUseScannerRoofed>受到屋頂阻擋</CannotUseScannerRoofed>
   <!-- EN: Biome does not contain drillable resources -->
-  <CannotUseScannerNoBedrock>無法在此生態系運作</CannotUseScannerNoBedrock>
+  <CannotUseScannerNoBedrock>此生態系沒有可鑽探的資源</CannotUseScannerNoBedrock>
   
   <!-- Quests -->
   <!-- EN: Cannot accept this quest {GERUND} {LAYER}. -->

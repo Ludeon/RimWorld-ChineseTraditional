@@ -233,7 +233,7 @@
   <!-- EN: Upload already in progress. -->
   <UploadAlreadyInProgress>正在上傳。</UploadAlreadyInProgress>
   <!-- EN: Workshop submission failed.\n\nReason: {0} -->
-  <WorkshopSubmissionFailed>工作坊提交失敗\n\原因：{0}</WorkshopSubmissionFailed>
+  <WorkshopSubmissionFailed>工作坊提交失敗。\n\n原因：{0}</WorkshopSubmissionFailed>
   <!-- EN: Successfully uploaded {0}. -->
   <WorkshopUploadSucceeded>成功上載{0}</WorkshopUploadSucceeded>
   <!-- EN: Downloading -->
@@ -281,7 +281,7 @@
   <!-- EN: Mod needs properly formatted supported version information in About.xml. Like this: <supportedVersions><li>{0}</li></supportedVersions> - <targetVersion> is deprecated. Check log for further information. -->
   <MessageModNeedsWellFormattedTargetVersion>模組必須在About.xml中指定格式正確的版本號，例如：{0}。</MessageModNeedsWellFormattedTargetVersion>
   <!-- EN: Mod needs a unique, properly formatted packageId in About.xml. It must must meet following requirements:\n\n  - Alphanumeric characters and dot only.\n  - No spaces.\n  - At least one dot.\n  - No repeated dots in a row, or starting or ending with a dot.\n  - 60 characters or less.\n  - Cannot contain word "Ludeon".\n\nFor example:\n<packageId>AuthorName.ModName</packageId>\n<packageId>AuthorName.ModName.Specific</packageId> -->
-  <MessageModNeedsWellFormattedPackageId>模組需要有一個格式適當且唯一的[packageId]寫入到[About.xml]文件中。[packageId]必須滿足這些要求：\n\n - 僅限字母、數字和半角句號「.」。\n - 不包含空格。\n - 至少有一個點。\n - 沒有連續的點，且不以點為開頭或結尾。\n - 最多60個字節。\n - 不允許包含單詞「Ludeon」。\n\n例如：\nAuthorName.ModName\nAuthorName.ModName.Specific</MessageModNeedsWellFormattedPackageId>
+  <MessageModNeedsWellFormattedPackageId>模組需要在 About.xml 中設定唯一且格式正確的 packageId。它必須滿足這些要求：\n\n  - 僅限字母、數字和半形句點「.」。\n  - 不包含空格。\n  - 至少有一個點。\n  - 沒有連續的點，且不以點為開頭或結尾。\n  - 最多60個字元。\n  - 不允許包含單字「Ludeon」。\n\n例如：\n&lt;packageId&gt;AuthorName.ModName&lt;/packageId&gt;\n&lt;packageId&gt;AuthorName.ModName.Specific&lt;/packageId&gt;</MessageModNeedsWellFormattedPackageId>
   <!-- EN: This mod has issues in LoadFolders.xml, that you need to resolve before uploading: -->
   <ModHadLoadFolderIssues>這個模組在LoadFolders.xml中有問題。在上傳之前需要解決的問題:</ModHadLoadFolderIssues>
   <!-- EN: Folder {0} specified for version {1} doesn't exist. -->
@@ -377,7 +377,7 @@
   <!-- EN: Please choose commitment mode or reload anytime mode. -->
   <MustChoosePermadeath>請選擇無悔模式或自由讀檔模式。</MustChoosePermadeath>
   <!-- EN: You can save and load the game at any time.\n\nThis is a good choice if you're still learning the game, if it fits your personal playstyle, if you're using mods that may break your game, or if you intend to self-enforce commitment mode. -->
-  <ReloadAnytimeModeInfo>你可以隨時讀檔或存檔。\n\n這適合還在摸索玩法的玩家，或正尋找符合你的遊戲難度，或你正使用可能導致遊戲崩潰的Mod，又或者你打算靠自我約束實現無悔模式。</ReloadAnytimeModeInfo>
+  <ReloadAnytimeModeInfo>你可以隨時讀檔或存檔。\n\n如果你還在摸索玩法、這種方式適合你的個人遊玩風格、你正在使用可能導致遊戲崩潰的Mod，又或者你打算靠自我約束實現無悔模式，這會是不錯的選擇。</ReloadAnytimeModeInfo>
   <!-- EN: You can only save when quitting the game.\n\nSince RimWorld is a story generator, even losing all but one person is not the end of the game - it's part of the story. The game is designed to allow recovery after losses.\n\nPlaying out these terrible situations makes a story with both tragedy and triumph. It's the way RimWorld was designed to be played.\n\nThere's a reason Luke Skywalker didn't quit and reload when his family got killed - loss and recovery is dramatic. -->
   <PermadeathModeInfo>你只能在離開遊戲時存檔。\n\n因為RimWorld是一個故事產生器，即便失去一切只剩最後一人也不到遊戲的結局。本遊戲的設計著重在失去之後浴火重生。\n\n擺脫悲慘的窘境，寫下悲喜交雜的故事，這就是RimWorld被設計帶來的遊玩體驗。\n\n當路克．天行者的父母被殺害時，他沒有讀檔是有原因的 - 得與失是戲劇性的！</PermadeathModeInfo>
   <!-- EN: Storyteller and playstyle can be changed any time. -->
@@ -546,7 +546,7 @@
   <!-- EN: Wealth-independent progress mode -->
   <Difficulty_FixedWealthMode_Label>固定財富模式</Difficulty_FixedWealthMode_Label>
   <!-- EN: Play in a wealth-independent progress mode.\n\nIn normal mode, the storyteller scales threats according to colonist count, player wealth, and a variety of other factors. Wealth-independent mode removes the wealth factor and replaces it with a fixed progress curve based on time. The time is counted from the founding of each colony.\n\nThis is only recommended for those looking for a strict skill challenge. In wealth-independent mode, it may be nearly impossible to recover from serious losses unless you found a new settlement. It's also possible to get too far ahead of the curve and find the game too easy. -->
-  <Difficulty_FixedWealthMode_Info>在固定財富模式下進行遊戲。\n\n普通模式中，故事敘述者會根據殖民者、人口、財富值和其他因素來衡量威脅的強度。固定財富模式下移除了財富因素，並用基於時間的固定進度曲線來代替它。這個時間曲線從殖民地建立開始計算。\n\n這個方案只推薦給那些尋求嚴格技能挑戰的玩家。在固定財富模式下，除非你找到新的解決方案，否則幾乎不可能從嚴重損失中恢復。當然也可能因為超前發展而使遊戲變得過分簡單。</Difficulty_FixedWealthMode_Info>
+  <Difficulty_FixedWealthMode_Info>在固定財富模式下進行遊戲。\n\n普通模式中，故事敘述者會根據殖民者、人口、財富值和其他因素來衡量威脅的強度。固定財富模式下移除了財富因素，並用基於時間的固定進度曲線來代替它。這個時間曲線從殖民地建立開始計算。\n\n這個方案只推薦給那些尋求嚴格技能挑戰的玩家。在固定財富模式下，除非你建立新的據點，否則幾乎不可能從嚴重損失中恢復。當然也可能因為超前發展而使遊戲變得過分簡單。</Difficulty_FixedWealthMode_Info>
   <!-- EN: Years until maximum threat -->
   <Difficulty_FixedWealthTimeFactor_Label>最大威脅年限</Difficulty_FixedWealthTimeFactor_Label>
   <!-- EN: The number of game years until the wealth-independent mode reaches its maximum threat level.\n\nNote that the storyteller will still scale threats according to colonist count and a variety of other factors. -->
@@ -557,7 +557,7 @@
   <!-- EN: Low pop conversion boost -->
   <Difficulty_LowPopConversionBoost_Label>低人口皈依補正</Difficulty_LowPopConversionBoost_Label>
   <!-- EN: With a single colonist of the player's starting ideoligion, conversion chance to their ideoligion is multiplied by this amount. Conversion attempts against them have their impact divided by that amount.\n\nWith two colonists of the player's starting ideoligion, the effect is halved.\n\nWith three or more colonists of the player's starting ideoligion, this has no effect. -->
-  <Difficulty_LowPopConversionBoost_Info>當玩家的起始理念追隨者只有一人時，轉化其他人到此理念的機率會乘上此數值。\n\n當玩家的起始理念追隨者有兩個人時，此補正效果減半。\n\n當玩家的起始理念追隨者至少三個人時，此補正無效。</Difficulty_LowPopConversionBoost_Info>
+  <Difficulty_LowPopConversionBoost_Info>當玩家的起始理念追隨者只有一人時，轉化其他人到此理念的機率會乘上此數值，而針對該追隨者的轉化嘗試，其效果會除以此數值。\n\n當玩家的起始理念追隨者有兩個人時，此補正效果減半。\n\n當玩家的起始理念追隨者至少三個人時，此補正無效。</Difficulty_LowPopConversionBoost_Info>
 
   <!-- Site select -->
   <!-- EN: Select starting site -->
@@ -595,7 +595,7 @@
   <!-- EN: Features -->
   <TileMutators>特色</TileMutators>
   <!-- EN: Fertility -->
-  <Fertility>濕度</Fertility>
+  <Fertility>肥沃度</Fertility>
   <!-- EN: fertility -->
   <FertilityLower>肥沃度</FertilityLower>
   <!-- EN: Average temperature -->
@@ -661,7 +661,7 @@
   <!-- EN: Abilities -->
   <Abilities>能力</Abilities>
   <!-- EN: Caused by -->
-  <IncapableOfTooltipHediff>原因：{0}</IncapableOfTooltipHediff>
+  <IncapableOfTooltipHediff>由於</IncapableOfTooltipHediff>
   <!-- EN: Disabled work types: -->
   <IncapableOfTooltipWorkTypes>禁用的工作類型：</IncapableOfTooltipWorkTypes>
   <!-- EN: Caused by backstory -->

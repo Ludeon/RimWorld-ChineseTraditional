@@ -67,17 +67,17 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>lodgersArriveLetterLabel->[lodgersLabelSingularOrPlural]抵達</li>
-    <li>lodgersArriveLetterText->[lodgersSingularOrPluralDef][hasHave]抵達。[lodgersPronoun]將會和你共處[questDurationTicks_duration]來重整旗鼓。</li>
+    <li>lodgersArriveLetterText->[lodgersSingularOrPluralDef][hasHave]抵達。[lodgersPronoun]將與你同住[questDurationTicks_duration]，讓[lodgersPronoun]得以休息並重整旗鼓。</li>
     <li>hasHave(lodgerCount==1)->已經</li>
     <li>hasHave(lodgerCount>=2)->已經</li>
-    <li>appalledButNoAction->{PAWNSALIVECOUNT_multiple ? 其他人似乎 : 最後的[lodgersLabel]}對此感到震驚，但是並不會對你採取行動。</li>
+    <li>appalledButNoAction->{PAWNSALIVECOUNT_multiple ? 其他人似乎 : 最後的[lodgersLabel]}對此感到震驚，但{PAWNSALIVECOUNT_multiple ? 他們 : 對方}不會對你採取行動。</li>
     <li>othersWillNotAccept->{PAWNSALIVECOUNT_multiple ? 其他人 : 最後的[lodgersLabel]}不樂意接受</li>
-    <li>turnedViolent->[othersWillNotAccept]，並且對你十分生氣。</li>
-    <li>decidedToLeave->[othersWillNotAccept]，並且決定離開。</li>
+    <li>turnedViolent->[othersWillNotAccept]，並且{PAWNSALIVECOUNT_multiple ? 全都 : 已經}翻臉對你動武。</li>
+    <li>decidedToLeave->[othersWillNotAccept]，並且{PAWNSALIVECOUNT_multiple ? 全都 : 已經}決定離開。</li>
     <li>whoAskedToStay->請求與你共處的</li>
     <li>oneOfThe->其中一個無路可走而請求與你共處的[faction_pawnsPlural]</li>
     <li>questOver->任務 '[resolvedQuestName]' 已經結束。</li>
-    <li>letterIntroDeath->{SUBJECT_definite}，[oneOfThe]已經死亡。</li>
+    <li>letterIntroDeath->{SUBJECT_definite}，[oneOfThe]，已經死亡。</li>
     <li>lodgerDiedMemoryThoughtLetterLabel->[lodgersLabel]死亡：憤怒</li>
     <li>lodgerDiedMemoryThoughtLetterText->[letterIntroDeath]\n\n[appalledButNoAction]</li>
     <li>lodgerDiedAttackPlayerLetterLabel->[lodgersLabel]死亡：復仇</li>
@@ -86,20 +86,20 @@
     <li>lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave]</li>
     <li>lodgersAllDiedLetterLabel->任務失敗</li>
     <li>lodgersAllDiedLetterText->{SUBJECT_definite}，[lastOrNot]無路可走而[whoAskedToStay][faction_pawnSingular]，已經死亡。\n\n[questOver]</li>
-    <li>letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe].</li>
-    <li>lodgerArrestedMemoryThoughtLetterLabel->[lodgersLabel]逮捕：憤怒</li>
+    <li>letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe]。</li>
+    <li>lodgerArrestedMemoryThoughtLetterLabel->[lodgersLabel]被逮捕：憤怒</li>
     <li>lodgerArrestedMemoryThoughtLetterText->[letterIntroArrested]\n\n[appalledButNoAction]</li>
-    <li>lodgerArrestedAttackPlayerLetterLabel->[lodgersLabel]逮捕：復仇</li>
+    <li>lodgerArrestedAttackPlayerLetterLabel->[lodgersLabel]被逮捕：復仇</li>
     <li>lodgerArrestedAttackPlayerLetterText->[letterIntroArrested]\n\n[turnedViolent]</li>
-    <li>lodgerArrestedLeaveMapLetterLabel->[lodgersLabel]逮捕：離開</li>
+    <li>lodgerArrestedLeaveMapLetterLabel->[lodgersLabel]被逮捕：離開</li>
     <li>lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave]</li>
     <li>lodgersAllArrestedLetterLabel->任務失敗</li>
-    <li>letterIntroLeftBehind->{SUBJECT_definite}，[oneOfThe]被落下了</li>
-    <li>lodgerLeftBehindMemoryThoughtLetterLabel->[lodgersLabel]被落下了：憤怒</li>
+    <li>letterIntroLeftBehind->{SUBJECT_definite}，[oneOfThe]，被留在原地了。</li>
+    <li>lodgerLeftBehindMemoryThoughtLetterLabel->[lodgersLabel]被留在原地：憤怒</li>
     <li>lodgerLeftBehindMemoryThoughtLetterText->[letterIntroLeftBehind]\n\n[appalledButNoAction]</li>
-    <li>lodgerLeftBehindLeaveMapLetterLabel->[lodgersLabel]被落下了：離開</li>
+    <li>lodgerLeftBehindLeaveMapLetterLabel->[lodgersLabel]被留在原地：離開</li>
     <li>lodgerLeftBehindLeaveMapLetterText->[letterIntroLeftBehind]\n\n[decidedToLeave]</li>
-    <li>lodgersAllArrestedLetterText->你逮捕了{SUBJECT_definite},[lastOrNot]無路可走而[whoAskedToStay][faction_pawnSingular].\n\n[questOver]</li>
+    <li>lodgersAllArrestedLetterText->你逮捕了{SUBJECT_definite}，[lastOrNot]無路可走而[whoAskedToStay][faction_pawnSingular]。\n\n[questOver]</li>
     <li>letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，被強行執行了手術。</li>
     <li>lodgerViolatedMemoryThoughtLetterLabel->[lodgersLabel]被侵犯：憤怒</li>
     <li>lodgerViolatedMemoryThoughtLetterText->[letterIntroViolated]\n\n[appalledButNoAction]</li>
@@ -107,7 +107,7 @@
     <li>lodgerViolatedAttackPlayerLetterText->[letterIntroViolated]\n\n[turnedViolent]</li>
     <li>lodgerViolatedLeaveMapLetterLabel->[lodgersLabel]被侵犯：離開</li>
     <li>lodgerViolatedLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave]</li>
-    <li>letterIntroPsychicRitualTarget->{SUBJECT_definite}， [oneOfThe]，被指定為儀式的目標。</li>
+    <li>letterIntroPsychicRitualTarget->{SUBJECT_definite}，[oneOfThe]，被指定為心靈儀式的目標。</li>
     <li>lodgerPsychicRitualTargetMemoryThoughtLetterLabel->[lodgersLabel]被侵犯：憤怒</li>
     <li>lodgerPsychicRitualTargetMemoryThoughtLetterText->[letterIntroPsychicRitualTarget]\n\n[appalledButNoAction]</li>
     <li>lodgerPsychicRitualTargetAttackPlayerLetterLabel->[lodgersLabel]被侵犯：復仇</li>
@@ -179,22 +179,22 @@
     <li>lodgersPossessive(lodgerCount>=2)->他們的</li>
     <li>lodgersSingularOrPluralDef(lodgerCount==1)->[asker_nameDef]</li>
     <li>lodgersSingularOrPluralDef(lodgerCount>=2)->[lodgersLabelPlural]</li>
-    <li>questDescription->[approachInfo][claimInfo][asker_nameDef]請求你讓[lodgersPronoun]在[map_definite]待上[questDurationTicks_duration]來重整旗鼓。 \n\n作為回報，[lodgersPronoun][offer]在此期間內免費為你工作和戰鬥。\n\n[joinInfo][lodgersPronoun]也可能會在事後感謝你對[lodgersObjective]的幫助 — 但你不會知曉[lodgersPronoun]實際如何打算。\n\n[travelerInfo]不屬於任何派系。如果你想，也可以選擇殺掉他們、俘虜、當奴隸販賣甚至摘除[lodgersObjective]的器官，而不會有外交關係後果。</li>
+    <li>questDescription->[approachInfo][claimInfo][asker_nameDef]請求你讓[lodgersPronoun]在[map_definite]待上[questDurationTicks_duration]來重整旗鼓。\n\n作為回報，[lodgersPronoun][offer]在此期間內免費為你工作和戰鬥。\n\n[joinInfo][lodgersPronoun]也可能會在事後感謝你對[lodgersObjective]的幫助 — 但你無從得知[lodgersPossessive]真正的意圖。\n\n[travelerInfo]不屬於任何派系。如果你想，也可以選擇將[lodgersObjective]殺死、逮捕、賣掉或摘除器官，而不會有外交後果。</li>
     <li>approachInfo(lodgerCount==1)->名叫[asker_nameDef]的絕望的[faction_pawnSingular]正在靠近。</li>
-    <li>approachInfo(lodgerCount==2)->[asker_nameDef]和其他絕望的[faction_pawnSingular]正在靠近。</li>
+    <li>approachInfo(lodgerCount==2)->[asker_nameDef]和另一名絕望的[faction_pawnSingular]正在靠近。</li>
     <li>approachInfo(lodgerCount==2,childCount==1,priority=1)->[asker_nameDef]正在帶著小孩靠近。</li>
     <li>approachInfo(lodgerCount>=3)->[lodgerCount]名絕望的[faction_pawnsPlural]正在靠近，他們的領導者是[asker_nameDef]。</li>
-    <li>approachInfo(lodgerCount>=3,childCount==1,priority=1)->[lodgerCount]名絕望的[faction_pawnsPlural]正在帶著一名小孩靠近。他們的領導者是[asker_nameDef]。</li>
-    <li>approachInfo(lodgerCount>=3,childCount>=2,priority=1)->[lodgerCount]名絕望的[faction_pawnsPlural]正在帶著小孩靠近。他們的領導者是[asker_nameDef]。</li>
-    <li>approachInfo(lodgerCount>=3,allButOneChildren==true,priority=2)->一群[lodgerCount]人的絕望[faction_pawnsPlural]正在靠近，有[asker_nameDef]和[lodgersCountMinusOne]名小孩。</li>
-    <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱[asker_possessive]在最近一次襲擊中失去了家園。</li>
+    <li>approachInfo(lodgerCount>=3,childCount==1,priority=1)->包括一名小孩在內的[lodgerCount]名絕望的[faction_pawnsPlural]正在靠近。他們的領導者是[asker_nameDef]。</li>
+    <li>approachInfo(lodgerCount>=3,childCount>=2,priority=1)->包括幾名小孩在內的[lodgerCount]名絕望的[faction_pawnsPlural]正在靠近。他們的領導者是[asker_nameDef]。</li>
+    <li>approachInfo(lodgerCount>=3,allButOneChildren==true,priority=2)->一群[lodgerCount]人的絕望[faction_pawnsPlural]正在靠近，由[asker_nameDef]和[asker_pronoun]收留在[asker_possessive]羽翼下的[lodgersCountMinusOne]名小孩組成。</li>
+    <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱在最近一次襲擊中失去了[asker_possessive]家園。</li>
     <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱自己孤零零地從一個冷凍休眠艙中醒來。</li>
     <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱被[asker_possessive]前情人從家中趕了出來。</li>
-    <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱因為和社區領導爭吵被驅逐。</li>
+    <li>claimInfo(lodgerCount==1)->[asker_nameDef]聲稱因為和村長爭吵而遭到驅逐。</li>
     <li>claimInfo(lodgerCount>=2)->他們聲稱在最近一次襲擊中失去了家園。</li>
     <li>claimInfo(lodgerCount>=2)->他們聲稱逃離了器官採割手術。</li>
     <li>claimInfo(lodgerCount>=2)->他們說他們是從一個奴隸商隊中逃出來的。</li>
-    <li>claimInfo(lodgerCount>=2)->他們說一場枯萎病讓他們無法繼續在部落生存。</li>
+    <li>claimInfo(lodgerCount>=2)->他們說一場枯萎病害得他們在村子裡活不下去。</li>
     <li>claimInfo(lodgerCount>=2)->他們說一場大風暴毀了他們的家園。</li>
     <li>claimInfo(lodgerCount>=2)->他們說他們的商隊遭到襲擊，所有的貨物都被搶走了。</li>
     <li>claimInfo(lodgerCount>=2)->他們說由於道德觀不同，他們被趕出了城鎮。</li>
@@ -242,7 +242,7 @@
     <li>questName(lodgerCount>=2)->[asker_nameDef]的[lodgerAdj][lodgerPlural]</li>
     <li>questName(lodgerCount>=2)->[asker_nameDef]的[lodgerPlural]</li>
     <li>athe->一位</li>
-    <li>athe->這</li>
+    <li>athe->這位</li>
     <li>lodgerAdj->疲倦的</li>
     <li>lodgerAdj->迷失的</li>
     <li>lodgerAdj->貧窮的</li>
@@ -288,13 +288,13 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>betrayalOfferRewardLetterLabel->背叛獎勵︰[factionOpponent_nameDef]</li>
-    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef]承諾了若你殺死[asker_nameDef][otherMembers]就會送給你獎勵。[factionOpponent_pronoun]得悉這件事已被完成，因此正向你空投以下獎勵︰(總價值[betrayalRewardMarketValue_money]):\n\n[betrayalRewards]。\n\n[questOver]</li>
+    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef]承諾了若你殺死[asker_nameDef][otherMembers]就會送給你獎勵。[factionOpponent_pronoun]得悉這件事已被完成，因此正向你空投以下獎勵(總價值[betrayalRewardMarketValue_money])：\n\n[betrayalRewards]。\n\n[questOver]</li>
     <li>betrayalOfferFailedBecauseRecruitedLetterLabel->背叛獎勵已被撤回</li>
-    <li>betrayalOfferFailedBecauseRecruitedLetterText->[factionOpponent_nameDef]得悉[faction_name]的所有成員已加入你的派系![factionOpponent_nameDef]想要所有[faction_name]的成員去死，因此已撤回[factionOpponent_possessive]提議。</li>
+    <li>betrayalOfferFailedBecauseRecruitedLetterText->[factionOpponent_nameDef]得悉[faction_name]的所有成員已加入你的派系！[factionOpponent_nameDef]想要所有[faction_name]的成員去死，因此已撤回[factionOpponent_possessive]提議。</li>
     <li>betrayalOfferFailedLetterLabel->背叛獎勵已被撤回</li>
     <li>betrayalOfferFailedLetterText->[factionOpponent_nameDef]得悉[faction_name]的其中一名成員已不在[map_definite]中。[factionOpponent_nameDef]想要所有[faction_name]的成員去死，因此已撤回[factionOpponent_possessive]提議。</li>
     <li>otherLodgers(lodgerCount==1)-></li>
-    <li>otherLodgers(lodgerCount==2)->和其他[lodgersLabel]</li>
+    <li>otherLodgers(lodgerCount==2)->和另一名[lodgersLabel]</li>
     <li>otherLodgers(lodgerCount>=3)->和幾名[lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-></li>
     <li>otherMembers(lodgerCount>=2)->和[faction_name]的所有其他成員</li>
@@ -325,7 +325,7 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>otherLodgers(lodgerCount==1)-></li>
-    <li>otherLodgers(lodgerCount==2)->和其他[lodgersLabel]</li>
+    <li>otherLodgers(lodgerCount==2)->和另一名[lodgersLabel]</li>
     <li>otherLodgers(lodgerCount>=3)->和幾名[lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-></li>
     <li>otherMembers(lodgerCount>=2)->和[faction_name]的所有其他成員</li>
@@ -345,7 +345,7 @@
   -->
   <RefugeeDelayedReward.questContentRules.rulesStrings>
     <li>rewardLetterLabel->訪客報酬</li>
-    <li>rewardLetterText->[rewardGiver_nameDef]向你發了訊息。在[rewardDelayTicks_duration]之前，你在[rewardGiver_objective]十分絕望的時候伸出援手。\n\n日子過去，[rewardGiver_pronoun]終於靠著[rewardGiver_possessive]雙腿重新站了起來，現在[rewardGiver_pronoun]想要對你的幫助給予得體的報酬。[rewardGiver_pronoun]通過運輸艙向你發送了以下物資：\n\n[listOfRewards]</li>
+    <li>rewardLetterText->[rewardGiver_nameDef]向你發了訊息。在[rewardDelayTicks_duration]之前，你在[rewardGiver_objective]十分絕望的時候伸出援手。\n\n日子過去，[rewardGiver_pronoun]終於靠著[rewardGiver_possessive]雙腿重新站了起來，現在[rewardGiver_pronoun]想要對你的幫助給予得體的報酬。[rewardGiver_pronoun]透過運輸艙向你發送了以下物資：\n\n[listOfRewards]</li>
   </RefugeeDelayedReward.questContentRules.rulesStrings>
   <!-- EN:
     <li>questDescription->a delayed reward for refugee quest</li>

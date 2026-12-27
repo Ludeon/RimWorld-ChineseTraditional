@@ -74,7 +74,7 @@
 
   <!-- Death Pall -->
   <!-- EN: Death pall clearing -->
-  <LetterLabelDeathPallEnded>清除死亡之霧</LetterLabelDeathPallEnded> 
+  <LetterLabelDeathPallEnded>死亡之霧消散</LetterLabelDeathPallEnded> 
   <!-- EN: The pall of death is lifting. The corpses reanimated by it will soon return to their natural state. -->
   <LetterDeathPallEnded>死亡之霧正在消散。被它復活的屍體很快就會恢復原狀。</LetterDeathPallEnded>
   
@@ -269,7 +269,7 @@
   <!-- EN: The {0}'s activity level rises over time. Activity rises faster if the {0} is damaged or provoked.\n\nIf the activity level reaches 100%, the {0} will activate.\n\nWardens can suppress the {0} to keep its activity at a safe level. They will suppress it any time its activity is above the assigned level: {LEVEL}\n\nEntities that have higher activity levels will give more knowledge when studied. -->
   <ActivitySuppressionTooltipDesc>{0}的活躍等級會隨時間上升。如果{0}受到傷害或被刺激，會加快活躍等級上升。\n\n如果活躍等級達到100% ，{0}將會啟動。\n\n獄卒可以抑制{0}，將活動維持在安全等級。只要其活躍等級高於指定等級：{LEVEL}\n\n，獄卒就會進行抑制。活躍等級較高的實體在研究時，會提供更多知識。</ActivitySuppressionTooltipDesc>
   <!-- EN: This determines whether the {0} will be automatically suppressed when its activity is above {LEVEL}.\n\nAutomatic suppression is currently {ONOFF}. -->
-  <ActivitySuppressionToggleTooltipDesc>決定在{0}的活躍等級低於{LEVEL}時，是否會自動抑制。\n\n自動抑制目前{ONOFF}。</ActivitySuppressionToggleTooltipDesc>
+  <ActivitySuppressionToggleTooltipDesc>決定在{0}的活躍等級高於{LEVEL}時，是否會自動抑制。\n\n自動抑制目前{ONOFF}。</ActivitySuppressionToggleTooltipDesc>
 
   <!-- Activity Descs -->
   <!-- EN: activity level -->
@@ -443,9 +443,9 @@
   <!-- EN: Unnatural healing -->
   <LetterUnnaturalHealingLabel>不自然治癒</LetterUnnaturalHealingLabel>
   <!-- EN: {CASTER_nameDef} has finished {CASTER_possessive} psychic healing on {PAWN_nameDef}. -->
-  <LetterUnnaturalHealing>{CASTER_nameDef}對{PAWN_nameDef}完成了心靈治癒。</LetterUnnaturalHealing>
+  <LetterUnnaturalHealing>{CASTER_nameDef}對{PAWN_nameDef}完成了{CASTER_possessive}心靈治癒。</LetterUnnaturalHealing>
   <!-- EN: However, something went terribly wrong.\n\n{PAWN_nameDef}'s arm split open as a violent growth emerged from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a fleshy tentacle! -->
-  <LetterUnnaturalHealingTentacle>但卻出了大錯。\n\n{PAWN_nameDef}的手臂因為身體猛烈地生長而裂開。{PAWN_possessive}手臂被肉質的觸手取而代之！</LetterUnnaturalHealingTentacle>
+  <LetterUnnaturalHealingTentacle>但卻出了大錯。\n\n{PAWN_nameDef}的手臂因為{PAWN_possessive}身體猛烈地生長而裂開。{PAWN_possessive}手臂被肉質的觸手取而代之！</LetterUnnaturalHealingTentacle>
   
   <!-- Transmutation ability -->
   <!-- EN: {PAWN_nameDef} has transmuted {ORIGINAL} into {TRANSMUTED}. -->
@@ -551,14 +551,14 @@
   <MentalBreakReason_MysteriousCorpse>因為不自然的屍體出現而導致。</MentalBreakReason_MysteriousCorpse>
 
   <!-- EN: Unnatural corpse study progress -->
-  <UnnaturalCorpseStudyLetter>不自然的屍體究進度</UnnaturalCorpseStudyLetter>
+  <UnnaturalCorpseStudyLetter>不自然的屍體研究進度</UnnaturalCorpseStudyLetter>
   <!-- EN: Your investigation of the unnatural corpse has revealed more about the body. An archotech shard at its core psychically links it with {VICTIM_nameDef}. It will rebuild itself if destroyed, and teleport any distance to be near {VICTIM_nameDef}. \n\n{RESEARCHER_nameDef} thinks that there may be a way to permanently destroy the corpse but will need to study it further.\n\nStudy the corpse more to learn how to destroy it. -->
-  <UnnaturalCorpseStudyLetterDesc>你對不自然的屍體的調查揭開了更多有關屍體的資訊。屍體的核心有一塊遠古科技碎片，與{VICTIM_nameDef}產生了心靈連結。被摧毀時會自我重組，並純送到任意距離的{VICTIM_nameDef}附近。\n\n{RESEARCHER_nameDef}認為可能有辦法永久摧毀屍體，但需要進一步研究。</UnnaturalCorpseStudyLetterDesc>
+  <UnnaturalCorpseStudyLetterDesc>你對不自然的屍體進行的調查，揭露了更多資訊。屍體核心的遠古科技碎片，使它與{VICTIM_nameDef}產生心靈連結。屍體被摧毀後會自我重組，而且無論距離多遠，都會傳送到{VICTIM_nameDef}附近。\n\n{RESEARCHER_nameDef}認為可能有辦法永久摧毀屍體，但需要進一步研究。\n\n繼續研究屍體，以了解如何摧毀它。</UnnaturalCorpseStudyLetterDesc>
 
   <!-- EN: Unnatural corpse study complete -->
   <UnnaturalCorpseStudyCompletedLetter>不自然的屍體研究完成</UnnaturalCorpseStudyCompletedLetter>
   <!-- EN: Your investigation of the unnatural corpse has revealed how to safely remove the archotech shard. Doing so will stop it from psychically tormenting {VICTIM_nameDef}. However, it will also prevent further study of the corpse. -->
-  <UnnaturalCorpseStudyCompletedLetterDesc>你對不自然的屍體的調查解開了如何安全地移除遠古科技碎片。這樣可以阻止它對{VICTIM_nameDef}的心靈折磨。但是將無法進一步研究屍體。</UnnaturalCorpseStudyCompletedLetterDesc>
+  <UnnaturalCorpseStudyCompletedLetterDesc>你對不自然的屍體進行的調查，揭露了安全移除遠古科技碎片的方法。這樣可以阻止它對{VICTIM_nameDef}的心靈折磨，但之後將無法再研究這具屍體。</UnnaturalCorpseStudyCompletedLetterDesc>
 
   <!-- EN: Corpse shard -->
   <UnnaturalCorpseDeactivatedLetter>屍體碎片</UnnaturalCorpseDeactivatedLetter>
@@ -612,7 +612,7 @@
   <MessageGoldenCubeSculptureDestroyed>{PAWN_labelShort}因為{PAWN_possessive}立方體雕塑被毀而感到憤怒。{PAWN_pronoun}可能會變得暴力。</MessageGoldenCubeSculptureDestroyed>
 
   <!-- EN: {PAWN_labelShort} refuses to deactivate the golden cube. -->
-  <CannotDisableCube>{PAWN_labelShort}拒絕放下黃金立方體。</CannotDisableCube>
+  <CannotDisableCube>{PAWN_labelShort}拒絕停用黃金立方體。</CannotDisableCube>
   
   <!-- EN: Cube coma: {PAWN_labelShort} -->
   <LetterLabelGoldenCubeComa>立方體昏迷：{PAWN_labelShort}</LetterLabelGoldenCubeComa>
@@ -729,7 +729,7 @@
   <!-- EN: Choose who should do this -->
   <VoidMonolithChooseActivator>選擇進行人員</VoidMonolithChooseActivator>
   <!-- EN: Target is downed -->
-  <VoidMonolithActivatorDowned>目標受到吸引</VoidMonolithActivatorDowned>
+  <VoidMonolithActivatorDowned>目標已倒地</VoidMonolithActivatorDowned>
   <!-- EN: Target in mental state -->
   <VoidMonolithActivatorMentalState>目標處於精神崩潰</VoidMonolithActivatorMentalState>
   <!-- EN: Target is busy -->
@@ -777,7 +777,7 @@
   <!-- EN: The psychic flows destabilize and the twisted machinery screams. The swirling void flickers. {PAWN_nameDef} feels it shuddering and collapsing into itself.\n\nThe metallic cavern begins to twist, reshaping like the chamber of a massive heart. Before {PAWN_nameDef} has a chance to scream, {PAWN_pronoun} blinks out of existence.\n\n{PAWN_nameDef} has rejected the void.\n\n{PAWN_possessive} story continues... -->
   <DisruptTheLinkCredits>心靈流向變得不穩，扭曲的機械發出尖叫。轉動的虛空發出閃爍。{PAWN_nameDef}感覺它正在顫抖，並自我塌縮。\n\n金屬洞穴開始扭曲，像巨大的心室一樣重塑。{PAWN_nameDef}還沒來得及尖叫，{PAWN_pronoun}眨眼間就消失了。\n\n{PAWN_nameDef}拒絕了虛空。\n\n{PAWN_possessive}故事繼續...</DisruptTheLinkCredits>
   <!-- EN: {PAWN_nameDef} steps into the void and the black ocean floods into {PAWN_objective}, overwhelming every sense, suffusing every thought in {PAWN_possessive} mind.\n\nThe void node has been refocused away from the world, towards one single person. The void structures scream, then blink out of existence.\n\n{PAWN_nameDef} has embraced the void.\n\n{PAWN_possessive} story continues... -->
-  <EmbraceTheVoidCredits>{PAWN_nameDef}踏入虛空，黑色海洋湧入{PAWN_objective}，充斥著{PAWN_possessive}身體的每個細胞和{PAWN_possessive}每個想法。\n\n虛空節點從整個世界，重新聚焦到一個人身上。虛空結構發出尖叫，然後眨眼間消失。\n\n{PAWN_nameDef}擁抱了虛空。\n\n{PAWN_possessive}故事繼續...</EmbraceTheVoidCredits>
+  <EmbraceTheVoidCredits>{PAWN_nameDef}踏入虛空，黑色海洋湧入{PAWN_objective}，淹沒了每一種感官，充斥著{PAWN_possessive}每個想法。\n\n虛空節點從整個世界，重新聚焦到一個人身上。虛空結構發出尖叫，然後眨眼間消失。\n\n{PAWN_nameDef}擁抱了虛空。\n\n{PAWN_possessive}故事繼續...</EmbraceTheVoidCredits>
   <!-- EN: {PAWN_nameDef} has finished activating {STRUCTURE_definite} -->
   <StructureActivatedMessage>{PAWN_nameDef}完成了啟動{STRUCTURE_definite}</StructureActivatedMessage>
   <!-- EN: Structures activated -->
@@ -806,7 +806,7 @@
   
   <!-- Bioferrite harvester -->
   <!-- EN: Bioferrite contained -->
-  <BioferriteHarvesterContained>已收容生化鐵氧體板</BioferriteHarvesterContained>
+  <BioferriteHarvesterContained>已收容生化鐵氧體</BioferriteHarvesterContained>
   <!-- EN: per day -->
   <BioferriteHarvesterPerDay>每天</BioferriteHarvesterPerDay>
   <!-- EN: Eject contents -->
@@ -814,7 +814,7 @@
   <!-- EN: Eject all contained {0} onto the ground. -->
   <BioferriteHarvesterEjectContentsDesc>把所有裡面的{0}彈出到地上。</BioferriteHarvesterEjectContentsDesc>
   <!-- EN: Toggle bioferrite unloading -->
-  <BioferriteHarvesterToggleUnloading>設定生化鐵氧體板卸除</BioferriteHarvesterToggleUnloading>
+  <BioferriteHarvesterToggleUnloading>切換生化鐵氧體卸除</BioferriteHarvesterToggleUnloading>
   <!-- EN: When active, colonists will automatically unload bioferrite from the harvester as it is filling up. -->
   <BioferriteHarvesterToggleUnloadingDesc>啟動後，殖民者會在收集器裝滿時，自動卸除生化鐵氧體。</BioferriteHarvesterToggleUnloadingDesc>
   
@@ -861,7 +861,7 @@
   <!-- EN: Intense -->
   <AnomalyFrequency_Intense>強烈</AnomalyFrequency_Intense>
   <!-- EN: Overwhelming -->
-  <AnomalyFrequency_Overwhelming>湧現</AnomalyFrequency_Overwhelming>
+  <AnomalyFrequency_Overwhelming>壓倒性</AnomalyFrequency_Overwhelming>
   
   <!-- EN: Security doors only -->
   <SecurityDoorsOnly>只有安全門</SecurityDoorsOnly>

@@ -4,15 +4,15 @@
   <!-- EN: <rulesStrings><li>root(priority=1,sitePart==ClimateAdjuster)->there's (*Threat)a climate adjuster machine(/Threat) there shifting the regional temperature by [temperatureOffset]</li><li>root(priority=1,sitePart==PsychicDroner)->there's (*Threat)a psychic droner machine(/Threat) there tuned to the [affectedGender] gender</li><li>root(priority=1,sitePart==PsychicSuppressor)->there's (*Threat)a psychic suppressor machine(/Threat) there tuned to the [affectedGender] gender</li><li>root(priority=1,sitePart==WeatherController)->there's (*Threat)a weather controller machine(/Threat) there forcing weather in the whole region to [weather_label]</li><li>root(priority=1,sitePart==SmokeSpewer)->there's (*Threat)a smoke spewer machine(/Threat) there belching smoke over the whole region</li><li>root(priority=1,sitePart==SunBlocker)->there's (*Threat)a sun blocker machine(/Threat) there shadowing the whole region</li><li>root(priority=1,sitePart==EMIDynamo)->there's (*Threat)an EMI dynamo machine(/Threat) there which can disable electrical devices across the region</li><li>root(priority=1,sitePart==ToxicSpewer)->there's (*Threat)a toxic spewer machine(/Threat) there blanketing the whole region in poison</li><li>root(priority=1,sitePart==RaidSource)->there's a military staging area guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat) that will launch raids on you every [mtbDays]</li><li>root(priority=1,sitePart==Outpost)->there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==BanditCamp)->there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==Manhunters,count==1)->(*Threat)a manhunting [kindLabel](/Threat) is wandering nearby</li><li>root(priority=1,sitePart==Manhunters,count>1)->(*Threat)[count] manhunting [kindLabel](/Threat) are wandering nearby</li><li>root(priority=1,sitePart==SleepingMechanoids,count==1)->(*Threat)a mechanoid(/Threat) is sleeping nearby</li><li>root(priority=1,sitePart==SleepingMechanoids,count>1)->(*Threat)[count] mechanoids(/Threat) are sleeping nearby</li><li>root(priority=1,sitePart==Turrets)->(*Threat)[threatsInfo](/Threat) defend the site</li><li>root(priority=1,sitePart==AmbushEdge)->(*Threat)an enemy force(/Threat) is waiting to ambush anyone who comes near</li><li>root(priority=1,sitePart==AmbushHidden)->(*Threat)an enemy force(/Threat) is waiting to ambush anyone who comes near</li><li>root(priority=1,sitePart==MechCluster)->there's (*Threat)a cluster of hostile mechanoid structures(/Threat)</li><li>root(priority=1,sitePart==PossibleUnknownThreatMarker)->there may be an (*Threat)unknown threat(/Threat)</li><li>root->there's a [label]</li></rulesStrings> -->
   <Util_GenerateSite.root.singleSitePartRules.slateRef>
     <rulesStrings>
-      <li>root(priority=1,sitePart==ClimateAdjuster)->這有一台可以將氣溫改變[temperatureOffset]度的(*Threat)氣候調節器(/Threat)</li>
-      <li>root(priority=1,sitePart==PsychicDroner)->這有一台對[affectedGender]起效的(*Threat)心靈干擾器(/Threat)</li>
-      <li>root(priority=1,sitePart==PsychicSuppressor)->這有一台對[affectedGender]起效的(*Threat)心靈抑制器(/Threat)</li>
-      <li>root(priority=1,sitePart==WeatherController)->這有一台會將整個區域的天氣改變為[weather_label]的(*Threat)天氣控制器(/Threat)</li>
+      <li>root(priority=1,sitePart==ClimateAdjuster)->那裡有一台可以將氣溫改變[temperatureOffset]的(*Threat)氣候調節器(/Threat)</li>
+      <li>root(priority=1,sitePart==PsychicDroner)->那裡有一台對[affectedGender]起效的(*Threat)心靈干擾器(/Threat)</li>
+      <li>root(priority=1,sitePart==PsychicSuppressor)->那裡有一台對[affectedGender]起效的(*Threat)心靈抑制器(/Threat)</li>
+      <li>root(priority=1,sitePart==WeatherController)->那裡有一台會將整個區域的天氣改變為[weather_label]的(*Threat)天氣控制器(/Threat)</li>
       <li>root(priority=1,sitePart==SmokeSpewer)->這個地區有一台不斷噴射煙霧的(*Threat)煙霧產生器(/Threat)</li>
       <li>root(priority=1,sitePart==SunBlocker)->(*Threat)遮陽器(/Threat)讓整個地區都處於陰影之下</li>
-      <li>root(priority=1,sitePart==EMIDynamo)->這有一台(*Threat)電磁干擾裝置(/Threat)正在運作，導致範圍內的電子設備無法運作</li>
+      <li>root(priority=1,sitePart==EMIDynamo)->那裡有一台(*Threat)電磁干擾裝置(/Threat)正在運作，導致範圍內的電子設備無法運作</li>
       <li>root(priority=1,sitePart==ToxicSpewer)->這個地區有一台(*Threat)毒霧產生器(/Threat)在不斷噴射毒氣</li>
-      <li>root(priority=1,sitePart==RaidSource)->這有一塊被(*Threat)[enemiesLabel]x[enemiesCount](/Threat)防守的軍事集結區，他們每[mtbDays]天就會對你發動襲擊</li>
+      <li>root(priority=1,sitePart==RaidSource)->那裡有一塊被(*Threat)[enemiesLabel]x[enemiesCount](/Threat)防守的軍事集結區，他們每[mtbDays]就會對你發動襲擊</li>
       <li>root(priority=1,sitePart==Outpost)->那裡有(*Threat)[enemiesLabel]x[enemiesCount](/Threat)防衛的哨站</li>
       <li>root(priority=1,sitePart==BanditCamp)->那裡有(*Threat)[enemiesLabel]x[enemiesCount](/Threat)防衛的土匪營地</li>
       <li>root(priority=1,sitePart==Manhunters,count==1)->有(*Threat)狂亂的[kindLabel]x1(/Threat)在附近徘徊</li>
@@ -24,7 +24,7 @@
       <li>root(priority=1,sitePart==AmbushHidden)->一支(*Threat)敵軍(/Threat)正等著伏擊任何靠近的人</li>
       <li>root(priority=1,sitePart==MechCluster)->那裡有(*Threat)一堆帶有敵意的機械族建築(/Threat)</li>
       <li>root(priority=1,sitePart==PossibleUnknownThreatMarker)->可能有(*Threat)未知的威脅(/Threat)</li>
-      <li>root->這有一個[label]</li>
+      <li>root->那裡有一個[label]</li>
     </rulesStrings>
   </Util_GenerateSite.root.singleSitePartRules.slateRef>
   
@@ -32,7 +32,7 @@
     <li>threatDescription->a mech cluster will land at [map_definite] containing:\n\n[allThreats]</li>
   -->
   <Util_MechCluster.questDescriptionRules.rulesStrings>
-    <li>threatDescription->一群機械軍團將會在[map_definite]降落，其中包含：\n\n[allThreats]</li>
+    <li>threatDescription->一支機械軍團將會在[map_definite]降落，其中包含：\n\n[allThreats]</li>
   </Util_MechCluster.questDescriptionRules.rulesStrings>
   
   <!-- EN:

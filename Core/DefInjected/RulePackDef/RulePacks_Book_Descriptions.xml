@@ -209,41 +209,41 @@
     <li>bookType->epic poem</li>
   -->
   <Description_Novel.rulePack.rulesStrings>
-    <li>desc->這本[writingQualityAdjective][bookType][follows]當[protagHe]還是個[PersonJob]時[storyStruggles]的事。[writingQualitySentence]。[maybe_date]</li>
-    <li>desc->這本[writingQualityAdjective][bookType]中，[author][tellsAStoryOf] [ANYPAWN_possessive][storySource]。[writingQualitySentence]。[maybe_date]</li>
-    <li>follows->關於</li>
-    <li>follows->涵蓋</li>
+    <li>desc->這部[writingQualityAdjective]的[bookType][follows]一名[PersonJob]的經歷：[protagHe][storyStruggles]。[writingQualitySentence]。[maybe_date]</li>
+    <li>desc->這部[writingQualityAdjective]的[bookType]中，[author][tellsAStoryOf][ANYPAWN_possessive]人生點滴：[storySource]。[writingQualitySentence]。[maybe_date]</li>
+    <li>follows->描寫</li>
+    <li>follows->記述</li>
     <li>follows->講述</li>
-    <li>follows->論述</li>
+    <li>follows->敘寫</li>
     <li>protagHe->他</li>
     <li>protagHis->他的</li>
     <li>protagHim->他</li>
-    <li>storyStruggles->與[opponent]的[struggles]</li>
+    <li>storyStruggles->與[opponent][struggles]</li>
     <li>storyStruggles->[seeks][seekObjective]</li>
-    <li>struggles->掙扎</li>
+    <li>struggles->苦苦搏鬥</li>
     <li>struggles->對抗</li>
     <li>struggles->爭鬥</li>
     <li>opponent->不正義</li>
     <li>opponent->恐懼</li>
     <li>opponent->危險的[Enemy]</li>
     <li>opponent->[PersonJob]界的對手</li>
-    <li>opponent->[ConceptPositive]的無意義</li>
+    <li>opponent->[ConceptPositive]的無意義之處</li>
     <li>opponent->[protagHis]惡毒[PersonFamily]</li>
     <li>opponent->[protagHis]環境的社會規範</li>
     <li>seeks->尋求</li>
-    <li>seeks->尋找一個宇宙可以</li>
+    <li>seeks->在全宇宙尋找</li>
     <li>seeks->試圖去找</li>
     <li>seeks->探索[protagHim]自己並跨越世界去找</li>
     <li>seeks->拼命尋找</li>
     <li>seeks->努力尋找</li>
-    <li>seeks->尋找一處土地可以</li>
-    <li>seeks->追捕</li>
+    <li>seeks->踏遍大地尋找</li>
+    <li>seeks->追尋</li>
     <li>seeks->刻意追求</li>
     <li>seeks->竭盡全力去尋找</li>
-    <li>seeks->頑強地追趕</li>
+    <li>seeks->鍥而不捨地追尋</li>
     <li>seeks->千方百計地尋找</li>
     <li>seeks->展開旅程去尋找</li>
-    <li>seeks->即使皮開肉綻也要尋找</li>
+    <li>seeks->即使撕裂[protagHis]血肉也要尋找</li>
     <li>seeks->努力去找</li>
     <li>seeks->孜孜不倦地尋找</li>
     <li>seeks->徘徊尋找</li>
@@ -253,10 +253,10 @@
     <li>seekObjective->宇宙間最美味的[Vegetable]</li>
     <li>seekObjective->新得發亮的[Weapon]</li>
     <li>seekObjective->[protagHis]寵物[Animal]</li>
-    <li>seekObjective->零件來復修壞掉的[Mechanoid]</li>
+    <li>seekObjective->零件來修復壞掉的[Mechanoid]</li>
     <li>seekObjective->一處[protagHe]曾在夢中看過的[TerrainFeature]</li>
     <li>seekObjective->舊情人</li>
-    <li>seekObjective->滿足浪漫的慾望</li>
+    <li>seekObjective->浪漫的滿足</li>
     <li>seekObjective->一個新的腎臟來取代[protagHis]患病的腎臟</li>
     <li>seekObjective->在廣闊的荒地上罕見的食物</li>
     <li>seekObjective->家的溫暖與安全</li>
@@ -265,55 +265,55 @@
     <li>seekObjective->童年時丟失的玩具</li>
     <li>seekObjective->被偷走的傳家寶</li>
     <li>seekObjective->導師遺失的日記</li>
-    <li>seekObjective->[protagHe]最喜歡的系列中的稀有收藏品</li>
+    <li>seekObjective->[protagHis]最愛系列中的稀有收藏品</li>
     <li>seekObjective->野餐的完美地點</li>
     <li>seekObjective->珍貴收藏中缺失的一部份</li>
-    <li>seekObjective->為過去的錯誤道歉</li>
-    <li>seekObjective->結束過去的關係</li>
+    <li>seekObjective->針對過去錯誤的一聲道歉</li>
+    <li>seekObjective->對過去一段關係的釋懷</li>
     <li>seekObjective->一張童年遺失的藏寶圖</li>
     <li>seekObjective->已故親人的充滿意義的紀念品</li>
     <li>seekObjective->治癒疾病的良方</li>
-    <li>seekObjective->稀有植物種在自己的私人花園</li>
+    <li>seekObjective->能種在私人花園的稀有植物</li>
     <li>seekObjective->一封已寫但從未寄出的信</li>
     <li>seekObjective->一個哲學問題的難以捉摸的答案</li>
     <li>seekObjective->遠離喧囂的寧靜時刻</li>
     <li>seekObjective->在新城市的老朋友</li>
     <li>seekObjective->被遺忘的嗜好帶來的快感</li>
     <li>seekObjective->純粹幸福的一刻</li>
-    <li>tellsAStoryOf->講述一個故事關於</li>
+    <li>tellsAStoryOf->講述了</li>
     <li>tellsAStoryOf->詳細介紹</li>
-    <li>tellsAStoryOf->探索一個故事關於</li>
-    <li>tellsAStoryOf->講述一個傳說關於</li>
-    <li>tellsAStoryOf->講述一件事關於</li>
-    <li>tellsAStoryOf->描繪了一幅畫關於</li>
-    <li>tellsAStoryOf->深入關於</li>
-    <li>tellsAStoryOf->揭開故事的謎底關於</li>
-    <li>tellsAStoryOf->揭示了旅程關於</li>
-    <li>tellsAStoryOf->抓住了本質關於</li>
-    <li>tellsAStoryOf->揭開迷團關於</li>
-    <li>tellsAStoryOf->編織在一起</li>
-    <li>tellsAStoryOf->描繪了經歷</li>
+    <li>tellsAStoryOf->探討了</li>
+    <li>tellsAStoryOf->訴說了</li>
+    <li>tellsAStoryOf->敘說了</li>
+    <li>tellsAStoryOf->描繪了</li>
+    <li>tellsAStoryOf->深入剖析了</li>
+    <li>tellsAStoryOf->抽絲剝繭地講述了</li>
+    <li>tellsAStoryOf->揭示了</li>
+    <li>tellsAStoryOf->精準捕捉了</li>
+    <li>tellsAStoryOf->闡明了</li>
+    <li>tellsAStoryOf->交織出</li>
+    <li>tellsAStoryOf->刻劃了</li>
     <li>tellsAStoryOf->開始敘述</li>
-    <li>tellsAStoryOf->描繪了一個故事</li>
-    <li>tellsAStoryOf->涉及到的故事</li>
-    <li>tellsAStoryOf->呈現的故事</li>
-    <li>tellsAStoryOf->傳達了旅程</li>
-    <li>tellsAStoryOf->深入研究的故事</li>
-    <li>tellsAStoryOf->闡明了敘述</li>
-    <li>tellsAStoryOf->捕捉傳奇</li>
+    <li>tellsAStoryOf->描述了</li>
+    <li>tellsAStoryOf->觸及</li>
+    <li>tellsAStoryOf->呈現</li>
+    <li>tellsAStoryOf->傳達了</li>
+    <li>tellsAStoryOf->深入探究</li>
+    <li>tellsAStoryOf->闡述</li>
+    <li>tellsAStoryOf->記錄了</li>
     <li>tellsAStoryOf->生動地描繪了</li>
-    <li>tellsAStoryOf->編織掛毯</li>
-    <li>tellsAStoryOf->探索編年史</li>
+    <li>tellsAStoryOf->編織出</li>
+    <li>tellsAStoryOf->探索</li>
     <li>author->作者</li>
-    <li>author->[authorTitle]，[ANYPAWN_nameIndef]</li>
-    <li>author(p=2)->未署名[authorTitle]</li>
+    <li>author->[authorTitle][ANYPAWN_nameIndef]</li>
+    <li>author(p=2)->未署名的[authorTitle]</li>
     <li>authorTitle->作者</li>
     <li>authorTitle->抄寫員</li>
     <li>authorTitle->作家</li>
     <li>authorTitle->詩人</li>
     <li>authorTitle->說故事的人</li>
     <li>storySource->個人的經歷</li>
-    <li>storySource->青年</li>
+    <li>storySource->青年時期</li>
     <li>storySource->童年</li>
     <li>storySource->國家</li>
     <li>storySource->家鄉星球</li>
@@ -321,12 +321,12 @@
     <li>storySource->祖母</li>
     <li>storySource->戰爭經歷</li>
     <li>storySource->最深的恐懼</li>
-    <li>storySource->夢想去星星旅行</li>
-    <li>storySource->熱愛新鮮[Vegetable]</li>
-    <li>storySource->作為[PersonJob]的時候</li>
+    <li>storySource->去星星旅行的夢想</li>
+    <li>storySource->對新鮮[Vegetable]的熱愛</li>
+    <li>storySource->作為[PersonJob]的時光</li>
     <li>storySource->最喜歡的[Weapon]</li>
     <li>storySource->與[Mechanoid]作戰的經驗</li>
-    <li>storySource->在[Community]中成長的青少年</li>
+    <li>storySource->在[Community]中成長的青少年時期</li>
     <li>storySource->巨大的[BodyPart]</li>
     <li>storySource->失去朋友的回憶</li>
     <li>storySource->對音樂的熱情</li>
@@ -334,16 +334,16 @@
     <li>storySource->對傳家寶的依戀</li>
     <li>storySource->對神秘人物的迷戀</li>
     <li>storySource->保護瀕臨消失的語言的努力</li>
-    <li>storySource->夢想發明突破性的東西</li>
+    <li>storySource->發明突破性事物的夢想</li>
     <li>storySource->與神話生物的聯繫</li>
     <li>storySource->對特定風景的熱愛</li>
-    <li>storySource->成為知名人士的願望[PersonJob]</li>
-    <li>storySource->與社交焦慮作鬥爭</li>
-    <li>storySource->渴望超越地平線的冒險</li>
-    <li>storySource->與機器人伴侶建立聯繫</li>
+    <li>storySource->成為知名[PersonJob]的志向</li>
+    <li>storySource->與社交焦慮的搏鬥</li>
+    <li>storySource->對地平線彼端冒險的渴望</li>
+    <li>storySource->與機器人伴侶的羈絆</li>
     <li>storySource->過去作為海盜的冒險</li>
-    <li>storySource->與秘密社團有密切聯繫</li>
-    <li>storySource->游牧的時間</li>
+    <li>storySource->與秘密社團的密切聯繫</li>
+    <li>storySource->游牧的時光</li>
     <li>storySource->對時光旅行的迷戀</li>
     <li>storySource->與傳說神器的聯繫</li>
     <li>writingQualityAdjective(quality==6)->寫得非常好</li>
@@ -353,30 +353,30 @@
     <li>writingQualityAdjective(quality==2)->平庸</li>
     <li>writingQualityAdjective(quality==1)->寫得不好</li>
     <li>writingQualityAdjective(quality==0)->幾乎不連貫</li>
-    <li>writingQualitySentence(quality[greater_than]4)->它是[excellentDesc][excellentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->這是[decentDesc][decentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]2)->這是[awfulDesc][awfulExtra]</li>
-    <li>excellentDesc->一個激動人心的故事</li>
-    <li>excellentDesc->對人類精神的深思熟慮的探索</li>
-    <li>excellentDesc->對世界複雜性的深刻洞察</li>
+    <li>writingQualitySentence(quality[greater_than]4)->它[excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->它[decentDesc]，[decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->它[awfulDesc]，[awfulExtra]</li>
+    <li>excellentDesc->是一個激動人心的故事</li>
+    <li>excellentDesc->是對人類精神的深思熟慮的探索</li>
+    <li>excellentDesc->對世界的複雜性有深刻洞察</li>
     <li>excellentDesc->文筆嚴謹，情感豐富</li>
-    <li>excellentDesc->創意和原創</li>
+    <li>excellentDesc->充滿創意且原創</li>
     <li>excellentDesc->極其原創且製作精良</li>
-    <li>excellentDesc->充滿了相關的幽默</li>
+    <li>excellentDesc->充滿了能引起共鳴的幽默</li>
     <li>excellentExtra->。每個故事節拍自然地流入下一個故事節拍</li>
     <li>excellentExtra->。這是一本引人入勝的書，讓人難以放下</li>
     <li>excellentExtra->。至少讓讀者大吃一驚三遍</li>
     <li>excellentExtra->。情節的曲折難以預測，但又感覺不可避免</li>
     <li>excellentExtra->。角色感覺就像真人一樣</li>
-    <li>decentDesc->一個不錯的故事</li>
+    <li>decentDesc->是一個不錯的故事</li>
     <li>decentDesc->有趣且引人入勝</li>
     <li>decentDesc->專注於一個有趣的想法</li>
     <li>decentDesc->時不時有些幽默</li>
-    <li>decentDesc->某些部位的抓握</li>
+    <li>decentDesc->部分段落引人入勝</li>
     <li>decentDesc->原創而古怪</li>
     <li>decentDesc->吸引特定類型的讀者</li>
     <li>decentExtra->但有一些明顯的劇情漏洞</li>
-    <li>decentExtra->但往往很難跟上</li>
+    <li>decentExtra->但往往讓人很難跟上劇情</li>
     <li>decentExtra->但充滿了連續性錯誤</li>
     <li>decentExtra->但缺乏深刻的情感</li>
     <li>decentExtra->但人物都是陳腐且卡通化的</li>
@@ -387,22 +387,22 @@
     <li>awfulDesc->寫得很差</li>
     <li>awfulDesc->寫得很糟糕</li>
     <li>awfulDesc->很難讀</li>
-    <li>awfulDesc->很難跟上</li>
+    <li>awfulDesc->讓人很難跟上劇情</li>
     <li>awfulDesc->缺乏藝術眼光</li>
     <li>awfulDesc->充滿了情節漏洞和通用角色</li>
     <li>awfulDesc->以作者自我插入的角色為主</li>
     <li>awfulDesc->奇怪但不原創</li>
-    <li>awfulDesc->太遠太長</li>
+    <li>awfulDesc->實在、實在太長了</li>
     <li>awfulExtra->而且文筆極度不連貫</li>
-    <li>awfulExtra->並且非常難以遵循</li>
+    <li>awfulExtra->並且非常難以理解</li>
     <li>awfulExtra->並且無法建構一個連貫的情節</li>
     <li>awfulExtra->並且缺乏任何主題感或意義</li>
     <li>awfulExtra->並且根本沒有提出任何有趣的想法</li>
     <li>awfulExtra->而且每個角色都很無聊</li>
     <li>awfulExtra->並且在任何時候都沒有可識別的主角</li>
     <li>maybe_date-></li>
-    <li>maybe_date->該書出版於[date_form]。</li>
-    <li>maybe_date->這本初版書籍於[date_form]列印。</li>
+    <li>maybe_date->該書是[date_form]出版的。</li>
+    <li>maybe_date->這本書是[date_form]首次印刷的。</li>
     <li>maybe_date->目前尚不清楚這本書的具體寫作時間。</li>
     <li>date_form->最近</li>
     <li>date_form->許多世紀前</li>
@@ -411,8 +411,8 @@
     <li>bookType(p=4)->小說</li>
     <li>bookType(p=2)->中篇小說</li>
     <li>bookType->故事</li>
-    <li>bookType->敘述</li>
-    <li>bookType->傳</li>
+    <li>bookType->敘事作品</li>
+    <li>bookType->傳記</li>
     <li>bookType->史詩</li>
   </Description_Novel.rulePack.rulesStrings>
   
@@ -1071,39 +1071,39 @@
     <li>maybe_physical_adjective->[physical_adjective]</li>
     <li>maybe_date(p=3)-></li>
     <li>maybe_date->[dates]</li>
-    <li>subject_intro->[schematic_synonym][shows_synonym_verb]關於[subject]的[state_adjective][diagram_type]</li>
-    <li>subject_intro->這份[schematic_synonym]，[author][shows_synonym_verb][ANYPAWN_possessive]對於[subject]的[theory_synonym_adj]。</li>
+    <li>subject_intro->這份[schematic_synonym][shows_synonym_verb]了關於[subject]的[state_adjective][diagram_type]</li>
+    <li>subject_intro->在這份[schematic_synonym]中，[author][shows_synonym_verb]了[ANYPAWN_possessive][theory_synonym_adj]，主題是[subject]</li>
     <li>subject_intro->這份[physical_adjective][schematic_synonym][contain_verb]關於[subject]的[schematic_synonym]</li>
-    <li>subject_intro->[author]使用了[notable_adjective][image_types]來傳達[ANYPAWN_possessive][theory_synonym_adj][subject]</li>
+    <li>subject_intro->[author]使用了[notable_adjective][image_types]來傳達[ANYPAWN_possessive][theory_synonym_adj]，主題是[subject]</li>
     <li>subject_intro->此[maybe_physical_adjective][schematic_synonym]中[shows_synonym_verb1]了與[subject_primary]關聯的[device_synonym]</li>
-    <li>subject_intro->[schematic_synonym][shows_synonym_verb]關於[subject_primary]和[subject_secondary]的[state_adjective][diagram_type]</li>
-    <li>subject_intro->與[subject_primary]和[subject_secondary]相關的[device_synonym][shows_synonym_verb1]在此[maybe_physical_adjective][schematic_synonym]</li>
+    <li>subject_intro->這份[schematic_synonym][shows_synonym_verb]了關於[subject_primary]和[subject_secondary]的[state_adjective][diagram_type]</li>
+    <li>subject_intro->與[subject_primary]和[subject_secondary]相關的[device_synonym][shows_synonym_verb1]在此[maybe_physical_adjective][schematic_synonym]中</li>
     <li>schematic_desc->[schematic_desc_first][schematic_desc_second]</li>
-    <li>schematic_desc_first->與現有系統相比，這裡描述的[subject_primary_gerund]古代技術是[negative_adjective]</li>
+    <li>schematic_desc_first->與現有系統相比，這裡所述[subject_primary_gerund]的古代技術是[negative_adjective]</li>
     <li>schematic_desc_first->這只是[subject_primary_gerund]的完整[schematic_synonym]的一小部份</li>
     <li>schematic_desc_first->這個[schematic_synonym]在好幾個地方都是[negative_adjective]</li>
-    <li>schematic_desc_first->這[subject_primary_gerund]的[schematic_synonym]是不完整的</li>
+    <li>schematic_desc_first->這份[subject_primary_gerund]的[schematic_synonym]是不完整的</li>
     <li>schematic_desc_first->這些[subject_primary_gerund]的[schematic_synonym]因相互矛盾的註釋而變得複雜</li>
-    <li>schematic_desc_first->作者對[subject_primary_gerund]的理解自始至終都很明顯[negative_adjective]</li>
+    <li>schematic_desc_first->作者對[subject_primary_gerund]的[negative_adjective]理解在全文中顯而易見</li>
     <li>schematic_desc_first->部份的[schematic_synonym]已被撕掉</li>
     <li>schematic_desc_first->火和煤灰早已把紙張弄損了</li>
-    <li>schematic_desc_first->[subject_primary_gerund]的[schematic_synonym]太[negative_adjective]了</li>
-    <li>schematic_desc_first->[subject_primary_gerund]的有限[other_subject]損害了此 [schematic_synonym]</li>
+    <li>schematic_desc_first->這份[negative_adjective][schematic_synonym]難以用於[subject_primary_gerund]</li>
+    <li>schematic_desc_first->供[subject_primary_gerund]使用的[other_subject]有限，影響了這份[schematic_synonym]</li>
     <li>schematic_desc_first->有關[subject_primary_gerund]的細節不夠精確，使得實施此[schematic_synonym]變得困難</li>
-    <li>schematic_desc_first->此[negative_adjective][schematic_synonym]有時會導致在[subject_primary_gerund]的錯誤</li>
+    <li>schematic_desc_first->此[negative_adjective][schematic_synonym]有時會導致[subject_primary_gerund]時出錯</li>
     <li>schematic_desc_first->記載[subject_primary_gerund]的這個[schematic_synonym]非常難看</li>
     <li>schematic_desc_first->對[subject_primary_gerund]缺乏想像力限制了這[schematic_synonym]</li>
     <li>schematic_desc_first->這個[schematic_container]為[subject_primary_gerund]提供了許多相互矛盾的規範</li>
     <li>schematic_desc_first->關於[other_subject]的分歧導致[subject_primary_gerund]的[schematic_synonym]內容模稜兩可</li>
     <li>schematic_desc_first->草率的繪圖破壞了[author]對[subject_primary_gerund]的精心計畫</li>
     <li>schematic_desc_first->對[subject_primary_gerund]的[other_subject]的擔憂限制了這個[schematic_synonym]</li>
-    <li>schematic_desc_first->[subject_primary_gerund]的這個[schematic_synonym]已被重複複製好幾次，其內容變得模糊了</li>
-    <li>schematic_desc_first->此[schematic_synonym]在[subject_primary_gerund]和[subject_secondary_gerund]之間沒有建立真正的聯繫</li>
+    <li>schematic_desc_first->[subject_primary_gerund]的這個[schematic_synonym]已被反覆抄寫多次，其內容變得模糊了</li>
+    <li>schematic_desc_first->此[schematic_synonym]並未真正建立[subject_primary_gerund]和[subject_secondary_gerund]之間的聯繫</li>
     <li>schematic_desc_first->[subject_primary_gerund]和[subject_secondary_gerund]不容易對上</li>
-    <li>schematic_desc_first->此[schematic_container]在[subject_primary_gerund]和[subject_secondary_gerund]都有[schematic_synonym]</li>
-    <li>schematic_desc_first->此[schematic_container]在[subject_tertiary_gerund]和[subject_secondary_gerund]都有[schematic_synonym]</li>
-    <li>schematic_desc_first->此[schematic_container]在[subject_primary_gerund]和[subject_tertiary_gerund]上都有[schematic_synonym]</li>
-    <li>schematic_desc_first->此[schematic_container]在[subject_primary_gerund]、[subject_secondary_gerund]和[subject_tertiary_gerund]上都有[schematic_synonym]</li>
+    <li>schematic_desc_first->此[schematic_container]收有[subject_primary_gerund]和[subject_secondary_gerund]的[schematic_synonym]</li>
+    <li>schematic_desc_first->此[schematic_container]收有[subject_tertiary_gerund]和[subject_secondary_gerund]的[schematic_synonym]</li>
+    <li>schematic_desc_first->此[schematic_container]收有[subject_primary_gerund]和[subject_tertiary_gerund]的[schematic_synonym]</li>
+    <li>schematic_desc_first->此[schematic_container]收有[subject_primary_gerund]、[subject_secondary_gerund]和[subject_tertiary_gerund]的[schematic_synonym]</li>
     <li>schematic_desc_second(quality[less_than]2)->。這對於學習該主題的人來說十分沮喪</li>
     <li>schematic_desc_second(quality[less_than]2)->，使其對於大多數用途來說毫無價值</li>
     <li>schematic_desc_second(quality[less_than]2)->，破壞了它所傳達的教訓</li>
@@ -1117,49 +1117,49 @@
     <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->。初學者仍然可以從其教學中受益</li>
     <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->。然而，只有專家才會注意到其中的缺陷</li>
     <li>schematic_desc_second(quality[greater_than]4)->。然而，其內容對於這個時代來說是特別的</li>
-    <li>schematic_desc_second(quality[greater_than]4)->，卻輕鬆傳達進階概念</li>
+    <li>schematic_desc_second(quality[greater_than]4)->，但它仍輕鬆傳達進階概念</li>
     <li>schematic_desc_second(quality[greater_than]4)->，但對所有學習者來說仍然充滿智慧</li>
     <li>schematic_desc_second(quality[greater_than]4)->。儘管如此，每個學生都會從閱讀它中受益，無論是否有經驗</li>
     <li>schematic_desc_second(quality[greater_than]4)->，但與它所包含的知識財富相比，這些問題是次要的</li>
     <li>schematic_desc_second(quality[greater_than]4)->。然而，它所教導的教訓是永恆的</li>
-    <li>medium->內建的感官系統[tells_verb]給聽眾[schematic_origin]</li>
+    <li>medium->內建的感官系統向聽眾[tells_verb][schematic_origin]</li>
     <li>medium->裡面捲著一疊個人文件，[tells_verb]著[schematic_origin]</li>
-    <li>medium->[tells_verb]到有關[schematic_origin]的有限信息的一張貼紙</li>
-    <li>medium->[tells_verb][schematic_origin]隨附的資訊小冊子</li>
-    <li>medium->[tells_verb][schematic_origin]的鬆散的羊皮紙頁</li>
-    <li>medium->[tells_verb][schematic_origin]的第二張紙</li>
-    <li>medium->[tells_verb][schematic_origin]的刻字石碑</li>
-    <li>medium->刻有[schematic_origin]的塑鋼[schematic_container]</li>
-    <li>medium->一張潦草的字條掉了出來，[tells_verb]是[schematic_origin]</li>
-    <li>medium->文件的背面[tells_verb]更多關於[schematic_origin]</li>
+    <li>medium->一張貼紙[tells_verb]了關於[schematic_origin]的有限資訊</li>
+    <li>medium->隨附的資訊小冊子[tells_verb]了[schematic_origin]</li>
+    <li>medium->幾張鬆散的羊皮紙[tells_verb]了[schematic_origin]</li>
+    <li>medium->第二張紙[tells_verb]了[schematic_origin]</li>
+    <li>medium->刻字石板[tells_verb]了[schematic_origin]</li>
+    <li>medium->塑鋼[schematic_container]上刻著[schematic_origin]</li>
+    <li>medium->掉出一張潦草的字條，[tells_verb]了[schematic_origin]</li>
+    <li>medium->文件的背面[tells_verb]了更多關於[schematic_origin]的資訊</li>
     <li>medium->播放一段錄音，[tells_verb]著[schematic_origin]</li>
-    <li>medium->如果沒有文檔上的註釋，[schematic_origin]將是一個猜測</li>
-    <li>medium(p=4)->[schematic_origin]已知但包含在文件的註解中</li>
+    <li>medium->若不是文件上有註記，[schematic_origin]就只能靠猜測了</li>
+    <li>medium(p=4)->[schematic_origin]已為人所知，文件的註記中也有提及</li>
     <li>medium->隨附的日記講述了[schematic_origin]</li>
-    <li>medium->[tells_verb][schematic_origin]的古老的機制</li>
+    <li>medium->一個古老的裝置[tells_verb]了[schematic_origin]</li>
     <li>medium->一個微型機械族嗡嗡地開始運作，講述著[schematic_origin]</li>
-    <li>tells_verb->告訴</li>
+    <li>tells_verb->說明</li>
     <li>tells_verb->傳達</li>
-    <li>tells_verb->敘事</li>
+    <li>tells_verb->敘述</li>
     <li>tells_verb->報告</li>
     <li>schematic_origin->這圖紙被創造的[notable_adjective]故事</li>
-    <li>schematic_origin->作者是如何創造圖紙的</li>
-    <li>schematic_origin->圖紙作者的[notable_adjective]生活</li>
-    <li>schematic_origin->關於此圖紙創作時的故事</li>
+    <li>schematic_origin->作者創造圖紙的經過</li>
+    <li>schematic_origin->圖紙作者的[notable_adjective]生平</li>
+    <li>schematic_origin->此圖紙創作時的故事</li>
     <li>schematic_origin->這個[notable_adjective]圖紙的起源</li>
-    <li>schematic_origin->關於作者生活的[notable_adjective]故事</li>
-    <li>schematic_origin->關於為什麼這份[notable_adjective]文件最終會出現在邊緣世界上以及是誰寫的謠言</li>
+    <li>schematic_origin->作者生活中的[notable_adjective]故事</li>
+    <li>schematic_origin->這份[notable_adjective]文件為何最終會出現在邊緣世界上以及是誰寫的謠言</li>
     <li>author_story->[author_storyname][author_intent]</li>
     <li>author_story->[author_storyname][learning_story]</li>
     <li>author_story->[author_storyname][calltoadventure]</li>
     <li>author_storyname(p=3)->[ANYPAWN_nameFull]</li>
     <li>author_storyname->未署名的[authorTitle]</li>
-    <li>author_intent->從小就對[subject]的知識如飢似渴，並對[ANYPAWN_possessive]家鄉的每個人都提出了質疑</li>
+    <li>author_intent->從小就對[subject]的知識如飢似渴，在[ANYPAWN_possessive]家鄉逢人就打聽</li>
     <li>author_intent->夢想復興[subject]並在庫恩[worldname]領導科學革命</li>
-    <li>author_intent->做了[subject][ANYPAWN_possessive]一生的工作</li>
-    <li>author_intent->在一本[physical_adjective]書中分享了對[subject]的[ANYPAWN_possessive]觀點，寫於[written_when]</li>
+    <li>author_intent->把[subject]當作[ANYPAWN_possessive]畢生志業</li>
+    <li>author_intent->在一本[physical_adjective]書中針對[subject]分享了[ANYPAWN_possessive]觀點，寫於[written_when]</li>
     <li>author_intent->知道沒有什麼比研究[subject]更好的事情了，並在[written_when]留下了這個圖紙</li>
-    <li>author_intent->在[ANYPAWN_possessive]母親的[physical_adjective]研究中發現了[subject]的秘密</li>
+    <li>author_intent->在[ANYPAWN_possessive]母親[physical_adjective]書房中偶然發現了[subject]的秘密</li>
     <li>author_intent->小時候得了重病，但利用時間學習[subject]</li>
     <li>author_intent->希望世界了解[subject]並且在[written_when]創造了這個圖紙</li>
     <li>author_intent->需要銀河系知道[subject]</li>
@@ -1170,7 +1170,7 @@
     <li>learning_story->日復一日，在[midworld]的循環城市中研究[subject]</li>
     <li>learning_story->透過[urbworld]上的一所以[subject]為重點的貧民窟學校開始接觸</li>
     <li>learning_story->以優異的成績從[worldname]的學院的[subject]學科畢業</li>
-    <li>learning_story->在[animalworld]的野生世界中自學有關[subject]的知識</li>
+    <li>learning_story->在[animalworld]的野生世界中讓[ANYPAWN_objective]自己學會有關[subject]的知識</li>
     <li>learning_story->在[ruinworld]的廢墟中發現了一批關於[subject]的失傳圖紙</li>
     <li>learning_story->穿過[steamworld]漆黑的街道，在煙塵之中追求[subject]的學識</li>
     <li>learning_story->以某種方式從[toxicworld]的毒素沼澤中倖存下來，[subject]專家的謠言在那裡傳播</li>
@@ -1178,73 +1178,73 @@
     <li>learning_story->圍繞著[transcendentworld]的超然球體運行，透過攔截通訊流量來學習[subject]</li>
     <li>learning_story->跟著騾子深入[mineworld]深處，聽老礦工說[subject]的故事，了解它的秘密</li>
     <li>learning_story->是[coreworld]核心世界的契約[subject]專家</li>
-    <li>learning_story->擁有[indworld]工業世界的工廠，沉迷於對[subject]的[ANYPAWN_possessive]熱愛，而[ANYPAWN_possessive]工人卻在苦苦勞作</li>
+    <li>learning_story->擁有[indworld]工業世界的工廠，沉迷於[ANYPAWN_possessive][subject]嗜好，而[ANYPAWN_possessive]工人卻在苦苦勞作</li>
     <li>learning_story->被囚禁在[prisonworld]的Cellcity V中學習[subject]，永遠為[ANYPAWN_possessive]無罪抗議</li>
     <li>learning_story->在[trashworld]垃圾世界收集失業的閃耀世界公民丟棄的紙碎，在蜂巢堆中拼湊出這個[subject]圖紙</li>
     <li>learning_story->在[dinoworld]上飼養複製阿帕托動物並用它們的肉換取[subject]的知識</li>
     <li>learning_story->生活在[urbworld]的破天大樓中，在那裡，[subject]的知識很常見</li>
     <li>learning_story->在[ruinworld]的外圍死地長大，學習[subject]求生</li>
     <li>calltoadventure->感覺[ANYPAWN_possessive]生活停滯不前。然後有一天，[ANYPAWN_pronoun]發現了[subject]</li>
-    <li>calltoadventure->被委託以[ANYPAWN_possessive][subject]知識，自己建立一個新的殖民地</li>
+    <li>calltoadventure->受託憑[ANYPAWN_possessive]一己之力，建立一個以[subject]為重心的新殖民地</li>
     <li>calltoadventure->的哥哥過世了，家族中剩下[ANYPAWN_objective]為[subject]專家</li>
     <li>calltoadventure->了解到一個專注於[subject]的廢棄閃耀世界殖民地</li>
-    <li>calltoadventure->當一艘太陽巡洋艦被[feudalworld]海盜捕獲時，它正在其中。作為[subject]專家，他們高價贖回了他</li>
+    <li>calltoadventure->搭乘的太陽巡洋艦被[feudalworld]海盜擄獲。由於是[subject]專家，海盜開出高額贖金</li>
     <li>calltoadventure->被風吹到了[deadworld]死亡世界，在那裡[ANYPAWN_pronoun]了解了[subject]</li>
-    <li>calltoadventure->在一個損壞的機械裝置中發現了一個關於[subject]的資料檔案並從中學習</li>
+    <li>calltoadventure->在一隻損壞的機械族中發現了關於[subject]的資料檔案，並從中學習</li>
     <li>calltoadventure->跟著一隻泥鼴人進入它的洞穴，它在那裡教授[ANYPAWN_objective]關於[subject]的知識</li>
     <li>calltoadventure->由[iceworld]上熱愛[subject]的依達家族撫養長大</li>
-    <li>calltoadventure->是由噬血者複製體創造的，並在[subject]中找到樂趣</li>
+    <li>calltoadventure->由噬血者複製技師創造，並在[subject]中找到了樂趣</li>
     <li>calltoadventure->在[warworld]中長大，乘坐被盜的貨艙逃跑。幾個月來唯一的閱讀內容是一本[subject]手冊</li>
     <li>calltoadventure->花了[ANYPAWN_possessive]一生，穿越[shellworld]貝殼世界的各層，追逐一個發生故障的[subject]機械族</li>
     <li>calltoadventure->透過偷偷乘坐一位精通[subject]的商人的星艦，逃離了[medievalworld]小村莊的農奴制</li>
     <li>calltoadventure->前往邊緣並折返，在[rimworld]上了解[subject]</li>
     <li>calltoadventure->航行於[oceanicworld]的海洋，聲稱從活生生的海洋本身中了解[subject]的秘密</li>
     <li>calltoadventure->是穿越[worldname]小行星帶的零重力拾荒者，在[asteroid]A3或[asteroid]7DD上尋找[subject]的秘密</li>
-    <li>written_when->[ANYPAWN_possessive]受處決的前一天晚上</li>
+    <li>written_when->[ANYPAWN_possessive]處決前一晚</li>
     <li>written_when->[ANYPAWN_possessive]早年</li>
     <li>written_when->[worldname]的藍色時期</li>
-    <li>written_when->[ANYPAWN_possessive]博士後論文的一部分</li>
-    <li>written_when->徘徊在邊緣的時候</li>
+    <li>written_when->撰寫[ANYPAWN_possessive]博士後論文期間</li>
+    <li>written_when->[ANYPAWN_possessive]邊緣流浪途中</li>
     <li>written_when->烏[worldname]複製人設施中</li>
-    <li>written_when->[notable_adjective]卡[worldname]儀式的最後一部分時</li>
-    <li>written_when->無所事事時，寫給[ANYPAWN_possessive]父母的一張信箋背面</li>
-    <li>written_when->他們第一次構思它之後很多年後</li>
-    <li>written_when->[ANYPAWN_possessive]年老時</li>
-    <li>written_when->晚上，從睡眠中抽出時間</li>
+    <li>written_when->[notable_adjective]卡[worldname]儀式的最後階段</li>
+    <li>written_when->某個閒來無事之時，於[ANYPAWN_possessive]父母來信的信箋背面</li>
+    <li>written_when->首次構思它的許多年後</li>
+    <li>written_when->[ANYPAWN_possessive]晚年</li>
+    <li>written_when->從睡眠中擠出的夜晚時光</li>
     <li>written_when->不用照顧[ANYPAWN_possessive]孩子時</li>
-    <li>written_when->在前往前線的路上匆忙地</li>
-    <li>written_when->在[ANYPAWN_possessive]陽台上啜著冷飲，休閒地</li>
-    <li>written_when->年輕時，在[ANYPAWN_possessive]同齡人玩耍而自己獨自工作時</li>
+    <li>written_when->趕赴前線的匆忙路途中</li>
+    <li>written_when->[ANYPAWN_possessive]陽台上悠閒啜著冷飲時</li>
+    <li>written_when->年少時，[ANYPAWN_possessive]同齡人玩耍而自己獨自工作之際</li>
     <li>subject_consequence(p=18)->[subject_primary_story]</li>
-    <li>subject_consequence->[digression]</li>
+    <li>subject_consequence->……[digression]</li>
     <li>digression->在某一時刻，故事轉向了一場關於[digression_subject]的令人困惑的討論</li>
     <li>digression->圖紙的敘述在這裡迷失了方向，扯到[digression_subject]</li>
     <li>digression->[author]在這裡插入了一個腳註，關於[digression_subject]</li>
     <li>digression->目前尚不清楚故事為何轉向[digression_subject]</li>
-    <li>digression->令人驚訝的是，圖紙[contain_verb]有關[digression_subject]的信息</li>
+    <li>digression->令人驚訝的是，圖紙[contain_verb]關於[digression_subject]的資訊</li>
     <li>digression->而[digression_subject]的部分並不相關</li>
     <li>digression_subject->愛情和戰爭</li>
-    <li>digression_subject->無休無止、逐漸變多但無關痛癢的政治分歧</li>
+    <li>digression_subject->沒完沒了、越來越瑣碎的政治分歧</li>
     <li>digression_subject->閃耀世界的美食趨勢</li>
     <li>digression_subject->[animalworld]與[urbworld]的時尚市場</li>
-    <li>digression_subject->關於愛情增強劑廣泛使用的粗俗八卦</li>
+    <li>digression_subject->廣泛使用愛情增強劑的粗俗八卦</li>
     <li>digression_subject->一個世紀前[glitterworld]艦隊的軍事部署</li>
-    <li>digression_subject->神秘的核心世界與超大質量黑洞的關係</li>
+    <li>digression_subject->核心世界與超大質量黑洞之間的神秘關係</li>
     <li>digression_subject->[deadworld]死亡世界及其命運的謠言</li>
     <li>digression_subject->[dinoworld]恐龍星球上的物種變體</li>
-    <li>digression_subject->[ANYPAWN_possessive]在[feudalworld]上的封建體驗</li>
+    <li>digression_subject->[ANYPAWN_possessive][feudalworld]封建體驗</li>
     <li>digression_subject->[glassworld]淪陷城市中缺乏微生物</li>
     <li>digression_subject->[indworld]窮人的短暫生命</li>
     <li>digression_subject->在[worldname]戰爭後的都市世界中高地廢墟拾荒者的適應力</li>
     <li>digression_subject->在[coreworld]中富裕的破天大樓進行中性胺貿易</li>
-    <li>aftermath->這些頁面僅傳達[author]的故事</li>
+    <li>aftermath->書頁中再也沒有關於[author]生平的記述</li>
     <li>aftermath->另一張[note]寫著[author]最後一次被看到時正在前往[deathworld]</li>
     <li>aftermath->這裡的頁面被撕掉了</li>
     <li>aftermath->頁面上佈滿了棕色污漬</li>
-    <li>aftermath->儘管經歷了如此的冒險，[ANYPAWN_pronoun]還是成功地創作了這個圖紙</li>
-    <li>aftermath->[ANYPAWN_pronoun]晚年致力於創作此圖紙</li>
+    <li>aftermath->儘管經歷了[ANYPAWN_possessive]種種冒險，[ANYPAWN_pronoun]還是成功地創作了這個圖紙</li>
+    <li>aftermath->[ANYPAWN_pronoun]把[ANYPAWN_possessive]晚年都投入了此圖紙</li>
     <li>aftermath->後來，[ANYPAWN_pronoun]在這項工作中找到了平靜。[subject_chat]</li>
-    <li>aftermath->[ANYPAWN_possessive]故事到此結束，並對[worldname]上的工作進行了技術描述。[subject_chat]</li>
+    <li>aftermath->[ANYPAWN_possessive]故事到此結束，並以技術描述介紹[ANYPAWN_possessive]工作，地點就在[worldname]。[subject_chat]</li>
     <li>subject_chat->[author]的作品證明了[ANYPAWN_objective]對[subject]的權威</li>
     <li>subject_chat->很少有人對這[subject]文件中的發現提出異議</li>
     <li>subject_chat->這份文件將對任何對[subject]感興趣的人有所啟發</li>
@@ -1252,12 +1252,12 @@
     <li>authorTitle->作者</li>
     <li>authorTitle->抄寫員</li>
     <li>authorTitle->作家</li>
-    <li>linkage->這啟發了[ANYPAWN_objective]和[ANYPAWN_pronoun]</li>
-    <li>linkage->後來證明這很有用，當[ANYPAWN_pronoun]</li>
+    <li>linkage->這啟發了[ANYPAWN_objective]，後來[ANYPAWN_pronoun]</li>
+    <li>linkage->後來這派上了用場：[ANYPAWN_pronoun]</li>
     <li>linkage->利用這些知識，[ANYPAWN_pronoun]</li>
-    <li>linkage->[ANYPAWN_pronoun]發現這很有用，當[ANYPAWN_pronoun]</li>
+    <li>linkage->[ANYPAWN_pronoun]發現這很有用：[ANYPAWN_pronoun]</li>
     <li>linkage->這就是為什麼[ANYPAWN_pronoun]</li>
-    <li>linkage->在[worldname]上，[ANYPAWN_pronoun]使用了[ANYPAWN_possessive]洞察力和</li>
+    <li>linkage->在[worldname]上，[ANYPAWN_pronoun]運用了[ANYPAWN_possessive]洞察力：</li>
     <li>linkage->為了掌握它，[ANYPAWN_pronoun]前往[worldname]，在那裡[ANYPAWN_pronoun]</li>
     <li>notable_adjective->著名的</li>
     <li>notable_adjective->無名的</li>
@@ -1282,18 +1282,18 @@
     <li>nonphys_desc->[otherwordly_nonphys_desc]</li>
     <li>nonphys_desc->[technical_nonphys_desc]</li>
     <li>nonphys_desc->[academic_nonphys_desc]</li>
-    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[negative_physical_statement1]但[positive_physical_statement2]</li>
-    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[positive_physical_statement1]但[negative_physical_statement2]</li>
-    <li>physical_yet_statement(quality[greater_than]4)->[positive_physical_statement1]而且[positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[negative_physical_statement1]，但[positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[positive_physical_statement1]，但[negative_physical_statement2]</li>
+    <li>physical_yet_statement(quality[greater_than]4)->[positive_physical_statement1]，而且[positive_physical_statement2]</li>
     <li>physical_yet_statement(quality[less_than]2)->[negative_physical_statement1]。另外，[negative_physical_statement2]</li>
     <li>negative_physical_statement->[negative_physical_statement1]</li>
     <li>negative_physical_statement->[negative_physical_statement2]</li>
-    <li>negative_physical_statement1->鋸齒狀的淚痕破壞了牛皮封面</li>
+    <li>negative_physical_statement1->鋸齒狀的裂口破壞了小牛皮封面</li>
     <li>negative_physical_statement1->[author]的一名學生在前頁簽名</li>
     <li>negative_physical_statement1->上面覆蓋著一層酸味的膿液</li>
     <li>negative_physical_statement2->腐爛的封面黏著讀者的手</li>
-    <li>negative_physical_statement2->蛆蟲在傻瓜蓋下安了家，打開書時蒼蠅飛了出去</li>
-    <li>negative_physical_statement2->這些紙張似乎寫在破碎的羊皮紙上</li>
+    <li>negative_physical_statement2->蛆蟲在紙頁底下安了家，一翻開書蒼蠅便飛了出來</li>
+    <li>negative_physical_statement2->這些紙張像是破碎的羊皮紙</li>
     <li>negative_physical_statement2->紙張被紅色墨水浸透</li>
     <li>positive_physical_statement->[positive_physical_statement1]</li>
     <li>positive_physical_statement->[positive_physical_statement2]</li>
@@ -1301,10 +1301,10 @@
     <li>positive_physical_statement1->這些紙張由薄塑鋼衍生物製造而成</li>
     <li>positive_physical_statement1->每一頁都由彈性的鑽石形結構組成</li>
     <li>positive_physical_statement1->摸起來很溫暖</li>
-    <li>positive_physical_statement2->它帶有受人尊敬的核心世界出版社的風箏標誌——[coreworld]圖紙</li>
+    <li>positive_physical_statement2->它帶有受人尊敬的核心世界出版社的認證標章——[coreworld]圖紙</li>
     <li>positive_physical_statement2->頁面的邊緣仍未被切割</li>
     <li>positive_physical_statement2->半貴重塑膠表面閃閃發光</li>
-    <li>otherwordly_nonphys_desc->拿著[author]的圖紙時，房間在游泳</li>
+    <li>otherwordly_nonphys_desc->拿著[author]的圖紙時，只覺天旋地轉</li>
     <li>otherwordly_nonphys_desc->單是看著圖紙就讓讀者的頭昏腦脹</li>
     <li>otherwordly_nonphys_desc->看著圖紙，符文似乎在讀者的眼角移動</li>
     <li>otherwordly_nonphys_desc->竊竊私語瀰漫在[author]的圖紙周圍的區域</li>
@@ -1331,10 +1331,10 @@
     <li>smells->香水味</li>
     <li>smells->香氣</li>
     <li>scent->像葡萄桶的底部</li>
-    <li>scent->高級信息素</li>
+    <li>scent->高魅人費洛蒙</li>
     <li>scent->乳香</li>
     <li>scent->檀香</li>
-    <li>scent->甜果汁</li>
+    <li>scent->甜甜的爆炸鼠汁</li>
     <li>scent->閃耀世界香料</li>
     <li>scent->新鮮的高嵐樹種子</li>
     <li>conjunction->和</li>
@@ -1347,7 +1347,7 @@
     <li>author(p=4)->作家</li>
     <li>author->發明者</li>
     <li>author->創造者</li>
-    <li>author(p=2)->開發商</li>
+    <li>author(p=2)->開發者</li>
     <li>author(p=4)->設計師</li>
     <li>author->工程師</li>
     <li>author->技師</li>
@@ -1358,7 +1358,7 @@
     <li>author->工匠</li>
     <li>anAuthorDesc(p=2)->一個</li>
     <li>anAuthorDesc->一個年輕的</li>
-    <li>anAuthorDesc->一個舊的</li>
+    <li>anAuthorDesc->一個年邁的</li>
     <li>anAuthorDesc->一個受驚的</li>
     <li>anAuthorDesc->一個悲傷的</li>
     <li>anAuthorDesc->一個年老的</li>
@@ -1374,7 +1374,7 @@
     <li>anAuthorDesc->一個瘋狂的</li>
     <li>anAuthorDesc->一個不道德的</li>
     <li>anAuthorDesc->一個道德的</li>
-    <li>anAuthorDesc->一個不道德的</li>
+    <li>anAuthorDesc->一個沒有道德觀念的</li>
     <li>anAuthorDesc->一個陰暗的</li>
     <li>worldname->[glitterworld]</li>
     <li>worldname->[urbworld]</li>
@@ -1585,7 +1585,7 @@
     <li>schematic_container->小冊子</li>
     <li>schematic_container->包裹</li>
     <li>schematic_container->袋子</li>
-    <li>schematic_container->捆</li>
+    <li>schematic_container->捆包</li>
     <li>schematic_container->檔案</li>
     <li>schematic_container->文件包</li>
     <li>schematic_container->盒子</li>
@@ -1606,7 +1606,7 @@
     <li>physical_adjective->古老的</li>
     <li>physical_adjective->油膩的</li>
     <li>physical_adjective->溫暖的</li>
-    <li>physical_adjective->無知的</li>
+    <li>physical_adjective->笨重粗陋的</li>
     <li>physical_adjective->木製的</li>
     <li>physical_adjective->多刺的</li>
     <li>physical_adjective->燒焦的</li>
@@ -1619,7 +1619,7 @@
     <li>shows_synonym_verb->[shows_synonym_verb1]</li>
     <li>shows_synonym_verb->[shows_synonym_verb2]</li>
     <li>shows_synonym_verb1->描繪</li>
-    <li>shows_synonym_verb1->寫真</li>
+    <li>shows_synonym_verb1->刻畫</li>
     <li>shows_synonym_verb1->展示</li>
     <li>shows_synonym_verb1->呈現</li>
     <li>shows_synonym_verb1->顯示</li>
@@ -1627,10 +1627,10 @@
     <li>shows_synonym_verb2->概述</li>
     <li>shows_synonym_verb2->描述</li>
     <li>contain_verb->包含</li>
-    <li>contain_verb->裝著</li>
+    <li>contain_verb->載有</li>
     <li>contain_verb->帶有</li>
     <li>contain_verb->儲存</li>
-    <li>contain_verb->包住</li>
+    <li>contain_verb->收錄</li>
     <li>schematic_synonym->圖紙</li>
     <li>schematic_synonym->圖示</li>
     <li>schematic_synonym->藍圖</li>
@@ -1638,12 +1638,12 @@
     <li>schematic_synonym->原型</li>
     <li>schematic_synonym->產品規格</li>
     <li>schematic_synonym->指引</li>
-    <li>state_adjective->草稿的</li>
-    <li>state_adjective->完成的</li>
+    <li>state_adjective->初步的</li>
+    <li>state_adjective->已完成的</li>
     <li>state_adjective->半完成的</li>
-    <li>state_adjective->完結的</li>
+    <li>state_adjective->完整的</li>
     <li>diagram_type->插畫</li>
-    <li>diagram_type->描寫</li>
+    <li>diagram_type->描繪圖</li>
     <li>diagram_type->圖示</li>
     <li>diagram_type->藍圖</li>
     <li>diagram_type->資訊圖表</li>
@@ -1661,7 +1661,7 @@
     <li>device_synonym->發明</li>
     <li>device_synonym->發明</li>
     <li>device_synonym->小部件</li>
-    <li>device_synonym->創建</li>
+    <li>device_synonym->造物</li>
     <li>device_synonym->小工具</li>
     <li>device_synonym->夾具</li>
     <li>device_synonym->模組</li>
@@ -2047,28 +2047,28 @@
     <li>desc->[discussion]。\n\n[anecdote]。[production]。\n\n[quality_statement]。</li>
     <li>discussion->這本[textbook]記載關於[subject]的[useful_information][detail]</li>
     <li>discussion->這本[textbook]確立了作者在[subject]範疇的權威[detail]</li>
-    <li>discussion->那些尋找[subject][understanding_synonym]的人都讀過這本[notable_adjective][textbook][detail]</li>
-    <li>discussion->一本平平無奇的[textbook]記載著[subject][detail]</li>
+    <li>discussion->那些尋求[subject][understanding_synonym]的人都讀過這本[notable_adjective][textbook][detail]</li>
+    <li>discussion->一本標準化的[textbook]，主題是[subject][detail]</li>
     <li>discussion->一本記載著[subject]的初版[textbook][detail]</li>
     <li>detail->。其[precis_synonym]集中描述其主題的實用技巧</li>
     <li>detail->。這是一門複雜主題的[precis_synonym]</li>
     <li>detail->。[precis_synonym]提到，在[ANYPAWN_label]下筆的時候，其內容在該範疇是最尖端的知識</li>
     <li>detail->。在[note_location]上有一句話，「真正的[subject][students]絕不能忽略[ANYPAWN_label]的書」</li>
-    <li>students->學生</li>
+    <li>students->學習者</li>
     <li>students->愛好者</li>
     <li>students->從業人員</li>
     <li>detail->。它會循序漸進地帶你領悟其主題</li>
     <li>detail(quality[less_than]4)->，雖然作者在其主題上只是蜻蜓點水</li>
-    <li>detail(quality[greater_than]3)->。它對整合濃縮了主題的精華</li>
+    <li>detail(quality[greater_than]3)->。這本書對該主題有全面的論述</li>
     <li>detail->。作者在[ANYPAWN_possessive][precis_synonym]提到雖然世上有無數偽冒的複本，但這本絕對是正版</li>
-    <li>detail(quality[less_than]4)->，雖然試圖利用文字代替言語來傳達其想法是一項錯誤</li>
+    <li>detail(quality[less_than]4)->，不過試圖藉由虛構的對話來傳達理念，或許是個錯誤</li>
     <li>detail->。作者在[precis_synonym]的誇張用字並不影響表達其核心概念</li>
     <li>production->其[precis_synonym]提到這是在[worldname]上人手印刷的</li>
     <li>production->其[precis_synonym]提到[worldname]的一所大學將它納入必修教材當中</li>
-    <li>production->其[precis_synonym]提到，雖然這些資料本來是給[ANYPAWN_label]作個人筆記之用，但受人廣為流傳</li>
+    <li>production->其[precis_synonym]提到，雖然這些資料本來是給[ANYPAWN_label]作個人筆記之用，但已廣為流傳</li>
     <li>production->這本[textbook]的有用部分隱藏在生平簡介中</li>
     <li>production->[note_location]上的手寫[note]表明[worldname]印刷廠在[worldname]騷亂後關閉，因此這些後來的版本很少見</li>
-    <li>production->刻有的[note]說這本[textbook]的大部分副本在[worldname]事件期間丟失了</li>
+    <li>production->書中刻印的[note]說這本[textbook]的大部分副本在[worldname]事件期間丟失了</li>
     <li>production->[precis_synonym]清楚地表明，了解遠古科技資訊傳播技術的讀者傾向於避開這個[textbook]系列——但沒說為什麼</li>
     <li>production->從[note_location]可以明顯看出，[worldname]的[subject]信眾花了巨資印刷了這本書，然後廣泛分發</li>
     <li>production->[note_location]解釋這本書的早期版本是由[ANYPAWN_label][ANYPAWN_objective]自己手寫的</li>
@@ -2079,12 +2079,12 @@
     <li>quality_statement->[exterior_quality][page_quality]</li>
     <li>anecdote->鑑於[ANYPAWN_nameFull]的出生年份與本書的出版日期之間存在巨大差距，[ANYPAWN_pronoun]不太可能活著看到這本書出版</li>
     <li>anecdote->在[note_location]上，有人貼上了對此書的嚴厲評論</li>
-    <li>anecdote->[precis_synonym]顯示這本書通過了[urbworld]的公共圖書館系統</li>
-    <li>anecdote->根據 [note_location]，[ANYPAWN_nameFull] 因精通多種學科而聞名</li>
-    <li>anecdote->根據[note_location]，[worldname]的人們仍在談論[ANYPAWN_nameFull]並回憶起[ANYPAWN_possessive]對[subject]的愛</li>
+    <li>anecdote->[precis_synonym]顯示這本書曾在[urbworld]的公共圖書館系統中流通</li>
+    <li>anecdote->根據[note_location]，[ANYPAWN_nameFull]因精通多種學科而聞名</li>
+    <li>anecdote->根據[note_location]，[worldname]的人們仍在談論[ANYPAWN_nameFull]並回憶起[ANYPAWN_possessive]摯愛——[subject]</li>
     <li>anecdote->據[note_location]寫到，出版後不久，作者[ANYPAWN_nameFull]因一場不尋常的糾纏事故而喪生</li>
-    <li>anecdote->根據[precis_synonym]，[ANYPAWN_nameFull]在[coreworld]的學院裡整天都在教課。本書內容摘自[ANYPAWN_possessive]講座</li>
-    <li>anecdote->根據[precis_synonym]，[ANYPAWN_nameFull]對[subject]的了解非常有名，以至於人們會在街上叫停[ANYPAWN_objective]來詢問相關問題</li>
+    <li>anecdote->根據[precis_synonym]，[ANYPAWN_nameFull]在[coreworld]的學院裡把[ANYPAWN_possessive]日子都花在教課上。本書內容摘自[ANYPAWN_possessive]講座</li>
+    <li>anecdote->根據[precis_synonym]，[ANYPAWN_nameFull]對[subject]的了解非常有名，以至於人們會在街上叫住[ANYPAWN_objective]，向[ANYPAWN_objective]詢問相關問題</li>
     <li>anecdote->根據[note_location]，[ANYPAWN_nameFull]窮困潦倒，以極低的價格出售了該系列的版權</li>
     <li>anecdote->根據[note_location]，[ANYPAWN_nameFull]從出生起就失明，因此從未親眼目睹[ANYPAWN_possessive]書</li>
     <li>anecdote->根據[note_location]，[ANYPAWN_nameFull]的教科書初稿因有長達五十頁的離題而臭名昭著。接著第二版就被刪減了</li>
@@ -2135,20 +2135,20 @@
     <li>note->註腳</li>
     <li>note->尾註</li>
     <li>useful_information->有用的花絮訊息</li>
-    <li>useful_information->有用的信息</li>
+    <li>useful_information->有用的資訊</li>
     <li>useful_information->有趣的事實</li>
     <li>useful_information->有價值的見解</li>
     <li>useful_information->實際見解</li>
     <li>useful_information->有用的提示</li>
     <li>useful_information->資訊豐富的細節</li>
     <li>understanding_synonym->的知識</li>
-    <li>understanding_synonym->的自我提升</li>
-    <li>understanding_synonym->的理解</li>
+    <li>understanding_synonym->方面的自我提升</li>
+    <li>understanding_synonym->方面的理解</li>
     <li>understanding_synonym->的學問</li>
-    <li>understanding_synonym->的睿智</li>
+    <li>understanding_synonym->方面的睿智</li>
     <li>understanding_synonym->的專業知識</li>
     <li>understanding_synonym->的哲學</li>
-    <li>understanding_synonym->的道德</li>
+    <li>understanding_synonym->方面的道德</li>
     <li>notable_adjective->著名的</li>
     <li>notable_adjective->默默無聞的</li>
     <li>notable_adjective->標誌性的</li>
@@ -2165,16 +2165,16 @@
     <li>notable_adjective->閃耀世界的</li>
     <li>notable_adjective->原始的</li>
     <li>notable_adjective->裝飾性的</li>
-    <li>exterior_quality(quality[greater_than]4)->這本書的封面裝幀精美且</li>
-    <li>exterior_quality(quality[greater_than]4)->這本書是印刷藝術的傑作，光芒四射且</li>
-    <li>exterior_quality(quality[greater_than]4)->它的皮套很粗糙但</li>
-    <li>exterior_quality(quality[greater_than]4)->雖然封面很樸素，</li>
-    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->這本教科書已經過時了，但是</li>
+    <li>exterior_quality(quality[greater_than]4)->這本書的封面裝幀精美，且</li>
+    <li>exterior_quality(quality[greater_than]4)->這本書是印刷藝術的傑作，光芒四射，且</li>
+    <li>exterior_quality(quality[greater_than]4)->它的皮套很粗糙，但</li>
+    <li>exterior_quality(quality[greater_than]4)->雖然封面很樸素，但</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->這本教科書已經有些破舊，但是</li>
     <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->儘管是二手教科書，</li>
     <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->這本書有很多擁有者，但是</li>
     <li>exterior_quality(quality[less_than]2)->這本書的封面看起來很吸引人，但是</li>
-    <li>exterior_quality(quality[less_than]2)->有人撕掉了這本書的前三分之一而</li>
-    <li>exterior_quality(quality[less_than]2)->蓋子浸在有強烈氣味的液體中，</li>
+    <li>exterior_quality(quality[less_than]2)->有人撕掉了這本書的前三分之一，而且</li>
+    <li>exterior_quality(quality[less_than]2)->封面浸過氣味強烈的液體，</li>
     <li>exterior_quality(quality[less_than]2)->乍看這本書沒有什麼問題，但是</li>
     <li>page_quality->紙張[page_condition]</li>
     <li>page_condition(quality[greater_than]4)->[page_excellent]</li>
@@ -2182,18 +2182,18 @@
     <li>page_condition(quality[less_than]2)->[page_awful]</li>
     <li>page_excellent->狀態極佳，就好像從未被碰過一樣</li>
     <li>page_excellent->狀況良好</li>
-    <li>page_excellent->是原始的</li>
+    <li>page_excellent->嶄新如初</li>
     <li>page_excellent->明亮乾淨</li>
     <li>page_excellent->保存得非常完好</li>
     <li>page_decent->狀況良好</li>
     <li>page_decent->清晰可辨，只是皺巴巴的</li>
     <li>page_decent->完全可讀</li>
     <li>page_decent->還不錯，只是有點劃痕</li>
-    <li>page_awful->像寫在破碎的羊皮紙上</li>
+    <li>page_awful->像是破碎的羊皮紙</li>
     <li>page_awful->受到嚴重損壞</li>
     <li>page_awful->被深色物質染色</li>
     <li>page_awful->難以辨認</li>
-    <li>page_awful->用難以辨認的手寫註釋</li>
+    <li>page_awful->被人用難以辨認的字跡寫上註釋</li>
     <li>worldname->[glitterworld]</li>
     <li>worldname->[urbworld]</li>
     <li>worldname->[deadworld]</li>
@@ -2279,7 +2279,7 @@
     <li>glassworld->耶哈索</li>
     <li>glitterworld->卡塔納IV</li>
     <li>glitterworld->阿門-太</li>
-    <li>glitterworld->索菲婭蒙達 </li>
+    <li>glitterworld->索菲婭蒙達</li>
     <li>glitterworld->羅吉亞</li>
     <li>glitterworld->兀未亞</li>
     <li>glitterworld->裏海</li>

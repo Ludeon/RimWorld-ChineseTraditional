@@ -40,38 +40,38 @@
     <li>subject(p=8)->[TalkTopicLight]</li>
   -->
   <BuildRapport.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef][toldastoryabout]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]對[RECIPIENT_nameDef][toldastoryabout][subject]。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]說了關於[subject]的事。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]述說有關[subject]的事。</li>
     <li>r_logentry->[INITIATOR_nameDef]鼓勵[RECIPIENT_nameDef][talkabout]關於[subject]的事。</li>
     <li>r_logentry->[INITIATOR_nameDef]引導[RECIPIENT_nameDef][talkabout]關於[subject]的事。</li>
     <li>r_logentry->[INITIATOR_nameDef]表示對[RECIPIENT_nameDef]的[PersonalCharacteristic]很有興趣。</li>
     <li>r_logentry->[INITIATOR_nameDef]詢問了[RECIPIENT_nameDef]關於[RECIPIENT_possessive][PersonalCharacteristic]的事。</li>
-    <li>toldastoryabout(p=2)->說了一個有關[subject]的故事</li>
-    <li>toldastoryabout->說了一個有關[subject]的趣事</li>
-    <li>toldastoryabout->說了一個關於[subject]的事</li>
-    <li>toldastoryabout->說了一個有關[subject]的往事</li>
-    <li>toldastoryabout->說了一個有關[subject]的家庭故事</li>
-    <li>toldastoryabout->說了一個有關[subject]的兒時回憶</li>
-    <li>toldastoryabout->提到了一則有關[subject]的傳聞</li>
+    <li>toldastoryabout(p=2)->說了一個故事，主題是</li>
+    <li>toldastoryabout->說了一個好笑的故事，主題是</li>
+    <li>toldastoryabout->說了一個真摯的故事，主題是</li>
+    <li>toldastoryabout->說了一段往事，主題是</li>
+    <li>toldastoryabout->說了一個家族故事，主題是</li>
+    <li>toldastoryabout->說了一個童年故事，主題是</li>
+    <li>toldastoryabout->提到一則軼事，主題是</li>
     <li>talkabout->說說</li>
     <li>talkabout->提起</li>
     <li>talkabout->討論</li>
-    <li>talkabout->提出</li>
+    <li>talkabout->問起</li>
     <li>talkabout->想想</li>
-    <li>talkabout->考慮</li>
-    <li>subject->家鄉</li>
-    <li>subject->朋友</li>
-    <li>subject->跳槽</li>
-    <li>subject->結識新朋友</li>
-    <li>subject->遇到生面孔</li>
-    <li>subject->傳聞</li>
-    <li>subject->過去</li>
-    <li>subject->未來</li>
-    <li>subject->生活</li>
+    <li>talkabout->尋找共同點，聊聊</li>
+    <li>subject->這個殖民地</li>
+    <li>subject->這個社群</li>
+    <li>subject->加入殖民地</li>
+    <li>subject->轉換陣營</li>
+    <li>subject->結交朋友</li>
+    <li>subject->認識新的人</li>
+    <li>subject->重新考慮[RECIPIENT_possessive]想法</li>
+    <li>subject->重新思考[RECIPIENT_possessive]效忠對象</li>
     <li>subject->健康</li>
-    <li>subject->家人</li>
-    <li>subject(p=4)->[RECIPIENT_possessive]想法</li>
+    <li>subject->未來</li>
+    <li>subject->放下過去</li>
+    <li>subject(p=4)->[ConceptPositive]</li>
     <li>subject(p=2)->[INITIATOR_possessive][PersonalCharacteristic]</li>
     <li>subject(p=8)->[TalkTopicLight]</li>
   </BuildRapport.logRulesInitiator.rulesStrings>
@@ -85,8 +85,8 @@
     <li>goodthing->free, fresh [Vegetable]s</li>
   -->
   <RecruitAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]說服[RECIPIENT_nameDef]加入。</li>
-    <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]承諾了[goodthing]，並說服[RECIPIENT_objective]加入。</li>
+    <li>r_logentry->[INITIATOR_nameDef]邀請[RECIPIENT_nameDef]加入。</li>
+    <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]承諾了[goodthing]，並邀請[RECIPIENT_objective]加入。</li>
     <li>goodthing(p=15)->[ConceptPositive]</li>
     <li>goodthing->免費、新鮮的[Vegetable]</li>
   </RecruitAttempt.logRulesInitiator.rulesStrings>
@@ -104,13 +104,13 @@
     <li>freedom->self-determination</li>
   -->
   <SparkJailbreak.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef]說了美好的[freedom]，並提供越獄的手段。</li>
-    <li>r_logentry->[INITIATOR_nameDef]說了關於[TerrainFeature]的美好，並提供自由。</li>
+    <li>r_logentry->[INITIATOR_nameDef]說起了[freedom]的美好，並提供越獄的手段。</li>
+    <li>r_logentry->[INITIATOR_nameDef]說起了[TerrainFeature]的美好，並提供自由。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]展示如何越獄，並承諾了[freedom]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]安保正鬆散，並煽動越獄。</li>
+    <li>r_logentry->[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]守備鬆散，並慫恿越獄。</li>
     <li>freedom->自由</li>
-    <li>freedom->時機</li>
-    <li>freedom->家鄉</li>
+    <li>freedom->機會</li>
+    <li>freedom->家園</li>
     <li>freedom->自由意志</li>
   </SparkJailbreak.logRulesInitiator.rulesStrings>
   

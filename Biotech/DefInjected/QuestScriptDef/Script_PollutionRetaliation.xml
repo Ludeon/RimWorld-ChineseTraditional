@@ -14,8 +14,8 @@
     <li>retaliationLetterLabel(senderIsNull==False)->[sender_faction_pawnSingular]的廢料袋反擊</li>
     <li>retaliationLetterLabel(senderIsNull==False,sender_royalInCurrentFaction==False)->[sender_nameDef]的廢料袋反擊</li>
     <li>retaliationLetterText(senderIsNull==True)->你拋到地圖外的廢料袋並非無人知曉。鄰居們生氣得要向你的基地發射裝滿廢料袋的運輸艙作為反擊。\n\n如果廢料袋沒被冷凍，就會隨時間逐漸分解，污染周圍的地帶。</li>
-    <li>retaliationLetterText(sender_factionLeader==True)->[sender_faction_name]的[sender_faction_leaderTitle]，[sender_nameFull]投訴你魯莽地拋棄到地圖外的廢料袋危害到[sender_possessive]派系。作為報復，[sender_pronoun]要用運輸艙把廢料袋投到你那。\n\n如果廢料袋沒被冷凍，就會隨時間逐漸分解，污染周圍的地帶。</li>
-    <li>retaliationLetterText(sender_royalInCurrentFaction==True)->[sender_faction_name]的[sender_faction_leaderTitle]，[sender_nameFull]投訴你魯莽地拋棄到地圖外的廢料袋危害到[sender_possessive]派系，且自問有權利向你報復。[sender_pronoun]要用運輸艙把廢料袋投到你那。\n\n如果廢料袋沒被冷凍，就會隨時間逐漸分解，污染周圍的地帶。</li>
+    <li>retaliationLetterText(sender_factionLeader==True)->[sender_faction_name]的[sender_faction_leaderTitle][sender_nameFull]投訴你魯莽地拋棄到地圖外的廢料袋危害到[sender_possessive]派系。作為報復，[sender_pronoun]要用運輸艙把廢料袋投到你那。\n\n如果廢料袋沒被冷凍，就會隨時間逐漸分解，污染周圍的地帶。</li>
+    <li>retaliationLetterText(sender_royalInCurrentFaction==True)->[sender_faction_name]的[sender_faction_leaderTitle][sender_nameFull]投訴你魯莽地拋棄到地圖外的廢料袋危害到[sender_possessive]派系，且[sender_pronoun]認為[sender_pronoun]基於榮譽必須報復。[sender_pronoun]要用運輸艙把廢料袋投到你那。\n\n如果廢料袋沒被冷凍，就會隨時間逐漸分解，污染周圍的地帶。</li>
   </PollutionRetaliation.questContentRules.rulesStrings>
   <!-- EN:
     <li>questDescription->pollutionretaliation</li>

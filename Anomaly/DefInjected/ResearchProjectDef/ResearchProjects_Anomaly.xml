@@ -17,7 +17,7 @@
     <li>subject->高等心靈儀式</li>
     <li>subject_story->被帶入邪教圈</li>
     <li>subject_story->遇到了一位流亡的邪教大師，他高興地吹噓自己的祕密</li>
-    <li>subject_story->加深了[ANYPAWN_pronoun]對儀式獻祭的理解</li>
+    <li>subject_story->增進了[ANYPAWN_possessive]儀式獻祭知識</li>
     <li>subject_story->被任命爲九號大學的精神史教授</li>
     <li>subject_gerund->進行高等心靈儀式</li>
   </AdvancedPsychicRituals.generalRules.rulesStrings>
@@ -65,7 +65,7 @@
     <li>subject_story->研究了霍拉克斯邪教徒的儀式</li>
     <li>subject_story->重建了原始祭壇</li>
     <li>subject_story->建立了心靈溝通的基礎</li>
-    <li>subject_story->在某個死寂世界觀看了一場失敗的虛空挑釁儀式</li>
+    <li>subject_story->在某個死亡世界觀看了一場失敗的虛空挑釁儀式</li>
     <li>subject_story->與沙漠柱頂上的遠古科技碎片進行了交流</li>
     <li>subject_gerund->進行心靈儀式</li>
     <li>subject_gerund->建立儀式點</li>
@@ -157,7 +157,7 @@
     <li>subject->生化鐵氧體武器</li>
     <li>subject_story->曾在遠古科技小行星上的鑽井設備工作</li>
     <li>subject_story->研究了奇特材料的燃點</li>
-    <li>subject_story->加入了中古世界武器公司的研究部門</li>
+    <li>subject_story->加入了軍事世界武器公司的研究部門</li>
     <li>subject_story->在遠古科技沙漠中清除生物地雷</li>
     <li>subject_gerund->建造生化鐵氧體武器</li>
   </BioferriteIgnition.generalRules.rulesStrings>
@@ -180,8 +180,8 @@
     <li>subject_story->學會了獨特的塑造和雕刻技術</li>
     <li>subject_story->受過熱成型的訓練</li>
     <li>subject_story->曾在奇特材料鑄造廠工作</li>
-    <li>subject_story->曾幫助過一名遠古科技材料科學家 </li>
-    <li>subject_story->研究了遠古科技文物的結構</li>
+    <li>subject_story->曾幫助過一名遠古科技材料科學家</li>
+    <li>subject_story->研究了遠古科技文物的形成</li>
     <li>subject_gerund->塑型生化鐵氧體</li>
   </BioferriteShaping.generalRules.rulesStrings>
   
@@ -220,7 +220,7 @@
   -->
   <BloodRain.generalRules.rulesStrings>
     <li>subject->血雨</li>
-    <li>subject_story->調查了有關有機降水的古老自然神論傳說</li>
+    <li>subject_story->調查了關於有機物降水的古老自然神論傳說</li>
     <li>subject_story->研究了受憤怒煎熬者的神經通路</li>
     <li>subject_story->取樣了九號超凡世界上的心靈液體流向</li>
     <li>subject_story->被心靈液體之雨淋到，內心充滿無法控制的怒火</li>
@@ -339,7 +339,7 @@
     <li>subject->生化鐵氧體閃焰彈</li>
     <li>subject->短期照明</li>
     <li>subject_story->研究了不可見電磁波譜</li>
-    <li>subject_story->致殘了實驗受試者的視覺中樞</li>
+    <li>subject_story->使受試者的視覺中樞失去功能</li>
     <li>subject_story->研究了夜間世界動物群的生物發光機制</li>
     <li>subject_story->調查並縮小了遠古分子能量釋放的電磁波譜</li>
     <li>subject_gerund->暫時提升能見度</li>
@@ -387,7 +387,7 @@
     <li>subject_story->曾在監獄世界的研究機構工作</li>
     <li>subject_story->曾被囚禁在監獄世界</li>
     <li>subject_story->曾與遊擊隊運動合作，破壞拘留設施</li>
-    <li>subject_story->在恐龍世界連鎖店中建造肉類加工廠</li>
+    <li>subject_story->在恐龍世界星鏈中建造肉類加工廠</li>
     <li>subject_gerund->收容實體</li>
     <li>subject_gerund->建造實體收容設施</li>
   </EntityContainment.generalRules.rulesStrings>
@@ -448,7 +448,7 @@
   -->
   <GhoulInfusion.generalRules.rulesStrings>
     <li>subject->創造食屍鬼</li>
-    <li>subject_story->為都市世界衝突提供被定罪的監獄世界居民</li>
+    <li>subject_story->為都市世界衝突提供監獄世界的死囚</li>
     <li>subject_story->將遠古分子注射軍事化，作為實驗性計畫的一部分</li>
     <li>subject_story->在死寂世界的廢墟中研究了野生活屍</li>
     <li>subject_gerund->將遠古科技碎片注入活人體內</li>
@@ -492,8 +492,8 @@
   -->
   <InsanityWeaponry.generalRules.rulesStrings>
     <li>subject->遠古科技狂暴武器</li>
-    <li>subject_story->在[ANYPAWN_possessive]論文探索了心靈戰爭</li>
-    <li>subject_story->看著帝國軍營的潰敗，見識到了恐懼的價值</li>
+    <li>subject_story->在[ANYPAWN_possessive]論文探索了心理戰</li>
+    <li>subject_story->看著一個帝國步兵營潰逃，體會到恐懼的價值</li>
     <li>subject_story->曾在遠古科技受害者的庇護所工作</li>
     <li>subject_story->活體解剖了被遠古分子寄生的野生動物，以了解遠古分子對哺乳類大腦的影響</li>
     <li>subject_gerund->將遠古科技重組為可導致精神錯亂的武器</li>
@@ -513,7 +513,7 @@
   -->
   <JuggernautSerum.generalRules.rulesStrings>
     <li>subject->強力血清</li>
-    <li>subject_story->在被發現使用強力血清後，被禁止參與核心世界聯盟賽</li>
+    <li>subject_story->被禁止參與核心世界聯盟賽，因為[ANYPAWN_pronoun]被發現替隊伍使用強力血清</li>
     <li>subject_story->在彈藥用完時，給了士兵強力血清</li>
     <li>subject_story->研究了契約建築行業中的血清使用情況</li>
     <li>subject_story->掉進一桶強力血清中</li>
@@ -534,9 +534,9 @@
   -->
   <MetalbloodSerum.generalRules.rulesStrings>
     <li>subject->鐵血血清</li>
-    <li>subject_story->研究了用於中古世界裝甲的反應性液體</li>
+    <li>subject_story->研究了用於軍事世界裝甲的反應性液體</li>
     <li>subject_story->是血液置換技術的早期先驅</li>
-    <li>subject_story->在一個荒涼的死寂世界發現了一個鐵血分配器。</li>
+    <li>subject_story->在一個荒涼的死寂世界發現了一台鐵血配發機</li>
     <li>subject_story->部署了噴火槍來對抗使用鐵血的民兵</li>
     <li>subject_gerund->合成鐵血血清</li>
   </MetalbloodSerum.generalRules.rulesStrings>
@@ -679,9 +679,9 @@
   <ProximityDetector.generalRules.rulesStrings>
     <li>subject->近距偵測器</li>
     <li>subject->動態感測器</li>
-    <li>subject_story->觀看了古老的娛樂捲軸，並受到啟發</li>
+    <li>subject_story->觀看了古老的娛樂影片，並受到啟發</li>
     <li>subject_story->製作了簡易的PSI硬化裝置原型</li>
-    <li>subject_story->維護了某個死寂世界哨站的早期預警系統</li>
+    <li>subject_story->維護了某個死亡世界哨站的早期預警系統</li>
     <li>subject_story->研究了用於跨系統模式檢測的多頻掃描器</li>
     <li>subject_gerund->揭露不可見的事物</li>
     <li>subject_gerund->偵測隱形生物</li>
@@ -770,13 +770,13 @@
   -->
   <SkipAbductionPlayer.generalRules.rulesStrings>
     <li>subject->心靈綁架</li>
-    <li>subject->跳過綁架</li>
+    <li>subject->折躍綁架</li>
     <li>subject_story->目睹了某人企圖綁架一名帝國貴族</li>
-    <li>subject_story->被泥鼴人拾荒者贖回</li>
+    <li>subject_story->被泥鼴人拾荒者擄走勒贖</li>
     <li>subject_story->看到了一場邪教領袖執行失敗的易位儀式</li>
     <li>subject_story->研究了由遠古科技介導的跨空間轉移</li>
     <li>subject_gerund->透過心靈儀式綁架敵人</li>
-    <li>subject_gerund->進行跳過綁架的儀式</li>
+    <li>subject_gerund->進行折躍綁架的儀式</li>
   </SkipAbductionPlayer.generalRules.rulesStrings>
   
   <!-- EN: sleep suppressor -->
@@ -794,11 +794,11 @@
     <li>subject_gerund->suppressing sleep with archotech</li>
   -->
   <SleepSuppressor.generalRules.rulesStrings>
-    <li>subject->睡眠抑制器</li>
+    <li>subject->睡眠抑制</li>
     <li>subject_story->研究了工廠勞工睡眠剝奪的情況</li>
     <li>subject_story->研究了帝國士兵使用興奮劑的情況</li>
     <li>subject_story->研究了各種遠古力場對人類意識的影響</li>
-    <li>subject_story->曾在閃耀世界的不眠實驗室工作，另一邊廂富人則醉生夢死</li>
+    <li>subject_story->曾在閃耀世界的長眠實驗室工作，富人在那裡於夢中度過一生</li>
     <li>subject_story->曾在監獄世界的勞動營負責演奏起床號</li>
     <li>subject_gerund->用遠古科技建造睡眠抑制器</li>
     <li>subject_gerund->用遠古科技抑制睡眠</li>
@@ -842,9 +842,9 @@
   <SummonFleshbeastsPlayer.generalRules.rulesStrings>
     <li>subject->召喚血肉獸</li>
     <li>subject_story->閱讀了有關生命起源的古老典籍</li>
-    <li>subject_story->親身經歷過在薩黑的爆炸鼠自然生成的情況</li>
+    <li>subject_story->親眼目睹薩黑的爆炸鼠自然發生</li>
     <li>subject_story->觀看了一部關於血肉融合的古老電影，並受到啟發</li>
-    <li>subject_story->研究了有機融合中的意識轉移和分離。</li>
+    <li>subject_story->研究了有機融合中的意識轉移和分離</li>
     <li>subject_story->看到了一個在地下遇到可怕野獸的泥鼴人社群</li>
     <li>subject_gerund->召喚血肉獸</li>
     <li>subject_gerund->進行召喚血肉獸的儀式</li>
@@ -876,7 +876,7 @@
   <!-- EN: draw shamblers -->
   <SummonShamblers.label>召喚蹣步者</SummonShamblers.label>
   <!-- EN: Perform a psychic ritual which will draw a horde of animated corpses. While hostile, the corpses won't attack your colony directly. They can be captured for study. -->
-  <SummonShamblers.description>進行心靈儀式，吸引一群活動屍體。在充滿敵意的情況下，這些屍體不會直接攻擊你的殖民地。可以捕捉他們進行研究。</SummonShamblers.description>
+  <SummonShamblers.description>進行心靈儀式，吸引一群活動屍體。雖然這些屍體懷有敵意，但不會直接攻擊你的殖民地。可以捕捉他們進行研究。</SummonShamblers.description>
   <!-- EN:
     <li>subject->shambler summoning rituals</li>
     <li>subject_story->studied the necrocults of the deadworlds, from the safety of a university library</li>
@@ -891,7 +891,7 @@
     <li>subject_story->在安全的大學圖書館裡，研究了死寂世界的死靈邪教</li>
     <li>subject_story->收集了關於蹣步者攻擊的故事</li>
     <li>subject_story->研究了死去生物中絲狀遠古分子的形成方式</li>
-    <li>subject_story->以死寂世界的策展人身分，見識了各種奇怪的東西</li>
+    <li>subject_story->以死亡世界管理員的身分，見識了各種奇怪的東西</li>
     <li>subject_gerund->召喚蹣步者</li>
     <li>subject_gerund->透過儀式召喚蹣步者</li>
   </SummonShamblers.generalRules.rulesStrings>

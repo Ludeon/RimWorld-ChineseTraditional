@@ -34,7 +34,7 @@
     <li>tale_noun->俘獲[PRISONER_nameDef]</li>
     <li>image->[CAPTURER_nameFull][circumstance_group]俘獲了[PRISONER_nameFull]</li>
     <li>image->[CAPTURER_nameFull][circumstance_group]捆綁住[PRISONER_nameFull]的雙手</li>
-    <li>image->[CAPTURER_nameFull][circumstance_group]俘虜並毆打[PRISONER_nameFull]</li>
+    <li>image->[CAPTURER_nameFull][circumstance_group]毆打[PRISONER_nameFull]，並俘虜了[PRISONER_objective]</li>
     <li>circumstance_phrase->趁[PRISONER_pronoun]摔倒在地時</li>
     <li>circumstance_phrase->在[PRISONER_pronoun]痛苦得蜷曲身體時</li>
     <li>circumstance_phrase->迅速專業地</li>
@@ -44,7 +44,7 @@
     <li>circumstance_phrase->語帶嘲諷地</li>
     <li>desc_sentence->[CAPTURER_nameDef]用支配者般的眼神直盯著[PRISONER_nameDef]。</li>
     <li>desc_sentence->[PRISONER_nameDef]受傷了而且似乎很痛苦。</li>
-    <li>desc_sentence->[PRISONER_nameDef]失去了對自己命運的掌控權。</li>
+    <li>desc_sentence->[PRISONER_nameDef]看起來已經接受了[PRISONER_possessive]命運。</li>
     <li>desc_sentence->[PRISONER_nameDef]為自己的失敗發出憤怒的咆嘯。</li>
     <li>desc_sentence->[CAPTURER_nameDef]正在毆打[PRISONER_nameDef]以制服[PRISONER_objective]。</li>
     <li>desc_sentence->[CAPTURER_nameDef]狠狠扭轉[PRISONER_nameDef]的耳朵。</li>
@@ -77,7 +77,7 @@
   -->
   <DidSurgery.rulePack.rulesStrings>
     <li>tale_noun->[SURGEON_nameDef]為[PATIENT_nameDef]的手術執刀</li>
-    <li>tale_noun->[SURGEON_nameDef]將進行[PATIENT_nameDef]的手術</li>
+    <li>tale_noun->[SURGEON_nameDef]對[PATIENT_nameDef]進行手術</li>
     <li>tale_noun->[PATIENT_nameDef]的手術</li>
     <li>image->[SURGEON_nameFull]對[PATIENT_nameFull]進行麻醉，[circumstance_group]</li>
     <li>image->[SURGEON_nameFull]在手術中深深鑽進[PATIENT_nameFull]的體內，[circumstance_group]</li>
@@ -88,7 +88,7 @@
     <li>circumstance_phrase->用的是湊合但有效的工具</li>
     <li>desc_sentence->[SURGEON_nameDef]滿頭大汗。</li>
     <li>desc_sentence->[SURGEON_nameDef]看起來非常專注於手術。</li>
-    <li>desc_sentence->[SURGEON_nameDef]的臉上沾著一抹血漬。</li>
+    <li>desc_sentence->[SURGEON_nameDef]把血漬抹到了[SURGEON_possessive]臉上。</li>
     <li>desc_sentence->[PATIENT_nameDef]正在顫抖和扭動。</li>
   </DidSurgery.rulePack.rulesStrings>
   
@@ -125,32 +125,32 @@
   -->
   <ExecutedPrisoner.rulePack.rulesStrings>
     <li>tale_noun->[EXECUTIONER_nameDef]正在處決[PRISONER_nameDef]</li>
-    <li>tale_noun->[PRISONER_nameDef]將被處決[EXECUTIONER_nameDef]</li>
+    <li>tale_noun->[PRISONER_nameDef]被[EXECUTIONER_nameDef]處決</li>
     <li>tale_noun->[PRISONER_nameDef]的處刑</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]處決了[PRISONER_nameFull]</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]了結了[PRISONER_nameFull]的性命</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]準備好對[PRISONER_nameFull]行刑</li>
     <li>image->[EXECUTIONER_nameFull][circumstance_group]走進牢房，準備對[PRISONER_nameFull]行刑</li>
-    <li>circumstance_phrase->當[PRISONER_pronoun]在地上打滾時</li>
+    <li>circumstance_phrase->趁[PRISONER_pronoun]在地上打滾時</li>
     <li>circumstance_phrase->在[PRISONER_pronoun]痛苦得蜷曲身體時</li>
-    <li>circumstance_phrase->當[PRISONER_pronoun]聲嘶力竭的痛哭時</li>
+    <li>circumstance_phrase->在[PRISONER_pronoun]聲嘶力竭的痛哭時</li>
     <li>circumstance_phrase->迅速專業地</li>
     <li>circumstance_phrase->生澀地</li>
     <li>circumstance_phrase->明顯過度用力地</li>
     <li>circumstance_phrase->樂在其中地</li>
     <li>circumstance_phrase->語帶嘲諷地</li>
-    <li>circumstance_phrase->眼中含淚地</li>
+    <li>circumstance_phrase->在[EXECUTIONER_possessive]眼中含著淚水時</li>
     <li>circumstance_phrase->表情冷漠地</li>
-    <li>circumstance_phrase->刻意造成不必要的疼痛</li>
+    <li>circumstance_phrase->以刻意造成不必要疼痛的方式</li>
     <li>circumstance_phrase->心不在焉地</li>
     <li>circumstance_phrase->為了彰顯正義</li>
     <li>desc_sentence->[EXECUTIONER_nameDef]滿頭大汗。</li>
     <li>desc_sentence->[EXECUTIONER_nameDef]流出了一點口水。</li>
-    <li>desc_sentence->[EXECUTIONER_nameDef]的臉上沾著一抹血漬。</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef]把血漬抹到了[EXECUTIONER_possessive]臉上。</li>
     <li>desc_sentence->[PRISONER_nameDef]正在顫抖和扭動。</li>
-    <li>desc_sentence->[PRISONER_nameDef]看起來完全釋懷了。</li>
-    <li>desc_sentence->[PRISONER_nameDef]闔上雙眼，似乎在向某種超越一切的力量乞求。</li>
-    <li>desc_sentence->[PRISONER_nameDef]擺出一副無所謂的態度。</li>
+    <li>desc_sentence->[PRISONER_nameDef]看起來已徹底放棄。</li>
+    <li>desc_sentence->[PRISONER_nameDef]闔上[PRISONER_possessive]雙眼，似乎在向某種超越一切的力量乞求。</li>
+    <li>desc_sentence->[PRISONER_nameDef]一臉不屈。</li>
   </ExecutedPrisoner.rulePack.rulesStrings>
   
   <!-- EN: animal hunted -->
@@ -171,17 +171,17 @@
   -->
   <Hunted.rulePack.rulesStrings>
     <li>tale_noun->[HUNTER_nameDef]正在狩獵[PREY_nameDef]</li>
-    <li>tale_noun->[PREY_nameDef]正被狩獵[HUNTER_nameDef]</li>
+    <li>tale_noun->[PREY_nameDef]正被[HUNTER_nameDef]狩獵</li>
     <li>tale_noun->[HUNTER_nameDef]狩獵成功</li>
-    <li>image->[circumstance_group]被[HUNTER_nameFull]狩獵了</li>
-    <li>image->[HUNTER_nameFull]趁[circumstance_group]從遠處悄悄接近[PREY_nameFull]</li>
-    <li>image->[HUNTER_nameFull]趁[circumstance_group]狩獵了[PREY_nameFull]</li>
-    <li>circumstance_phrase->[PREY_nameDef]放鬆警惕時</li>
-    <li>circumstance_phrase->[PREY_nameDef]遷徙時</li>
-    <li>circumstance_phrase->[PREY_nameDef]覓食時</li>
+    <li>image->[HUNTER_nameFull][circumstance_group]狩獵[PREY_nameFull]</li>
+    <li>image->[HUNTER_nameFull][circumstance_group]獵殺[PREY_nameFull]</li>
+    <li>image->[HUNTER_nameFull][circumstance_group]從遠處悄悄接近[PREY_nameFull]</li>
+    <li>circumstance_phrase->在[PREY_nameDef]放鬆警惕時</li>
+    <li>circumstance_phrase->在[PREY_nameDef]遷徙時</li>
+    <li>circumstance_phrase->在[PREY_nameDef]覓食時</li>
     <li>desc_sentence->[PREY_nameDef]似乎渾然不覺。</li>
     <li>desc_sentence->[HUNTER_nameDef]緊緊抓著[HUNTER_possessive]武器。</li>
-    <li>desc_sentence->[PREY_nameDef]張望四周，似乎察覺到什麼不對勁。</li>
+    <li>desc_sentence->[PREY_nameDef]張望四周，[PREY_pronoun]似乎察覺到什麼不對勁。</li>
   </Hunted.rulePack.rulesStrings>
   
   <!-- EN: colonist kidnapped -->
@@ -220,10 +220,10 @@
     <li>circumstance_phrase->明顯過度用力地</li>
     <li>circumstance_phrase->樂在其中地</li>
     <li>circumstance_phrase->語帶嘲諷地</li>
-    <li>circumstance_phrase->渾身沾滿血跡和沙塵</li>
-    <li>desc_sentence->[VICTIM_nameDef]看起來完全釋懷了。</li>
-    <li>desc_sentence->[VICTIM_nameDef]闔上雙眼，似乎在向某種超越一切的力量乞求。</li>
-    <li>desc_sentence->[VICTIM_nameDef]擺出一副無所謂的態度。</li>
+    <li>circumstance_phrase->帶著滿身血跡和沙塵</li>
+    <li>desc_sentence->[VICTIM_nameDef]看起來已徹底放棄。</li>
+    <li>desc_sentence->[VICTIM_nameDef]闔上[VICTIM_possessive]雙眼，似乎在向某種超越一切的力量乞求。</li>
+    <li>desc_sentence->[VICTIM_nameDef]一臉不屈。</li>
     <li>desc_sentence->[VICTIM_nameDef]恐懼而且憤怒的嘶吼著。</li>
     <li>desc_sentence->[VICTIM_nameDef]看上去疲憊不堪。</li>
     <li>desc_sentence->[VICTIM_nameDef]渾身傷痕。</li>
@@ -264,26 +264,26 @@
     <li>tale_noun->[VICTIM_nameDef]被[KILLER_nameDef]殺了</li>
     <li>tale_noun->[KILLER_nameDef]出手殺死[VICTIM_nameDef]</li>
     <li>tale_noun->[VICTIM_nameDef]之死</li>
-    <li>image->[VICTIM_nameFull]being killed by[KILLER_nameFull][circumstance_group]</li>
-    <li>image->[KILLER_nameFull]killing[VICTIM_nameFull][circumstance_group]</li>
-    <li>image->[KILLER_nameFull]ending[VICTIM_nameFull]'s life[circumstance_group]</li>
-    <li>image->[KILLER_nameFull]brutally murdering[VICTIM_nameFull][circumstance_group]</li>
-    <li>image->[VICTIM_nameFull]being killed[circumstance_group]</li>
+    <li>image->[VICTIM_nameFull]被[KILLER_nameFull][circumstance_group]殺死</li>
+    <li>image->[KILLER_nameFull][circumstance_group]殺死[VICTIM_nameFull]</li>
+    <li>image->[KILLER_nameFull][circumstance_group]了結[VICTIM_nameFull]的性命</li>
+    <li>image->[KILLER_nameFull][circumstance_group]殘忍謀殺[VICTIM_nameFull]</li>
+    <li>image->[VICTIM_nameFull]被[circumstance_group]殺害</li>
     <li>circumstance_phrase->毫無悲憫地</li>
     <li>circumstance_phrase->冷酷地</li>
     <li>circumstance_phrase->憤怒而激動地</li>
     <li>circumstance_phrase->神速而精確地</li>
     <li>circumstance_phrase->毫無感情地</li>
-    <li>circumstance_phrase->基於必要之惡地</li>
+    <li>circumstance_phrase->無可奈何地</li>
     <li>circumstance_phrase->畏畏縮縮地</li>
     <li>desc_sentence->太陽落在他們身後，象徵著事件的迴聲。</li>
-    <li>desc_sentence->[Quantity_adjphrase]頭[Animal]目睹了這一幕。</li>
+    <li>desc_sentence->[Quantity_adjphrase]隻[Animal]目睹了這一幕。</li>
     <li>desc_sentence->一名[PersonJob]在[side_position]沉默的見證了這一幕。</li>
     <li>desc_sentence->鮮血在[VICTIM_nameDef]的身邊聚集成一灘血池。</li>
     <li>desc_sentence->生氣從[VICTIM_nameDef]的眼神中逐漸流逝殆盡。</li>
-    <li>desc_sentence->[KILLER_nameDef]咧嘴微笑。</li>
-    <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上</li>
-    <li>desc_sentence->[KILLER_nameDef]看上去對自己的行為充滿徬徨。</li>
+    <li>desc_sentence->[KILLER_nameDef]咧嘴露出[KILLER_possessive]牙齒。</li>
+    <li>desc_sentence->滿足的神情浮現在[KILLER_nameDef]的臉上。</li>
+    <li>desc_sentence->[KILLER_nameDef]看上去對[KILLER_pronoun]的行為充滿徬徨。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很滿意這種情況。</li>
     <li>desc_sentence->[KILLER_nameDef]看起來很享受這場勝利。</li>
   </KilledBy.rulePack.rulesStrings>
@@ -318,15 +318,15 @@
     <li>tale_noun->[JOINER_nameDef]被[RECRUITER_nameDef]招募了</li>
     <li>tale_noun->[JOINER_nameDef]投誠</li>
     <li>image->[RECRUITER_nameFull][circumstance_group]招募了[JOINER_nameFull]</li>
-    <li>image->[RECRUITER_nameFull][circumstance_group]歡迎[JOINER_nameFull]成為殖民者</li>
+    <li>image->[RECRUITER_nameFull][circumstance_group]歡迎[JOINER_nameFull]，慶祝[JOINER_pronoun]成為殖民者</li>
     <li>image->[RECRUITER_nameFull][circumstance_group]說服了[JOINER_nameFull]</li>
-    <li>circumstance_phrase->表現得充滿善意</li>
-    <li>circumstance_phrase->做出一道爽朗的握手</li>
+    <li>circumstance_phrase->充滿善意地</li>
+    <li>circumstance_phrase->以一個爽朗的握手</li>
     <li>circumstance_phrase->臉上掛著燦爛的笑容</li>
-    <li>circumstance_phrase->在整個據點之前</li>
+    <li>circumstance_phrase->在全體殖民者面前</li>
     <li>circumstance_phrase->在牢房中</li>
     <li>desc_sentence->[JOINER_nameDef]正在點頭附和。</li>
-    <li>desc_sentence->[JOINER_nameDef]微笑著與眼神交會。</li>
+    <li>desc_sentence->[JOINER_nameDef]微笑著與對方眼神交會。</li>
     <li>desc_sentence->[JOINER_nameDef]看起來鬆了一口氣。</li>
     <li>desc_sentence->[JOINER_nameDef]看起來充滿希望。</li>
   </Recruited.rulePack.rulesStrings>
@@ -356,24 +356,24 @@
     <li>desc_sentence->An air of hopelessness pervades the situation.</li>
   -->
   <SoldPrisoner.rulePack.rulesStrings>
-    <li>tale_noun->[PRISONER_nameDef]交易</li>
+    <li>tale_noun->將[PRISONER_nameDef]賣給商人</li>
     <li>tale_noun->[SELLER_nameDef]將[PRISONER_nameDef]賣為奴隸</li>
     <li>tale_noun->[PRISONER_nameDef]被[SELLER_nameDef]賣為奴隸</li>
     <li>image->[TRADER_nameFull][circumstance_group]從[SELLER_nameFull]手上買下了[PRISONER_nameFull]</li>
-    <li>image->[SELLER_nameFull]selling[PRISONER_nameFull]to[TRADER_nameFull][circumstance_group]</li>
+    <li>image->[SELLER_nameFull][circumstance_group]把[PRISONER_nameFull]賣給[TRADER_nameFull]</li>
     <li>circumstance_phrase->在其他殖民者的反對之下</li>
     <li>circumstance_phrase->在[SELLER_nameDef]點著[TRADER_possessive]錢的同時</li>
     <li>circumstance_phrase->在[PRISONER_nameDef]悲傷的嗚咽聲中</li>
-    <li>circumstance_phrase->在[PRISONER_nameDef]的悔恨中</li>
+    <li>circumstance_phrase->在[PRISONER_nameDef]懊惱的目光下</li>
     <li>desc_sentence->[TRADER_nameDef]露出邪惡的微笑。</li>
     <li>desc_sentence->[SELLER_nameDef]發出發狂般的笑聲。</li>
     <li>desc_sentence->[SELLER_nameDef]不情願的將[PRISONER_nameDef]交給商人。</li>
     <li>desc_sentence->[PRISONER_nameDef]挑釁的盯著[PRISONER_possessive]新主人。</li>
-    <li>desc_sentence->[TRADER_nameDef]用鐵鍊將[PRISONER_nameDef]給拖走。</li>
-    <li>desc_sentence->[PRISONER_nameDef]盯著[SELLER_nameDef]，心中謀畫著一場復仇。</li>
+    <li>desc_sentence->[TRADER_nameDef]拉著[PRISONER_possessive]鐵鍊，將[PRISONER_nameDef]給拖走。</li>
+    <li>desc_sentence->[PRISONER_nameDef]盯著[SELLER_nameDef]，心中謀畫著[PRISONER_possessive]復仇。</li>
     <li>desc_sentence->[PRISONER_nameDef]不禁痛哭。</li>
     <li>desc_sentence->[PRISONER_nameDef]啐了[SELLER_nameDef]一臉口水。</li>
-    <li>desc_sentence->[PRISONER_nameDef]躺在地上耍賴。</li>
+    <li>desc_sentence->[PRISONER_nameDef]彷彿要癱軟融進地裡。</li>
     <li>desc_sentence->[SELLER_nameDef]將連接[PRISONER_nameDef]的鐵鍊渡到[TRADER_nameDef]的手中。</li>
     <li>desc_sentence->絕望的氣氛瀰漫在空氣當中。</li>
   </SoldPrisoner.rulePack.rulesStrings>
@@ -401,7 +401,7 @@
     <li>tale_noun->[ANIMAL_nameDef]被[TAMER_nameDef]馴服</li>
     <li>tale_noun->[TAMER_nameDef]馴服了[ANIMAL_nameDef]</li>
     <li>image->[TAMER_nameFull][circumstance_group]馴服了[ANIMAL_nameFull]</li>
-    <li>image->[TAMER_nameFull][circumstance_group]提供了[一些食物給[ANIMAL_nameFull]</li>
+    <li>image->[TAMER_nameFull][circumstance_group]拿出一小塊食物給[ANIMAL_nameFull]</li>
     <li>image->[TAMER_nameFull][circumstance_group]對[ANIMAL_label]低語呢喃</li>
     <li>image->[TAMER_nameFull][circumstance_group]安撫了[ANIMAL_label]</li>
     <li>circumstance_phrase->細心謹慎地</li>
@@ -497,26 +497,26 @@
     <li>train_syn->教</li>
     <li>train_syn->教</li>
     <li>circumstance_phrase->在旁人的注目之下</li>
-    <li>circumstance_phrase->在野生[Animal]不耐煩時</li>
-    <li>circumstance_phrase->在[ANIMAL_nameDef]覺得當一頭純粹的野獸還比較容易時</li>
-    <li>circumstance_phrase->在腦袋考慮著午餐的事時</li>
+    <li>circumstance_phrase->在野生[Animal]嫌惡的注視下</li>
+    <li>circumstance_phrase->在[ANIMAL_nameDef]懷念[ANIMAL_pronoun]還是野獸的單純日子時</li>
+    <li>circumstance_phrase->在[TRAINER_nameDef]想著午餐要吃什麼時</li>
     <li>circumstance_phrase->在其他殖民者都做正事時</li>
-    <li>desc_sentence->[TRAINER_nameDef]展現出誠意。</li>
+    <li>desc_sentence->[TRAINER_nameDef]面露喜悅。</li>
     <li>desc_sentence->[TRAINER_nameDef]微笑著。</li>
     <li>desc_sentence->[TRAINER_nameDef]看起來很無聊。</li>
-    <li>desc_sentence->[TRAINER_nameDef]正作勢揮舞著拳頭。</li>
-    <li>desc_sentence->[TRAINER_nameDef]皺起[TRAINER_possessive]眉頭。</li>
+    <li>desc_sentence->[TRAINER_nameDef]正作勢揮舞著[TRAINER_possessive]拳頭。</li>
+    <li>desc_sentence->[TRAINER_nameDef]專注得皺起[TRAINER_possessive]眉頭。</li>
     <li>desc_sentence->[ANIMAL_nameDef]看起來充滿困惑。</li>
-    <li>desc_sentence->[ANIMAL_nameDef]有一把在[ANIMAL_possessive]口中。</li>
+    <li>desc_sentence->[ANIMAL_nameDef]在[ANIMAL_possessive]嘴裡叼著一把武器。</li>
     <li>desc_sentence->[ANIMAL_nameDef]正在努力的發出咕嚕聲。</li>
-    <li>desc_sentence->[TRAINER_nameDef]正挫折的搖頭。</li>
+    <li>desc_sentence->[TRAINER_nameDef]正挫折地搖著[TRAINER_possessive]頭。</li>
     <li>desc_sentence->[ANIMAL_nameDef]害怕得瑟瑟發抖。</li>
     <li>desc_sentence->[ANIMAL_nameDef]似乎成了一個[Vegetable]。</li>
     <li>desc_sentence->[ANIMAL_nameDef]被當成一堆電動工具。</li>
     <li>desc_sentence->[ANIMAL_nameDef]有一半[Color]色和一半[Color]色。</li>
     <li>desc_sentence->[ANIMAL_nameDef]身上覆滿鱗片。</li>
-    <li>desc_sentence->[TRAINER_nameDef]正在比手畫腳。</li>
-    <li>desc_sentence->[TRAINER_nameDef]正試圖拉近與[ANIMAL_definite]的距離。</li>
+    <li>desc_sentence->[TRAINER_nameDef]被描繪成有[Quantity_adjphrase]隻手臂。</li>
+    <li>desc_sentence->[TRAINER_nameDef]正逐漸變形成[ANIMAL_definite]。</li>
   </TrainedAnimal.rulePack.rulesStrings>
   
 </LanguageData>

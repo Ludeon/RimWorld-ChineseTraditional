@@ -63,13 +63,13 @@
     <li>r_ideoName->[keyDeity]的[creed]</li>
     <li>r_ideoAdjective->[keyDeity]的</li>
     <li>r_memberName->[keyDeity]主義者</li>
-    <li>r_memberName->[keyDeity]人</li>
+    <li>r_memberName->[keyDeity]信徒</li>
     <li>r_ideoName(p=6)->[packIdeoName]</li>
     <li>r_ideoName(p=2,forcePrefix==False)->[hyphenPrefix]-[packIdeoName]</li>
     <li>r_ideoName(p=2,forcePrefix==False)->[hyphenPrefix]-[packIdeoNameStructure]</li>
     <li>r_ideoName(p=2)->[memeAdjective][creed]</li>
     <li>r_ideoName(p=1)->[packTheme]的[creed]</li>
-    <li>r_ideoName(p=1)->[place_adjective][creed]</li>
+    <li>r_ideoName(p=1)->[place_adjective]的[creed]</li>
     <li>r_ideoName(p=0.25)->[memeCreed]</li>
     <li>r_ideoAdjective(priority=1)->[packAdjective]</li>
     <li>r_memberName->[packMember]</li>
@@ -79,23 +79,9 @@
     <li>genericCreed->教義</li>
     <li>genericCreed->道</li>
     <li>genericCreed->路</li>
-    <li>globalAdjective->[Color]</li>
-    <li>globalAdjective->新的</li>
-    <li>globalAdjective->富足的</li>
-    <li>globalAdjective->老的</li>
-    <li>globalAdjective->遠古</li>
-    <li>globalAdjective->具歷史的</li>
-    <li>globalAdjective->修訂的</li>
-    <li>globalAdjective->重組的</li>
-    <li>globalAdjective->硬</li>
-    <li>globalAdjective->基本的</li>
-    <li>globalAdjective->真</li>
-    <li>globalAdjective->民間的</li>
-    <li>globalAdjective->重組的</li>
-    <li>globalAdjective->[place_adjective]</li>
     <li>hyphenPrefix->[globalHyphenPrefix]</li>
     <li>hyphenPrefix->[memeHyphenPrefix]</li>
-    <li>globalHyphenPrefix(p=4)->前</li>
+    <li>globalHyphenPrefix(p=4)->新</li>
     <li>globalHyphenPrefix(p=2)->後</li>
     <li>globalHyphenPrefix->新</li>
     <li>globalHyphenPrefix->古</li>

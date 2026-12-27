@@ -12,7 +12,7 @@
   <EnslaveAttempt.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]說[RECIPIENT_pronoun]必須為殖民地工作。</li>
     <li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]通知[RECIPIENT_pronoun]必須服從命令和賣命工作。</li>
-    <li>r_logentry->[INITIATOR_nameDef]命令[RECIPIENT_nameDef]準備下輩子要當奴隸。</li>
+    <li>r_logentry->[INITIATOR_nameDef]命令[RECIPIENT_nameDef]準備一輩子做苦工。</li>
     <li>r_logentry->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]說[RECIPIENT_pronoun]如果不工作就要吃拳頭。</li>
   </EnslaveAttempt.logRulesInitiator.rulesStrings>
   
@@ -64,7 +64,7 @@
   <ReduceWill.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]說[RECIPIENT_pronoun][negative]。</li>
     <li>r_logentry->[INITIATOR_nameDef]說道[RECIPIENT_nameDef][negative]。</li>
-    <li>r_logentry->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]恐嚇道如果[RECIPIENT_pronoun][refused]就會[threat]。</li>
+    <li>r_logentry->[INITIATOR_nameDef]恐嚇[RECIPIENT_nameDef]，要是[RECIPIENT_pronoun][refused]，就會面臨[threat]。</li>
     <li>r_logentry->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]說道[RECIPIENT_pronoun][disillusionment]。</li>
     <li>r_logentry->[INITIATOR_nameDef]要求[RECIPIENT_nameDef]向他們的殖民地[givein]。</li>
     <li>negative->將不會有未來</li>
@@ -74,18 +74,18 @@
     <li>negative->應該即時歸順</li>
     <li>negative->應該忘了[RECIPIENT_possessive]抱負</li>
     <li>negative->應該對殖民地投降</li>
-    <li>threat->折磨[RECIPIENT_pronoun]</li>
-    <li>threat->懲罰[RECIPIENT_pronoun]</li>
-    <li>threat->毆打[RECIPIENT_pronoun]</li>
-    <li>threat->不給[RECIPIENT_pronoun]吃飯</li>
-    <li>threat->永遠關押[RECIPIENT_pronoun]</li>
-    <li>threat->死</li>
-    <li>threat->關禁閉</li>
-    <li>threat->截了[RECIPIENT_pronoun]的肢</li>
-    <li>threat->敲傷[RECIPIENT_pronoun]</li>
-    <li>threat->劃傷[RECIPIENT_pronoun]</li>
-    <li>threat->吃了[RECIPIENT_pronoun]</li>
-    <li>threat->摘除[RECIPIENT_pronoun]的器官</li>
+    <li>threat->折磨</li>
+    <li>threat->懲罰</li>
+    <li>threat->毀損肢體</li>
+    <li>threat->挨餓</li>
+    <li>threat->終身監禁</li>
+    <li>threat->死亡</li>
+    <li>threat->禁閉</li>
+    <li>threat->截肢</li>
+    <li>threat->鈍器重擊</li>
+    <li>threat->割傷</li>
+    <li>threat->被吃掉</li>
+    <li>threat->摘除器官</li>
     <li>threat->長期禁閉</li>
     <li>refused->試圖逃跑</li>
     <li>refused->侮辱殖民地</li>
@@ -97,12 +97,12 @@
     <li>disillusionment->應該接受[RECIPIENT_possessive]處境</li>
     <li>disillusionment->沒有其他未來的希望</li>
     <li>disillusionment->最好投降</li>
-    <li>disillusionment->不能靠[RECIPIENT_possessive]自己生存</li>
+    <li>disillusionment->光靠[RECIPIENT_possessive]力量無法生存</li>
     <li>disillusionment->除了投降以外別無選擇</li>
     <li>givein->屈服</li>
-    <li>givein->歸順</li>
-    <li>givein->投降</li>
-    <li>givein->放棄</li>
+    <li>givein->獻出[RECIPIENT_objective]自己</li>
+    <li>givein->交出[RECIPIENT_objective]自己</li>
+    <li>givein->讓出[RECIPIENT_objective]自己</li>
   </ReduceWill.logRulesInitiator.rulesStrings>
   
 </LanguageData>

@@ -130,7 +130,7 @@
   <!-- EN: hemogen -->
   <Hemogen>血原</Hemogen>
   <!-- EN: Hemogen is a biological energy source derived from compounds in human blood. Baseliner humans produce it endogenously and consume it over time in their own internal balance. Some human xenotypes use it as a kind of fuel for specific abilities, while others must consume it to survive at all. -->
-  <HemogenDesc>血原是一種從人類鮮血提取的生物能源。一般人類能藉由內在平衡自然地產生和消耗血原。一些異種人把它作為驅動特定能力的燃料，而有些異種人而且它才能生存。</HemogenDesc>
+  <HemogenDesc>血原是一種從人類血液中的化合物提取的生物能源。一般人類會在體內自行產生並隨時間消耗血原以維持平衡。有些異種人把它當作驅動特定能力的燃料，另一些異種人則必須攝取它才能生存。</HemogenDesc>
   <!-- EN: deathrest capacity -->
   <DeathrestCapacity>絕息容量</DeathrestCapacity>
   <!-- EN: This determines how many deathrest buildings a person can connect to while deathresting. Each deathrest building confers a specific benefit, so it's better to be able to connect to more of them.\n\nDeathrest capacity can be increased using deathrest capacity serums. These serums can be purchased from traders. -->
@@ -300,11 +300,11 @@
   <!-- EN: metabolic efficiency -->
   <Metabolism>代謝效率</Metabolism>
   <!-- EN: The total metabolic efficiency of these genes when assembled. High efficiency means a person needs less food; low efficiency means they must eat more. -->
-  <MetabolismDesc>這些基因組合起來後的總代謝效率。高代謝代表需要較少的食物，低代謝則需要吃更多。</MetabolismDesc>
+  <MetabolismDesc>這些基因組合起來後的總代謝效率。代謝效率高代表需要的食物較少；代謝效率低則必須吃得更多。</MetabolismDesc>
   <!-- EN: Metabolic efficiency -->
   <MetabolismTotal>代謝效率</MetabolismTotal>
   <!-- EN: The total metabolic efficiency of all genes in the genome. High efficiency means a person needs less food; low efficiency means they must eat more. -->
-  <MetabolismTotalDesc>此基因組中的總代謝效率。高代謝代表需要較少的食物，低代謝則需要吃更多。</MetabolismTotalDesc>
+  <MetabolismTotalDesc>此基因組中所有基因的總代謝效率。代謝效率高代表需要的食物較少；代謝效率低則必須吃得更多。</MetabolismTotalDesc>
   <!-- EN: Number of genes -->
   <NumberOfGenes>基因數量</NumberOfGenes>
   <!-- EN: Gene price factors -->
@@ -330,7 +330,7 @@
   <!-- EN: The genepacks designated to be loaded into this container. -->
   <GenepacksToLoadDesc>指定裝載至此容器的基因包。</GenepacksToLoadDesc> 
   <!-- EN: Unstored genepacks that are not designated to be loaded into this container. -->
-  <GenepacksIgnoredDesc>拿走沒有指定裝載至此容器的基因包。</GenepacksIgnoredDesc> 
+  <GenepacksIgnoredDesc>尚未入庫且未被指定裝載至此容器的基因包。</GenepacksIgnoredDesc> 
   <!-- EN: Genepacks to load -->
   <GenepacksToLoad>要裝載的基因包</GenepacksToLoad> 
   <!-- EN: Genepacks to ignore -->
@@ -420,9 +420,9 @@
   <!-- EN: Xenogerm -->
   <Xenogerm>異種細胞</Xenogerm>
   <!-- EN: {PAWN_nameDef} will continue deathresting so long as {PAWN_pronoun} has lethal injuries. -->
-  <PawnWillKeepDeathrestingLethalInjuries>只要{PAWN_nameDef}身負致命傷，就會持續絕息。</PawnWillKeepDeathrestingLethalInjuries>
+  <PawnWillKeepDeathrestingLethalInjuries>只要{PAWN_pronoun}身負致命傷，{PAWN_nameDef}就會持續絕息。</PawnWillKeepDeathrestingLethalInjuries>
   <!-- EN: {PAWN_nameDef} will remain in a regeneration coma so long as {PAWN_pronoun} has lethal injuries. -->
-  <PawnWillKeepRegeneratingLethalInjuries>只要{PAWN_nameDef}身負致命傷，就會持續陷入再生昏迷。</PawnWillKeepRegeneratingLethalInjuries>
+  <PawnWillKeepRegeneratingLethalInjuries>只要{PAWN_pronoun}身負致命傷，{PAWN_nameDef}就會持續陷入再生昏迷。</PawnWillKeepRegeneratingLethalInjuries>
   <!-- EN: Deathrest stopped -->
   <DeathrestPaused>絕息停止了</DeathrestPaused>
   <!-- EN: Lethal injuries -->
@@ -633,7 +633,7 @@
   <!-- EN: babies -->
   <Babies>嬰兒</Babies>
   <!-- EN: feral child -->
-  <FeralChild>孤兒</FeralChild>
+  <FeralChild>野生兒童</FeralChild>
   <!-- EN: Wearable by -->
   <WearableBy>可穿在</WearableBy>
 
@@ -680,7 +680,7 @@
   <!-- EN: Cannot absorb pollution: Buildings too close -->
   <CannotAbsorbPollution>無法吸收污染︰建築物過近</CannotAbsorbPollution>
   <!-- EN: Can absorb pollution from nearby terrain -->
-  <CanAbsorbPollution>無法吸收附近地帶的污染</CanAbsorbPollution>
+  <CanAbsorbPollution>可以吸收附近地帶的污染</CanAbsorbPollution>
   <!-- EN: Absorbing pollution: Next in {0} -->
   <AbsorbingPollutionNext>吸收污染中︰下次在{0}後</AbsorbingPollutionNext>
   <!-- EN: How polluted the terrain is on this tile.\n\nExposure to polluted terrain causes toxic buildup which can lead to death. Most crops cannot live on polluted terrain. -->

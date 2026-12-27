@@ -5,7 +5,7 @@
     <li>questDescription->[decreeIntro]\n\nYou must build a monument. It is [monumentSize] in size and will require these resources (total value [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\nYou must keep the monument safe for [keepMonumentTicks_duration] after completion, otherwise [asker_nameDef] will be unhappy.</li>
   -->
   <Decree_BuildMonument.questDescriptionRules.rulesStrings>
-    <li>questDescription->[decreeIntro]\n\n你必須建造一個紀念碑。這會需要佔地[monumentSize]和以下資源 (總價值[monumentRequiredResourcesMarketValue_money])：\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\n你必須在完成後在[keepMonumentTicks_duration]內維持紀念碑安全，否則[asker_nameDef]將會感到不滿。</li>
+    <li>questDescription->[decreeIntro]\n\n你必須建造一個紀念碑。這會需要佔地[monumentSize]和以下資源 (總價值[monumentRequiredResourcesMarketValue_money])：\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\n你必須在完成後的[keepMonumentTicks_duration]內維持紀念碑安全，否則[asker_nameDef]將會感到不滿。</li>
   </Decree_BuildMonument.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->monument decree</li>
@@ -51,9 +51,9 @@
     <li>animalToHuntWithCount(countToHunt!=1)->[countToHunt] [animalToHunt_labelPlural]</li>
   -->
   <Decree_HuntAnimal.questDescriptionRules.rulesStrings>
-    <li>questDescription->[decreeIntro]\n\n你必須狩獵[animalToHuntWithCount].\n\n[decreeThreatInfo]</li>
+    <li>questDescription->[decreeIntro]\n\n你必須狩獵或屠宰[animalToHuntWithCount]。\n\n[decreeThreatInfo]</li>
     <li>animalToHuntWithCount(countToHunt==1)->[animalToHunt_indefinite]</li>
-    <li>animalToHuntWithCount(countToHunt!=1)->[countToHunt]個[animalToHunt_labelPlural]</li>
+    <li>animalToHuntWithCount(countToHunt!=1)->[countToHunt]隻[animalToHunt_labelPlural]</li>
   </Decree_HuntAnimal.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[animalToHunt_label] hunting decree</li>

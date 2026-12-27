@@ -60,13 +60,13 @@
     <li>nearnameinitial->[Direction] [PlaceOutlander]</li>
   -->
   <NamerFactionOutlander.rulePack.rulesStrings>
-    <li>r_name->[Apparel][political_union_outlander]</li>
-    <li>r_name->[Apparel][political_union_outlander]</li>
-    <li>r_name->[Apparel]-[Apparel][political_union_outlander]</li>
-    <li>r_name->[Apparel]-[Apparel][political_union_outlander]</li>
-    <li>r_name->[Apparel]-[Apparel]-[Apparel][political_union_outlander]</li>
-    <li>r_name->[Direction][Apparel][political_union_outlander]</li>
-    <li>r_name->[Direction][Apparel]-[Apparel][political_union_outlander]</li>
+    <li>r_name(p=3)->[nearnameinitial]</li>
+    <li>r_name->[nearnameinitial][political_union_outlander]</li>
+    <li>r_name->[nearnameinitial][political_adjective][political_union_outlander]</li>
+    <li>r_name->[nearnameinitial]之[political_union_outlander]</li>
+    <li>r_name->[nearnameinitial]之[political_adjective][political_union_outlander]</li>
+    <li>nearnameinitial(p=3)->[PlaceOutlander]</li>
+    <li>nearnameinitial->[Direction][PlaceOutlander]</li>
   </NamerFactionOutlander.rulePack.rulesStrings>
   
   <!-- EN:
@@ -100,32 +100,32 @@
   -->
   <NamerFactionPirate.rulePack.rulesStrings>
     <li>r_name->[AnimalBadass]海賊團</li>
-    <li>r_name->[ColorBadass][AnimalBadass]海賊團</li>
-    <li>r_name->[ConceptBadass]海賊團</li>
-    <li>r_name->[AdjectiveBadass]海賊團</li>
-    <li>r_name->[PersonBadass]海賊團</li>
-    <li>r_name->[AdjectiveBadass][PersonBadass]海賊團</li>
-    <li>r_name->[Weapon]海賊團</li>
-    <li>r_name->[AdjectiveBadass]海賊團</li>
-    <li>r_name->[NamePerson]海賊團</li>
-    <li>r_name->[AnimalBadass]私掠隊</li>
-    <li>r_name->[ColorBadass][AnimalBadass]私掠隊</li>
-    <li>r_name->[ConceptBadass]私掠隊</li>
-    <li>r_name->[AdjectiveBadass]私掠隊</li>
-    <li>r_name->[PersonBadass]私掠隊</li>
-    <li>r_name->[AdjectiveBadass][PersonBadass]私掠隊</li>
-    <li>r_name->[Weapon]私掠隊</li>
-    <li>r_name->[AdjectiveBadass]私掠隊</li>
-    <li>r_name->[NamePerson]私掠隊</li>
     <li>r_name->[AnimalBadass]幫</li>
-    <li>r_name->[ColorBadass][AnimalBadass]幫</li>
-    <li>r_name->[ConceptBadass]幫</li>
-    <li>r_name->[AdjectiveBadass]幫</li>
-    <li>r_name->[PersonBadass]幫</li>
-    <li>r_name->[AdjectiveBadass][PersonBadass]幫</li>
+    <li>r_name->[ConceptBadass]之[AnimalBadass]海賊團</li>
+    <li>r_name->[ConceptBadass]之[PersonBadass]海賊團</li>
+    <li>r_name->[PersonBadass]海賊團</li>
+    <li>r_name->[Enemy]幫</li>
     <li>r_name->[Weapon]幫</li>
-    <li>r_name->[AdjectiveBadass]幫</li>
-    <li>r_name(p=3)->[NamePerson]家族</li>
+    <li>r_name->[Weapon]海賊團</li>
+    <li>r_name->[Weapon][AnimalBadass]海賊團</li>
+    <li>r_name->[Weapon][Enemy]幫</li>
+    <li>r_name->[ColorBadass][Weapon]海賊團</li>
+    <li>r_name->[ColorBadass][AnimalBadass]海賊團</li>
+    <li>r_name->[ColorBadass][PersonBadass]海賊團</li>
+    <li>r_name->[ColorBadass][Enemy]幫</li>
+    <li>r_name->[PersonBadass][groupname]</li>
+    <li>r_name->[Enemy][Enemy]幫</li>
+    <li>r_name->[AdjectiveBadass][groupname]</li>
+    <li>r_name->[AdjectiveBadass][AnimalBadass]海賊團</li>
+    <li>r_name->[AdjectiveBadass][Enemy]幫</li>
+    <li>r_name->[AdjectiveBadass][PersonBadass]私掠隊</li>
+    <li>r_name->[ConceptBadass]之[PersonAlly]私掠隊</li>
+    <li>r_name(p=0.4)->[Gore]吞噬者</li>
+    <li>r_name->[NamePerson]的[Enemy]幫</li>
+    <li>r_name->[NamePerson]的[AnimalBadass]海賊團</li>
+    <li>r_name->[NamePerson]的[Weapon]家族</li>
+    <li>r_name->[Weapon][groupname]</li>
+    <li>r_name->[ConceptBadass][groupname]</li>
   </NamerFactionPirate.rulePack.rulesStrings>
   
   <!-- EN:
@@ -140,9 +140,9 @@
     <li>r_name->[WordTribal][political_union_tribal]</li>
     <li>r_name->[WordTribal][political_union_tribal]</li>
     <li>r_name->[Color][TerrainFeature][political_union_tribal]</li>
-    <li>r_name->[political_union_tribal]的[WordTribal]</li>
+    <li>r_name->[WordTribal][political_union_tribal]</li>
     <li>r_name->[Color][Animal][WordTribal]</li>
-    <li>r_name->[political_union_tribal]的[TerrainFeature]</li>
+    <li>r_name->[TerrainFeature][political_union_tribal]</li>
   </NamerFactionTribal.rulePack.rulesStrings>
   
   <!-- EN:
@@ -212,52 +212,56 @@
     <li>townend->well</li>
   -->
   <NamerSettlementOutlander.rulePack.rulesStrings>
-    <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
+    <li>r_name(p=12)->[townname_wordgen]</li>
+    <li>r_name(p=6)->[townname_fixed]</li>
+    <li>r_name(p=4)->[townname_combo]</li>
+    <li>r_name->[townname_near]</li>
     <li>topicalnoun->[Vegetable]</li>
     <li>topicalnoun->[Game]</li>
     <li>topicalnoun->[BodyPart]</li>
     <li>townname_combo->[topicalnoun][TerrainFeature]</li>
     <li>townname_combo->[topicalnoun][Community]</li>
-    <li>townname_combo->[topicalnoun]'s[TerrainFeature]</li>
-    <li>townname_combo->[topicalnoun]'s[Community]</li>
-    <li>townname_combo(p=2)->[concept_positive]'s[TerrainFeature]</li>
+    <li>townname_combo->[topicalnoun]之[TerrainFeature]</li>
+    <li>townname_combo->[topicalnoun]之[Community]</li>
+    <li>townname_combo(p=2)->[concept_positive]之[TerrainFeature]</li>
     <li>townname_combo(p=2)->[concept_positive][TerrainFeature]</li>
     <li>townname_combo(p=2)->[concept_positive][Community]</li>
-    <li>townname_combo(p=3)->[Character]'s[TerrainFeature]</li>
-    <li>townname_combo(p=3)->[Character]'s[Community]</li>
-    <li>townname_near->[nearnameinitial]-at-the-[TerrainFeature]</li>
-    <li>townname_near->[nearnameinitial]-by-the-[TerrainFeature]</li>
-    <li>townname_near->[nearnameinitial]-on-the-[TerrainFeature]</li>
+    <li>townname_combo(p=3)->[Character]的[TerrainFeature]</li>
+    <li>townname_combo(p=3)->[Character]的[Community]</li>
+    <li>townname_near->[TerrainFeature]旁的[nearnameinitial]</li>
+    <li>townname_near->[TerrainFeature]邊的[nearnameinitial]</li>
+    <li>townname_near->[TerrainFeature]上的[nearnameinitial]</li>
     <li>nearnameinitial->[townname_wordgen]</li>
     <li>nearnameinitial->[Community]</li>
-    <li>townname_wordgen(p=0.5)->[animal][townend]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen(p=3)->[SylE][SylE][townend]</li>
-    <li>townname_wordgen->[SylE][TerrainFeature][townend]</li>
-    <li>townname_wordgen->[SylE][SylE][TerrainFeature][townend]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][townend]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][townend]</li>
+    <li>townname_wordgen->[TerrainFeature][townend]</li>
+    <li>townname_wordgen->[topicalnoun][townend]</li>
     <li>townend->都</li>
-    <li>townend->省</li>
+    <li>townend->鎮</li>
     <li>townend->府</li>
+    <li>townend->川</li>
     <li>townend->郡</li>
-    <li>townend->縣</li>
-    <li>townend->區</li>
+    <li>townend->谷</li>
     <li>townend->堡</li>
+    <li>townend->區</li>
+    <li>townend->岬</li>
+    <li>townend->村</li>
+    <li>townend->莊</li>
+    <li>townend->城</li>
+    <li>townend->市</li>
+    <li>townend->縣</li>
+    <li>townend->港</li>
     <li>townend->州</li>
-    <li>townend->村</li>
-    <li>townend->村</li>
-    <li>townend->鎮</li>
-    <li>townend->鎮</li>
-    <li>townend->市</li>
-    <li>townend->市</li>
-    <li>townend->城</li>
-    <li>townend->城</li>
-    <li>townend(p=0.5)->道</li>
-    <li>townend(p=0.3)->特區</li>
+    <li>townend->省</li>
+    <li>townend->林</li>
+    <li>townend->地</li>
+    <li>townend->鄉</li>
+    <li>townend->道</li>
+    <li>townend->特區</li>
+    <li>townend->泉</li>
   </NamerSettlementOutlander.rulePack.rulesStrings>
   
   <!-- EN:
@@ -303,46 +307,46 @@
     <li>townendevil->thad</li>
   -->
   <NamerSettlementPirate.rulePack.rulesStrings>
+    <li>r_name(p=4)->[townname_combo]</li>
     <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
-    <li>r_name->[townname_wordgen]</li>
-    <li>topicalnoun->[Game]</li>
-    <li>topicalnoun->[BodyPart]</li>
-    <li>townname_combo->[topicalnoun][TerrainFeature]</li>
-    <li>townname_combo->[topicalnoun][Community]</li>
-    <li>townname_combo->[topicalnoun]'s[TerrainFeature]</li>
-    <li>townname_combo->[topicalnoun]'s[Community]</li>
-    <li>townname_combo(p=2)->[concept_positive]'s[TerrainFeature]</li>
-    <li>townname_combo(p=2)->[concept_positive][TerrainFeature]</li>
-    <li>townname_combo(p=2)->[concept_positive][Community]</li>
-    <li>townname_combo(p=3)->[Character]'s[TerrainFeature]</li>
-    <li>townname_combo(p=3)->[Character]'s[Community]</li>
-    <li>townname_near->[nearnameinitial]-at-the-[TerrainFeature]</li>
-    <li>townname_near->[nearnameinitial]-on-the-[TerrainFeature]</li>
-    <li>nearnameinitial->[townname_wordgen]</li>
-    <li>nearnameinitial->[Community]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen->[Apparel][townend]</li>
-    <li>townname_wordgen(p=3)->[SylE][SylE][townend]</li>
-    <li>townname_wordgen->[SylE][TerrainFeature][townend]</li>
-    <li>townname_wordgen->[SylE][SylE][TerrainFeature][townend]</li>
-    <li>townend->堡</li>
-    <li>townend->堡</li>
-    <li>townend->堡</li>
-    <li>townend->村</li>
-    <li>townend->村</li>
-    <li>townend->村</li>
-    <li>townend->鎮</li>
-    <li>townend->鎮</li>
-    <li>townend->鎮</li>
-    <li>townend->城</li>
-    <li>townend->城</li>
-    <li>townend->城</li>
-    <li>townend->要塞</li>
-    <li>townend->要塞</li>
-    <li>townend->要塞</li>
+    <li>townname_combo->[AnimalBadass][geography]</li>
+    <li>townname_combo->[AnimalBadass]之[geography]</li>
+    <li>townname_combo->[ConceptBadass][geography]</li>
+    <li>townname_combo->[ConceptBadass]之[geography]</li>
+    <li>townname_combo->[PersonBadass][geography]</li>
+    <li>townname_combo->[PersonBadass]之[geography]</li>
+    <li>townname_combo->[Enemy]之[geography]</li>
+    <li>townname_combo->[Enemy][geography]</li>
+    <li>townname_combo->[Weapon]之[geography]</li>
+    <li>townname_combo->[Weapon][geography]</li>
+    <li>townname_combo->[ColorBadass][geography]</li>
+    <li>geography(p=2)->[TerrainFeature]</li>
+    <li>geography->[Community]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][townendevil]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][townendevil]</li>
+    <li>townendevil->荒原</li>
+    <li>townendevil->狼窟</li>
+    <li>townendevil->狐穴</li>
+    <li>townendevil->岩塔</li>
+    <li>townendevil->淚谷</li>
+    <li>townendevil->斬</li>
+    <li>townendevil->斷崖</li>
+    <li>townendevil->泥沼</li>
+    <li>townendevil->黑沼</li>
+    <li>townendevil->門</li>
+    <li>townendevil->鎖</li>
+    <li>townendevil->燒</li>
+    <li>townendevil->灼</li>
+    <li>townendevil->刃</li>
+    <li>townendevil->傷</li>
+    <li>townendevil->狂城</li>
+    <li>townendevil->獠牙</li>
+    <li>townendevil->蠱</li>
+    <li>townendevil->塚</li>
+    <li>townendevil->堡</li>
+    <li>townendevil->要塞</li>
   </NamerSettlementPirate.rulePack.rulesStrings>
   
   <!-- EN:
@@ -352,10 +356,10 @@
     <li>r_name->[WordTribal] [TerrainFeature]</li>
   -->
   <NamerSettlementTribal.rulePack.rulesStrings>
-    <li>r_name->[WordTribal]部落</li>
-    <li>r_name->[WordTribal]部落</li>
-    <li>r_name->[WordTribal]村</li>
-    <li>r_name->[WordTribal]村</li>
+    <li>r_name(p=2)->[WordTribal]部落</li>
+    <li>r_name->[Color][WordTribal]部落</li>
+    <li>r_name->[Color][TerrainFeature]</li>
+    <li>r_name->[WordTribal][TerrainFeature]</li>
   </NamerSettlementTribal.rulePack.rulesStrings>
   
 </LanguageData>

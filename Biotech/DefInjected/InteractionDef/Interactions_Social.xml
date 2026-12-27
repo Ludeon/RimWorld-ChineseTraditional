@@ -49,22 +49,22 @@
     <li>reaction->打嗝</li>
     <li>reaction->目不轉睛</li>
     <li>interaction->逗笑</li>
-    <li>interaction->玩</li>
+    <li>interaction->逗弄</li>
     <li>interaction->娛樂</li>
     <li>interaction->逗樂</li>
     <li>interaction->搔</li>
-    <li>interaction->擦</li>
+    <li>interaction->蹭</li>
     <li>interaction->嗅</li>
     <li>interaction->抱住</li>
     <li>interaction->拋起</li>
-    <li>interaction->唱歌給</li>
-    <li>interaction->說故事給</li>
-    <li>interaction->表演魔術給</li>
+    <li>interaction->用歌聲哄</li>
+    <li>interaction->用故事哄</li>
+    <li>interaction->用魔術逗</li>
     <li>babyGame->捉迷藏</li>
     <li>babyGame->躲貓貓</li>
-    <li>babyGame->手指</li>
+    <li>babyGame->找手指遊戲</li>
     <li>babyGame->模仿遊戲</li>
-    <li>babyGame->講名字遊戲</li>
+    <li>babyGame->展示介紹遊戲</li>
     <li>babyGame->手指玩偶</li>
   </BabyPlay.logRulesInitiator.rulesStrings>
   
@@ -115,13 +115,13 @@
     <li>article_animal->松鼠</li>
     <li>article_animal->毛牛</li>
     <li>animal_verb->馴服</li>
-    <li>animal_verb->餵飼</li>
+    <li>animal_verb->餵食</li>
     <li>animal_verb->安撫</li>
     <li>animal_verb->威嚇</li>
     <li>animal_verb->吸引</li>
     <li>subject->動物心理學</li>
     <li>subject->馴服技巧</li>
-    <li>subject->危險的大自然</li>
+    <li>subject->危險的野生動物</li>
     <li>subject->爬蟲類</li>
     <li>subject->狂亂症</li>
     <li>subject->飼料</li>
@@ -155,12 +155,12 @@
     <li>article_tool->鑿子</li>
     <li>article_tool->畫布</li>
     <li>article_tool->黏土</li>
-    <li>action->發揮藝術在</li>
+    <li>action->以藝術手法運用</li>
     <li>action->使用</li>
-    <li>action->展現自我在</li>
-    <li>action_gerund->發揮藝術在</li>
+    <li>action->以自我風格運用</li>
+    <li>action_gerund->以藝術手法運用</li>
     <li>action_gerund->使用</li>
-    <li>action_gerund->展現自我在</li>
+    <li>action_gerund->以自我風格運用</li>
     <li>subject->雕塑材料</li>
     <li>subject->著名的藝術家</li>
     <li>subject->著名的畫作</li>
@@ -243,9 +243,9 @@
     <li>article_tool->營養膏合成機</li>
     <li>article_tool->屠宰桌</li>
     <li>action->清潔</li>
-    <li>action->煮食在</li>
+    <li>action->在料理中運用</li>
     <li>action_gerund->清潔</li>
-    <li>action_gerund->煮食在</li>
+    <li>action_gerund->在料理中運用</li>
     <li>subject->調味料</li>
     <li>subject->生存食品包</li>
     <li>subject->蛋的種類</li>
@@ -255,7 +255,7 @@
     <li>situation->旅行時</li>
     <li>situation->蒙著眼時</li>
     <li>situation->匆忙時</li>
-    <li>situation->安全的情況</li>
+    <li>situation->在安全的情況下</li>
   </LessonCooking.logRulesInitiator.rulesStrings>
   
   <!-- EN: crafting lesson -->
@@ -307,7 +307,7 @@
     <li>subject->板甲</li>
     <li>subject->附件腰帶</li>
     <li>subject->仿生體</li>
-    <li>situation->安全的情況</li>
+    <li>situation->在安全的情況下</li>
     <li>situation->沒有指引時</li>
     <li>situation->只有燭光時</li>
     <li>situation(p=0.1)->醉醺醺時</li>
@@ -395,7 +395,7 @@
     <li>article_tool->繃帶</li>
     <li>article_tool->針筒</li>
     <li>article_tool->藥草</li>
-    <li>article_tool->生命體徵檢測器</li>
+    <li>article_tool->生命體徵監測器</li>
     <li>article_tool->解剖刀</li>
     <li>article_tool->痊癒機械液</li>
     <li>article_tool->止痛晶片</li>
@@ -415,13 +415,13 @@
     <li>hediff->流感</li>
     <li>hediff->肝硬化</li>
     <li>medical_verb->診斷</li>
-    <li>medical_verb->鑒別</li>
+    <li>medical_verb->分級處置</li>
     <li>medical_verb->治療</li>
     <li>subject->麻醉劑的使用</li>
     <li>subject->癌症的種類</li>
     <li>subject->手術流程</li>
     <li>subject->照料方法</li>
-    <li>subject->絕育方法</li>
+    <li>subject->消毒方法</li>
   </LessonMedicine.logRulesInitiator.rulesStrings>
   
   <!-- EN: melee lesson -->
@@ -523,7 +523,7 @@
     <li>subject->鑽探</li>
     <li>subject->沉積物分析學</li>
     <li>subject->穴居蟲族</li>
-    <li>situation(p=2)->地底</li>
+    <li>situation(p=2)->在地底</li>
   </LessonMining.logRulesInitiator.rulesStrings>
   
   <!-- EN: gardening lesson -->
@@ -601,11 +601,11 @@
     <li>action->瞄準</li>
     <li>action->發射</li>
     <li>action->保養</li>
-    <li>action->裝填子彈</li>
+    <li>action->裝填</li>
     <li>action_gerund->瞄準</li>
     <li>action_gerund->發射</li>
     <li>action_gerund->保養</li>
-    <li>action_gerund->裝填子彈</li>
+    <li>action_gerund->裝填</li>
   </LessonShooting.logRulesInitiator.rulesStrings>
   
   <!-- EN: social lesson -->
@@ -719,7 +719,7 @@
     <li>talkedabout->訴說關於</li>
     <li>talkedabout->交流關於</li>
     <li>talkedabout->分享關於</li>
-    <li>talkedabout->有興趣想知道關於</li>
+    <li>talkedabout->興致勃勃地聊起關於</li>
     <li>talkedabout->討論關於</li>
     <li>talkedabout->爭論關於</li>
     <li>talkedabout->提及關於</li>
@@ -736,7 +736,7 @@
     <li>subject(p=20)->[planType]的計畫</li>
     <li>subject(p=0.1)->[TalkTopicHeavy]</li>
     <li>subject->血原的事</li>
-    <li>subject->血液質量的事</li>
+    <li>subject->血液品質的事</li>
     <li>subject->食人族的事</li>
     <li>subject->不死的事</li>
     <li>subject->熵的事</li>
@@ -752,10 +752,10 @@
     <li>subject->痛楚的事</li>
     <li>subject->極度痛苦的事</li>
     <li>subject->斬首的事</li>
-    <li>subject->如何把敵人打得皮開肉綻</li>
+    <li>subject->剝敵人皮的事</li>
     <li>subject->折磨的事</li>
     <li>subject->遠古分子的事</li>
-    <li>subject->遺傳學</li>
+    <li>subject->遺傳學的事</li>
     <li>subject->基因的事</li>
     <li>subject->異種人的事</li>
     <li>subject->噬血者的事</li>
@@ -766,8 +766,8 @@
     <li>subject->尼安德特人的事</li>
     <li>subject->豬皮人的事</li>
     <li>subject->荒地人的事</li>
-    <li>subject->古老歷史</li>
-    <li>subject->未來的歷史</li>
+    <li>subject->古老歷史的事</li>
+    <li>subject->未來歷史的事</li>
     <li>planType->統治</li>
     <li>planType->逃跑</li>
     <li>planType->融入</li>

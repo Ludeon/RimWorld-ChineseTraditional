@@ -39,7 +39,7 @@
   <FlatscreenTelevision.generalRules.rulesStrings>
     <li>subject->液晶電視</li>
     <li>subject_story->試著從電視上拆下電子管</li>
-    <li>subject_story->為[tv_content]可以往全銀河系作高解析度廣播而興奮</li>
+    <li>subject_story->鼓吹以高解析度向全銀河系播送[tv_content]</li>
     <li>tv_content->肥皂劇</li>
     <li>tv_content->新聞節目</li>
     <li>tv_content->革命宣傳</li>
@@ -66,7 +66,7 @@
     <li>subject->地質掃描器</li>
     <li>subject_story->發現位於地球深處的遠古巨人骨頭</li>
     <li>subject_story->在掃描錫礦時偶然發現了豐富的金礦，並變得非常富有</li>
-    <li>subject_story->為保諼人民而掃描地面，偵測遠古的雷區</li>
+    <li>subject_story->為保護人民而掃描地面，偵測遠古的雷區</li>
     <li>subject_gerund->建造地質掃描器</li>
   </GroundPenetratingScanner.generalRules.rulesStrings>
   
@@ -104,7 +104,7 @@
     <li>subject->住院治療</li>
     <li>subject_story->監督了醫療保健標準的改革</li>
     <li>subject_story->建成該星系的第一家公立醫院</li>
-    <li>subject_story->專注於利潤，向富人推銷[ANYPAWN_possessive]尊貴醫療套餐</li>
+    <li>subject_story->專注於利潤，向富人推銷[ANYPAWN_pronoun]的尊貴醫療套餐</li>
     <li>subject_gerund->建造醫療床</li>
   </HospitalBed.generalRules.rulesStrings>
   
@@ -140,8 +140,8 @@
     <li>subject_gerund->producing industrial-tech medicine</li>
   -->
   <MedicineProduction.generalRules.rulesStrings>
-    <li>subject->合成醫療包</li>
-    <li>subject->製作醫療包</li>
+    <li>subject->醫療包合成</li>
+    <li>subject->醫療包製作</li>
     <li>subject_story->研究都市世界的醫學，目標是廣泛地傳播醫藥知識</li>
     <li>subject_story->對中性胺的起源感到困惑，並決心了解更多</li>
     <li>subject_story->奪取毒販的資源並生產有用的藥品</li>
@@ -238,7 +238,7 @@
   <ShieldBelt.generalRules.rulesStrings>
     <li>subject->個人護盾</li>
     <li>subject_story->多虧了原型護盾，才在一次暗殺行動中倖存下來</li>
-    <li>subject_story->使用隱藏式動量排斥器打撞球</li>
+    <li>subject_story->利用暗藏的動量排斥器打撞球詐賭</li>
     <li>subject_story->透過緩慢地推進刀片穿過敵人的護盾來殺死敵人</li>
     <li>subject_gerund->製作護盾</li>
   </ShieldBelt.generalRules.rulesStrings>
@@ -257,7 +257,7 @@
   <TransportPod.generalRules.rulesStrings>
     <li>subject->運輸艙</li>
     <li>subject_story->把運輸艙迫降在一個野生部落之中，好不容易才逃出生天</li>
-    <li>subject_story->花了一大筆錢，給心愛的對象發送了一個運輸艙，裡面裝著一枚結婚戒指</li>
+    <li>subject_story->花了一大筆錢，給[ANYPAWN_possessive]心上人發送了一個運輸艙，裡面裝著一枚結婚戒指</li>
     <li>subject_story->透過明智地部署運輸艙來避免了飢荒</li>
     <li>subject_gerund->建造運輸艙</li>
   </TransportPod.generalRules.rulesStrings>

@@ -9,11 +9,11 @@
     <li>situation(p=0.2)->while drunk</li>
   -->
   <LessonInteractionCommonSituations.rulePack.rulesStrings>
-    <li>situation(p=2)->在安全的情況</li>
+    <li>situation(p=2)->在安全的情況下</li>
     <li>situation->在晚上</li>
     <li>situation->在寒風中</li>
     <li>situation->受傷時</li>
-    <li>situation(p=0.2)->醉倒時</li>
+    <li>situation(p=0.2)->喝醉時</li>
   </LessonInteractionCommonSituations.rulePack.rulesStrings>
   
   <!-- EN:
@@ -33,11 +33,11 @@
     <li>teach_test->cross-examined</li>
   -->
   <LessonInteractionQuiz.rulePack.rulesStrings>
-    <li>r_logentry(p=0.5)->[INITIATOR_nameDef][teach_test][RECIPIENT_nameDef][situation][action_gerund][article_tool]。</li>
+    <li>r_logentry(p=0.5)->[INITIATOR_nameDef][teach_test][RECIPIENT_nameDef][situation]如何[action_gerund][article_tool]。</li>
     <li>teach_test->測驗</li>
     <li>teach_test->測試</li>
     <li>teach_test->考驗</li>
-    <li>teach_test->考試</li>
+    <li>teach_test->盤問</li>
   </LessonInteractionQuiz.rulePack.rulesStrings>
   
   <!-- EN:
@@ -51,7 +51,7 @@
   <LessonInteractionStudySubjectWith.rulePack.rulesStrings>
     <li>r_logentry(p=0.25)->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]一起[teach_adverb][study_verb][subject]。</li>
     <li>r_logentry(p=0.5)->[INITIATOR_nameDef]跟[RECIPIENT_nameDef]一起[study_verb][subject]。</li>
-    <li>study_verb->重溫</li>
+    <li>study_verb->學習</li>
     <li>study_verb->溫習</li>
     <li>study_verb->研究</li>
     <li>study_verb->探討</li>
@@ -99,9 +99,9 @@
     <li>r_logentry(p=0.25)->[INITIATOR_nameDef]向[RECIPIENT_nameDef][teach_adverb][talk_verb][subject]。</li>
     <li>r_logentry(p=0.5)->[INITIATOR_nameDef]向[RECIPIENT_nameDef][talk_verb][subject]。</li>
     <li>talk_verb->談及</li>
-    <li>talk_verb->簡述一下關於</li>
-    <li>talk_verb->總結一下關於</li>
-    <li>talk_verb->詳細講解關於</li>
+    <li>talk_verb->簡述</li>
+    <li>talk_verb->總結</li>
+    <li>talk_verb->講授</li>
   </LessonInteractionTeachSubjectTo.rulePack.rulesStrings>
   
 </LanguageData>

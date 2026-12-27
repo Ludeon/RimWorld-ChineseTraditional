@@ -32,7 +32,7 @@
   <!-- EN: Transport pod crash -->
   <LetterLabelRefugeePodCrash>運輸艙墜落</LetterLabelRefugeePodCrash>
   <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
-  <RefugeePodCrash>一名{PAWN_titleIndef}名為{PAWN_nameDef}所搭乘的運輸墜毀在附近。即使{PAWN_pronoun}倖免於難，恐怕也身受重傷。</RefugeePodCrash>
+  <RefugeePodCrash>一名{PAWN_titleIndef}名為{PAWN_nameDef}所搭乘的運輸艙墜毀在附近。即使{PAWN_pronoun}倖免於難，{PAWN_pronoun}恐怕也身受重傷。</RefugeePodCrash>
   <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
   <RefugeePodCrash_Child>{PAWN_nameDef}是一名{AGE}歲兒童。</RefugeePodCrash_Child>
   <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
@@ -45,7 +45,7 @@
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>流浪者加入：{PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>一位名叫{PAWN_nameDef}的{PAWN_title}來到這裡，想要加入殖民地。</LetterWandererJoins>
+  <LetterWandererJoins>一位名叫{PAWN_nameDef}的{PAWN_title}來到這裡，想要加入殖民地。\n\n[PAWN_pronoun]願意貢獻一己之力，但不會自行離去，聲稱已無處可去。你可以拒絕{PAWN_objective}並將{PAWN_objective}打發走，不過殖民者會因為趕走需要幫助的人而感到不安。</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>貨艙</LetterLabelCargoPodCrash>
@@ -99,7 +99,7 @@
   <!-- EN: Manhunter pack -->
   <LetterLabelManhunterPackArrived>獸群襲擊</LetterLabelManhunterPackArrived>
   <!-- EN: A pack of man-hunting {0} have entered the area! Driven insane by the disease known as scaria, they will roam the region, hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out, or fight them. -->
-  <ManhunterPackArrived>一群獵殺人類的{0}進入此區域。牠們會在此徘徊，獵殺任何人形生物。\n\n除非看到有人進門去，否則牠們不會攻擊門。待在室內是安全的選擇。牠們也不會去攻擊未運作的砲塔，請關掉砲塔電源以避免被破壞。\n\n{0}將會在一、兩天內離開區域。你可以躲起來、等牠們離開、或跟牠們戰鬥。</ManhunterPackArrived>
+  <ManhunterPackArrived>一群獵殺人類的{0}進入了此區域！牠們因罹患狂亂症而發狂，會在此地徘徊，獵殺人形生物。\n\n除非看到有人進門，否則牠們不會攻擊門。待在室內就很安全。牠們也不會攻擊已斷電的砲塔，請關閉砲塔電源以免遭到破壞。\n\n{0}將在一、兩天內離開此區域。你可以躲起來等牠們離開，或與牠們戰鬥。</ManhunterPackArrived>
   
   <!-- Crashed ship part-->
   <!-- EN: The {SOURCE_label} has emitted a psychic pulse that has driven nearby animals mad. -->
@@ -115,7 +115,7 @@
   <!-- EN: Psychic drone level: {0} -->
   <PsychicDroneLevel>心靈干擾等級：{0}</PsychicDroneLevel>
   <!-- EN: Drone intensifies -->
-  <LetterLabelPsychicDroneLevelIncreased>心靈干擾</LetterLabelPsychicDroneLevelIncreased>
+  <LetterLabelPsychicDroneLevelIncreased>心靈干擾增強</LetterLabelPsychicDroneLevelIncreased>
   <!-- EN: The crashed ship part is now emanating a more powerful kind of psychic drone. Every {0} humanlike in the area now feels more disturbed, terrified, and paranoid. -->
   <LetterPsychicDroneLevelIncreased>星艦碎片正在發出強大的心靈干擾。區域裡的所有{0}人類都感到不安、恐慌、焦慮。</LetterPsychicDroneLevelIncreased>
   
@@ -167,7 +167,7 @@
   <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
   <RansomDemand>{1}透過無線電聯繫你。他們挾持了{PAWN_labelShort}要勒索贖金。\n\n你要支付{2}白銀，他們才肯放{PAWN_objective}回來。</RansomDemand>
   <!-- EN: Accept -->
-  <RansomDemand_Accept>勒索贖金</RansomDemand_Accept>
+  <RansomDemand_Accept>接受</RansomDemand_Accept>
   <!-- EN: Reject -->
   <RansomDemand_Reject>拒絕支付</RansomDemand_Reject>
   
