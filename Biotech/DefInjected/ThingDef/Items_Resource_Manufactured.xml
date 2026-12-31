@@ -20,7 +20,7 @@
   <!-- EN: Analyze... -->
   <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>分析...</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the nano structuring chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究奈米結構晶片，{PAWN_labelShort}了解到研究項目{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究奈米結構晶片，{PAWN_labelShort}了解到研究計畫{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Nano structuring chip studied: {RESEARCH} unlocked -->
   <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>研究了奈米結構晶片︰解鎖{RESEARCH}</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
@@ -39,7 +39,7 @@
   <!-- EN: Analyze... -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>分析...</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the powerfocus chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究能量集中晶片，{PAWN_labelShort}了解到研究項目{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究能量集中晶片，{PAWN_labelShort}了解到研究計畫{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Powerfocus chip studied: {RESEARCH} unlocked -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>研究了能量集中晶片︰解鎖{RESEARCH}</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
@@ -69,7 +69,7 @@
   <!-- EN: Analyze... -->
   <SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>分析...</SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the signal chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究號晶片，{PAWN_labelShort}了解到研究項目{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>透過研究號晶片，{PAWN_labelShort}了解到研究計畫{RESEARCH}的入門。\n\n你的研究人員現在可以在研究桌上開始詳細研究此科技。</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Signal chip studied: {RESEARCH} unlocked -->
   <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>究了訊號晶片︰解鎖{RESEARCH}</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
@@ -82,17 +82,17 @@
   <!-- EN: basic subcore -->
   <SubcoreBasic.label>基礎次核心</SubcoreBasic.label>
   <!-- EN: The simplest possible mechanoid brain, this is a tiny psychodynamic substrate unit housing a dull subpersona. Since this is only a basic-tier subcore, it can only drive the simplest of mechanoids.\n\nLike all mechanoid subcores, it contains a subpersona with a psychic presence, albeit a very faint one. -->
-  <SubcoreBasic.description>最簡單的機械族大腦，此部件是載有遲鈍次人格的小型精神動力學基質。因為它只是個基礎的次核心，它只能驅動最簡單的機械族。\n\n如同其他機械次核心，儘管很弱，它的次人格也擁有心靈。</SubcoreBasic.description>
+  <SubcoreBasic.description>最簡單的機械族大腦，此元件是載有遲鈍次人格的小型精神動力學基質。因為它只是個基礎的次核心，它只能驅動最簡單的機械族。\n\n如同其他機械次核心，儘管很弱，它的次人格也擁有心靈。</SubcoreBasic.description>
   
   <!-- EN: high subcore -->
   <SubcoreHigh.label>高級次核心</SubcoreHigh.label>
   <!-- EN: A high-tier mechanoid brain, this is a psychodynamic substrate unit which supports a sophisticated subpersona. This particular subcore is of the strongest tier, and can power complex ultra-heavy mechanoids.\n\nThe subpersona inside this core approaches a live human in its complexity, though it is of a very different nature. Like any such mind, it has a noticeable psychic presence.\n\nThis subcore could only have been produced by rich pattern transfer from another sophisticated mind. The only way to do this without huge facilities is to ripscan a living person's brain, killing them in the process. -->
-  <SubcoreHigh.description>高級機械大腦，此部件是載有複雜次人格的精神動力學基質。此次核心是最強的一種，能夠驅動複雜的超重級機械族。\n\n它核心內的次人格複雜得近乎活生生的人類，雖然本質有所差異。如同所有心智，它也有著顯著的心靈。\n\n此次核心只能靠著從其他複雜心智燒錄其豐富的思維模式製成。除巨型工業設備外，唯一取得方法就是強性掃描人類大腦，一個殺人掃描。</SubcoreHigh.description>
+  <SubcoreHigh.description>高級機械大腦，此元件是載有複雜次人格的精神動力學基質。此次核心是最強的一種，能夠驅動複雜的超重級機械族。\n\n它核心內的次人格複雜得近乎活生生的人類，雖然本質有所差異。如同所有心智，它也有著顯著的心靈。\n\n此次核心只能靠著從其他複雜心智燒錄其豐富的思維模式製成。除巨型工業設備外，唯一取得方法就是強性掃描人類大腦，一個殺人掃描。</SubcoreHigh.description>
   
   <!-- EN: standard subcore -->
   <SubcoreRegular.label>標準次核心</SubcoreRegular.label>
   <!-- EN: A standard-tier mechanoid brain, this is a psychodynamic substrate unit supporting a thinking subpersona. This particular subcore is strong enough to drive standard-tier mechanoids.\n\nMechanoids are more than robots, and this is more than a silicon computer. Its thinking, psychically-present subpersona makes it more adaptable than silicon systems. However, this also means it can only be produced by analog pattern transfer from another thinking mind. -->
-  <SubcoreRegular.description>標準機械大腦，此部件是載有思維次人格的精神動力學基質。這種次核心能夠驅動標準機械族。\n\n機械族比機械人，比半導體電腦更強。它能思考，具有心靈的次人格令它比起半導體電腦更能適應各種情況。然而，這代表著它只能靠著從其他心智燒錄思維模式製成。</SubcoreRegular.description>
+  <SubcoreRegular.description>標準機械大腦，此元件是載有思維次人格的精神動力學基質。這種次核心能夠驅動標準機械族。\n\n機械族比機械人，比半導體電腦更強。它能思考，具有心靈的次人格令它比起半導體電腦更能適應各種情況。然而，這代表著它只能靠著從其他心智燒錄思維模式製成。</SubcoreRegular.description>
   
   <!-- EN: toxic wastepack -->
   <Wastepack.label>廢料袋</Wastepack.label>

@@ -80,9 +80,9 @@
   </BiofuelRefining.generalRules.rulesStrings>
   
   <!-- EN: blowback operation -->
-  <BlowbackOperation.label>反沖作用</BlowbackOperation.label>
+  <BlowbackOperation.label>反衝作用</BlowbackOperation.label>
   <!-- EN: Craft low-power blowback-operated guns like autopistols and machine pistols. -->
-  <BlowbackOperation.description>製作火力小的反沖作用槍械，如半自動手槍、衝鋒手槍。</BlowbackOperation.description>
+  <BlowbackOperation.description>製作火力小的反衝作用槍械，如半自動手槍、衝鋒手槍。</BlowbackOperation.description>
   <!-- EN:
     <li>subject->pistols</li>
     <li>subject->blowback firearms</li>
@@ -93,11 +93,11 @@
   -->
   <BlowbackOperation.generalRules.rulesStrings>
     <li>subject->手槍</li>
-    <li>subject->反沖槍械</li>
+    <li>subject->反衝槍械</li>
     <li>subject_story->在佔領星球的塹壕戰中使用衝鋒手槍</li>
     <li>subject_story->向軌道執法部門出售低火力自動手槍</li>
-    <li>subject_story->為近視的義務役製作反沖式槍械</li>
-    <li>subject_gerund->製作反沖槍械</li>
+    <li>subject_story->為近視的義務役製作反衝式槍械</li>
+    <li>subject_gerund->製作反衝槍械</li>
   </BlowbackOperation.generalRules.rulesStrings>
   
   <!-- EN: advanced lights -->
@@ -115,7 +115,7 @@
     <li>subject->高級燈</li>
     <li>subject_story->在監獄世界的無數安全邊界周圍安裝了泛光燈</li>
     <li>subject_story->確保星球的黑暗面的照明充足</li>
-    <li>subject_story->為星際游吟詩人舉辦音樂會，專門負責控制船上的大型照明設備</li>
+    <li>subject_story->為星際吟遊詩人舉辦音樂會，專門負責控制船上的大型照明設備</li>
     <li>subject_gerund->建造高級燈</li>
   </ColoredLights.generalRules.rulesStrings>
   
@@ -179,7 +179,7 @@
   <FlakArmor.generalRules.rulesStrings>
     <li>subject->防彈衣物</li>
     <li>subject_story->為管理城市的民兵提供防彈衣物</li>
-    <li>subject_story->學會了將金屬板縫在衣服上，以保護親人免受流氓團伙的侵害</li>
+    <li>subject_story->學會了將金屬板縫在衣服上，以保護親人免受流氓集團的侵害</li>
     <li>subject_story->被步槍子彈射中卻得而倖免，因為胸前口袋縫了一塊金屬板</li>
     <li>subject_gerund->製作防彈衣物</li>
   </FlakArmor.generalRules.rulesStrings>
@@ -332,7 +332,7 @@
   <!-- EN: machining -->
   <Machining.label>機械加工</Machining.label>
   <!-- EN: Build machining tables to craft guns, grenades, flak armor, and to shred dead mechanoids for resources. -->
-  <Machining.description>建造機械加工桌，可製作槍械、手榴彈、防彈背心、拆解損壞機械族獲取資源。</Machining.description>
+  <Machining.description>建造機械加工桌，可製作槍械、手榴彈、防彈背心、拆解損壞機械族取得資源。</Machining.description>
   <!-- EN:
     <li>subject->machining</li>
     <li>subject_story->gathered the remains of dead mechanoids and shredded them for resources</li>
@@ -343,7 +343,7 @@
   -->
   <Machining.generalRules.rulesStrings>
     <li>subject->機械加工</li>
-    <li>subject_story->收集死去的機械族的遺骸並將其分解以獲取資源</li>
+    <li>subject_story->收集死去的機械族的遺骸並將其分解以取得資源</li>
     <li>subject_story->在郊區住宅的地下室悄悄建造了一個自製武器庫</li>
     <li>subject_story->雖然是和平主義者，但為許多槍匠建造了機械加工桌</li>
     <li>subject_gerund->建造機械加工設備</li>
@@ -446,7 +446,7 @@
   -->
   <SmokepopBelt.generalRules.rulesStrings>
     <li>subject->煙幕</li>
-    <li>subject_story->曾為樂隊擔任搬運工，使用煙霧彈產生特效</li>
+    <li>subject_story->曾為樂團擔任搬運工，使用煙霧彈產生特效</li>
     <li>subject_story->在當地城鎮周圍建立了防禦性煙罐包防線，以阻止野生動物的入侵</li>
     <li>subject_story->使用煙罐包來訓練新消防員，避免冒著真正火場的危險</li>
     <li>subject_gerund->製作煙罐包</li>
@@ -517,7 +517,7 @@
   <!-- EN: watermill generator -->
   <WatermillGenerator.label>水力發電機</WatermillGenerator.label>
   <!-- EN: Build watermill generators on rivers to generate a steady supply of power. -->
-  <WatermillGenerator.description>在河邊建造水力發電機以獲取穩定的電力供應。</WatermillGenerator.description>
+  <WatermillGenerator.description>在河邊建造水力發電機以取得穩定的電力供應。</WatermillGenerator.description>
   <!-- EN:
     <li>subject->watermill generators</li>
     <li>subject_story->watched twigs and leaves get pulled downstream and envisioned the power there</li>

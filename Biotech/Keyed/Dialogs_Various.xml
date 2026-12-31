@@ -99,7 +99,7 @@
   <!-- EN: This genepack is contained in an unpowered genebank. If added, production on the xenogerm will be suspended until power is restored. -->
   <GenepackUnusableGenebankUnpowered>此基因包所在的基因庫未通電。如果加入此基因，異種細胞的製作會暫停，直至電力恢復。</GenepackUnusableGenebankUnpowered>
   <!-- EN: This xenogerm requires more genetic complexity than the gene assembler and nearby powered gene processors can support. -->
-  <GeneProcessorUnpowered>此異種細胞需要的基因複雜度多於基因組合機和附近運作的基因處理器能支持的。</GeneProcessorUnpowered>
+  <GeneProcessorUnpowered>此異種細胞需要的基因複雜度多於基因組合機和附近運作的基因處理器能支援的。</GeneProcessorUnpowered>
   <!-- EN: Estimated recombination time -->
   <RecombineDuration>預計合成時間</RecombineDuration>
   <!-- EN: How long it would take for an average worker to combine the selected genes into a xenogerm. Recombination time increases with the total complexity of the genes in the xenogerm. -->
@@ -199,17 +199,17 @@
 
   <!-- Xenogerm editor -->
   <!-- EN: Load template -->
-  <LoadXenogermTemplate>載入模板</LoadXenogermTemplate>
+  <LoadXenogermTemplate>載入範本</LoadXenogermTemplate>
   <!-- EN: Save template -->
-  <SaveXenogermTemplate>儲存模板</SaveXenogermTemplate>
+  <SaveXenogermTemplate>儲存範本</SaveXenogermTemplate>
   <!-- EN: Cannot save a template with no {0}. -->
-  <CannotSaveXenogermTemplate>無法儲存沒有{0}的模板。</CannotSaveXenogermTemplate>
+  <CannotSaveXenogermTemplate>無法儲存沒有{0}的範本。</CannotSaveXenogermTemplate>
   <!-- EN: {NAME} template saved -->
-  <XenogermTemplateSaved>{NAME}模板儲存了</XenogermTemplateSaved>
+  <XenogermTemplateSaved>{NAME}範本儲存了</XenogermTemplateSaved>
   <!-- EN: Missing {COUNT} genepacks for {NAME} template. -->
-  <MissingGenepacksForXenogerm>{NAME}模板缺少{COUNT}個基因包。</MissingGenepacksForXenogerm>
+  <MissingGenepacksForXenogerm>{NAME}範本缺少{COUNT}個基因包。</MissingGenepacksForXenogerm>
   <!-- EN: Missing genepack for {NAME} template -->
-  <MissingGenepackForXenogerm>{NAME}模板缺少基因包。</MissingGenepackForXenogerm>
+  <MissingGenepackForXenogerm>{NAME}範本缺少基因包。</MissingGenepackForXenogerm>
   <!-- EN: Delete this xenogerm. -->
   <DeleteThisXenogerm>刪除此異種細胞。</DeleteThisXenogerm>
 
@@ -237,7 +237,7 @@
   <!-- EN: The work activities that can be performed by this mechanoid.\n\nThe following list details which work activities can be done within each work type -->
   <MechWorkActivitiesExplanation>此機械族可以進行的工作活動。\n\n以下詳細顯示每種工作類型可以進行的工作活動</MechWorkActivitiesExplanation>
   <!-- EN: Recharge settings -->
-  <MechRechargeSettingsTitle>充電設置</MechRechargeSettingsTitle>
+  <MechRechargeSettingsTitle>充電設定</MechRechargeSettingsTitle>
   <!-- EN: Change when mechanoids will start and stop charging.\n\nMechanoids with energy below this range will automatically seek out a recharger. They will stop charging once they reach the top of this range. These settings only apply in work mode. -->
   <MechRechargeSettingsExplanation>設定何時機械族會開始和停止充電。\n\n能量低於此範圍的機械族會自動尋找充電站。一旦充至範圍上限，就會停止充電。此設定只在工作模式有效。</MechRechargeSettingsExplanation>
   <!-- EN: Work skill -->

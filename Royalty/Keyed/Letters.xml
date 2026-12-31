@@ -3,7 +3,7 @@
 
   <!-- Royal titles -->
   <!-- EN: {TITLE} title lost: {PAWN_labelShort} -->
-  <LetterLabelLostRoyalTitle>{TITLE}頭銜丟失:{PAWN_labelShort}</LetterLabelLostRoyalTitle>
+  <LetterLabelLostRoyalTitle>{TITLE}頭銜喪失:{PAWN_labelShort}</LetterLabelLostRoyalTitle>
   <!-- EN: {TITLE} title gained: {PAWN_labelShort} -->
   <LetterLabelGainedRoyalTitle>{TITLE}頭銜獲得:{PAWN_labelShort}</LetterLabelGainedRoyalTitle>
 
@@ -74,11 +74,11 @@
   <!-- EN: {PAWN_nameFull} is a member of {FACTION_name}. -->
   <LetterRoyalTitleHeirFactionWarning>{PAWN_nameFull}是{FACTION_name}的成員。</LetterRoyalTitleHeirFactionWarning>
   <!-- EN: A new heir can be chosen by contacting {FACTION_name} through a comms console. -->
-  <LetterRoyalTitleChangingHeir>你可以透過通訊台與{FACTION_name}聯系來指定新的繼承人。</LetterRoyalTitleChangingHeir>
+  <LetterRoyalTitleChangingHeir>你可以透過通訊台與{FACTION_name}聯繫來指定新的繼承人。</LetterRoyalTitleChangingHeir>
   <!-- EN: Heir lost -->
   <LetterTitleHeirLostLabel>繼承者死了</LetterTitleHeirLostLabel>
   <!-- EN: {HEIR_nameFull} has died, leaving {HOLDER_labelShort} with no heir for the title received from {FACTION_name}. You can contact {FACTION_name} through a comms console to designate a new heir. -->
-  <LetterTitleHeirLost>{HEIR_nameFull}死亡，{HOLDER_labelShort}從{FACTION_name}獲得的頭銜現在沒有繼承人了。你可以透過通訊台與{FACTION_name}聯系，以指定新的繼承人。</LetterTitleHeirLost>
+  <LetterTitleHeirLost>{HEIR_nameFull}死亡，{HOLDER_labelShort}從{FACTION_name}獲得的頭銜現在沒有繼承人了。你可以透過通訊台與{FACTION_name}聯繫，以指定新的繼承人。</LetterTitleHeirLost>
   <!-- EN: The title of {TITLE} cannot be inherited. -->
   <LetterRoyalTitleCantBeInherited>{TITLE}的頭銜無法繼承。</LetterRoyalTitleCantBeInherited>
 
@@ -124,7 +124,7 @@
   <!-- EN: Psylink gained -->
   <LetterLabelPsylinkLevelGained>獲得心靈連結</LetterLabelPsylinkLevelGained>
   <!-- EN: {USER_labelShort} has gained {USER_possessive} first level of psylink! {USER_pronoun} is now a psycaster.\n\nTo use psychic powers, {USER_labelShort} must build up psyfocus through meditation. The effectiveness of this meditation is increased if the person can focus on a specific object while meditating.\n\nDifferent people are able to focus on different objects. This depend on the person's backstories, traits, and titles. For example:\n\n- Psycasters with royal titles meditate on their thrones.\n- Psycasters with tribal childhoods meditate to anima trees and nature shrines.\n- Ascetic psycasters meditate to blank walls.\n- Psychopathic psycasters meditate to graves, ideally with a loved one inside.\n\nYou can see someone's meditation focus types by looking at their info card with the 'i' button. -->
-  <LetterPsylinkLevelGained_First>{USER_labelShort}已獲得{USER_possessive}第一級心靈連結！{USER_pronoun}現在是一個心靈能力者。\n\n要使用心靈能力，{USER_labelShort}必須通過冥想來建立精神力。如果人們在冥想時可以聚焦於特定的物體，可以提高冥想的效率。\n\n不同的人各有不同的焦點。這取決於此人的背景、特性和頭銜。例如：\n\n-擁有榮譽頭銜的心靈能力者會對王座冥想。\n-有部落童年的心靈能力者會對生命之樹和自然神社冥想。\n-苦行主義的心靈能力者會對空白牆壁冥想。\n-心理病態的心靈能力者會對墳墓冥想。\n\n你可以通過使用"i"按鈕看某人的訊息來查看他們的冥想焦點類型。</LetterPsylinkLevelGained_First>
+  <LetterPsylinkLevelGained_First>{USER_labelShort}已獲得{USER_possessive}第一級心靈連結！{USER_pronoun}現在是一個心靈能力者。\n\n要使用心靈能力，{USER_labelShort}必須透過冥想來建立精神力。如果人們在冥想時可以聚焦於特定的物體，可以提高冥想的效率。\n\n不同的人各有不同的焦點。這取決於此人的背景、特性和頭銜。例如：\n\n-擁有榮譽頭銜的心靈能力者會對王座冥想。\n-有部落童年的心靈能力者會對生命之樹和自然神社冥想。\n-苦行主義的心靈能力者會對空白牆壁冥想。\n-心理病態的心靈能力者會對墳墓冥想。\n\n你可以透過使用"i"按鈕看某人的訊息來查看他們的冥想焦點類型。</LetterPsylinkLevelGained_First>
   <!-- EN: {USER_labelShort} has gained a new level of psylink! {USER_pronoun} can now use psychic powers of that higher level, but {USER_pronoun} needs to learn them first. -->
   <LetterPsylinkLevelGained_NotFirst>{USER_labelShort}獲得了更高級的心靈連結！{USER_pronoun}現在可以使用更高等級的心靈能力，但是{USER_pronoun}需要先學習到它們。</LetterPsylinkLevelGained_NotFirst>
   <!-- EN: Upon gaining the new psylink level, {USER_labelShort} automatically learned these psychic powers: {2} -->
@@ -135,21 +135,21 @@
   <LetterPsychicInspiration>由於{CASTER_nameIndef}的心靈暗示，{PAWN_nameIndef}獲得了激勵！</LetterPsychicInspiration>
 
   <!-- EN: Bestowing ceremony expired -->
-  <LetterLabelBestowingCeremonyExpired>授勛儀式結束</LetterLabelBestowingCeremonyExpired>
+  <LetterLabelBestowingCeremonyExpired>授勳儀式結束</LetterLabelBestowingCeremonyExpired>
   <!-- EN: {TARGET_definite} did not show up to the bestowing ceremony. The ceremony has been cancelled. -->
-  <LetterTextBestowingCeremonyExpired>{TARGET_definite}沒有出現在授勛儀式上。授勛儀式被取消了。</LetterTextBestowingCeremonyExpired>
+  <LetterTextBestowingCeremonyExpired>{TARGET_definite}沒有出現在授勳儀式上。授勳儀式被取消了。</LetterTextBestowingCeremonyExpired>
 
   <!-- EN: {TARGET_definite}'s title changed -->
   <LetterLabelBestowingCeremonyTitleUpdated>{TARGET_definite}的頭銜變動了</LetterLabelBestowingCeremonyTitleUpdated>
   <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
-  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite}的頭銜在授勛儀式訂下以後發生變動，授勛儀式會重新排程以因應新的頭銜。\n\n新一場的授勛儀式會給予至今應得的心靈連結等級。</LetterTextBestowingCeremonyTitleUpdated>
+  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite}的頭銜在授勳儀式訂下以後發生變動，授勳儀式會重新排程以因應新的頭銜。\n\n新一場的授勳儀式會給予至今應得的心靈連結等級。</LetterTextBestowingCeremonyTitleUpdated>
   
   <!-- EN: {PAWN_labelShort} received {1} honor as a sign of respect from {FACTION_name}, for gathering {3} spectators. -->
   <LetterPartBestowingExtraHonor>{PAWN_labelShort}獲得了額外的{1}榮譽作為來自{FACTION_name}的敬意，因為聚集了{3}個觀眾。</LetterPartBestowingExtraHonor>
   <!-- EN: {PAWN_labelShort} received no extra honor since there weren't many spectators. -->
   <LetterPartNoExtraHonor>{PAWN_labelShort}沒有獲得額外的榮譽，因為觀眾不夠多。</LetterPartNoExtraHonor>
   <!-- EN: All viewers of the ceremony received a mood bonus. -->
-  <LetterPartMoodBonus>授勛儀式的觀眾獲得了心情加成。</LetterPartMoodBonus>
+  <LetterPartMoodBonus>授勳儀式的觀眾獲得了心情加成。</LetterPartMoodBonus>
 
   <!-- EN: Who should be credited with {0} for defeating the bandit camp? -->
   <LetterTextHonorAward_BanditCamp>誰應該獲得擊敗土匪營地的{0}獎勵？</LetterTextHonorAward_BanditCamp>

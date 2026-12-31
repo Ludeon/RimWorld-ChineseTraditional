@@ -12,7 +12,7 @@
   <GravcoreMechRelayRaidLetterText>機械族正在前來防禦中繼站！\n\n他們將乘坐運輸艙抵達並立即發動攻擊。</GravcoreMechRelayRaidLetterText>
   
   <!-- EN: Amongst the remnants of the crashed mechanoid platform, a still-intact grav engine hums with energy.\n\nYou can build gravship substructure around the engine to create a new gravship. The engine pushes against gravity, levitating the ship and allowing long-distance travel.\n\nLaunch a gravship by researching basic gravtech, then building fuel tanks, thrusters, and a pilot console.\n\nLaunching a gravship will abandon your current map unless you build a grav anchor first.\n\n  - Research unlocked: Basic gravtech\n  - Flooring unlocked: Gravship substructure -->
-  <GravEngineInspectedLetterContents>在已墜毀的機械族平台殘骸中，一個完好的重力引擎嗡嗡作響。\n\n你可以在引擎周圍建造艦船基礎結構以創造新的重力船。這引擎能抵抗重力，使艦船懸浮並能夠進行長距離旅行。\n\n通過研究重力船建造來發射重力船，然後建造燃料箱、推進器和駕駛台。\n\n除非你已建造一個重力錨，否則發射重力船將放棄當前地圖。\n\n  - 解鎖研究：重力船建造\n  - 解鎖地板：艦船基礎結構</GravEngineInspectedLetterContents>
+  <GravEngineInspectedLetterContents>在已墜毀的機械族平台殘骸中，一個完好的重力引擎嗡嗡作響。\n\n你可以在引擎周圍建造船艦基礎結構以創造新的重力船。這引擎能抵抗重力，使船艦懸浮並能夠進行長距離旅行。\n\n透過研究重力船建造來發射重力船，然後建造燃料箱、推進器和駕駛台。\n\n除非你已建造一個重力錨，否則發射重力船將放棄目前地圖。\n\n  - 解鎖研究：重力船建造\n  - 解鎖地板：船艦基礎結構</GravEngineInspectedLetterContents>
   <!-- EN: View quest -->
   <ViewQuest>查看任務</ViewQuest>
   
@@ -20,46 +20,46 @@
   <!-- EN: {RESOURCE} asteroid -->
   <AsteroidLetter>{RESOURCE}小行星</AsteroidLetter> 
   <!-- EN: You've discovered the location of an asteroid orbiting the planet. It contains significant amounts of {RESOURCE}, and potentially other resources.\n\nOrbital miners steer valuable asteroids into planetary orbit so that they can be easily mined and sold to orbital traders. You do not detect any signs of life from this asteroid.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. -->
-  <AsteroidLetterText>你已發現一個圍繞行星運行的小行星位置。它含有大量的{RESOURCE}，以及可能有其他資源。\n\n軌道礦工會將有價值的小行星引入行星軌道，以便可以輕鬆開採並出售給軌道商人。你在此小行星上未檢測到任何生命跡象。\n\n你可以使用運輸艙、太空梭或重力船到達小行星。</AsteroidLetterText>
+  <AsteroidLetterText>你已發現一個圍繞行星運行的小行星位置。它含有大量的{RESOURCE}，以及可能有其他資源。\n\n軌道礦工會將有價值的小行星引入行星軌道，以便可以輕鬆開採並出售給軌道商人。你在此小行星上未偵測到任何生命跡象。\n\n你可以使用運輸艙、太空梭或重力船到達小行星。</AsteroidLetterText>
 
   <!-- EN: {RESOURCE} asteroid -->
   <AsteroidName>{RESOURCE}小行星</AsteroidName>
 
   <!-- Ancient Reactor -->
   <!-- EN: Ancient reactor -->
-  <AncientReactorArrivedLetter>遠古反應堆</AncientReactorArrivedLetter>
+  <AncientReactorArrivedLetter>遠古反應爐</AncientReactorArrivedLetter>
   <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is damaged and leaking, covering the region in toxic fallout. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
-  <AncientReactorArrivedLetterText>遠古的反應堆隱藏在附近的廢墟中。反應堆已損壞並洩漏，使該地區受毒霧霾覆蓋。找出並中止反應堆以獲取重力核心並停止霧霾。</AncientReactorArrivedLetterText>
+  <AncientReactorArrivedLetterText>遠古的反應爐隱藏在附近的廢墟中。反應爐已損壞並洩漏，使該地區受毒霧霾覆蓋。找出並中止反應爐以取得重力核心並停止霧霾。</AncientReactorArrivedLetterText>
 
   <!-- Frozen Terraformer -->
   <!-- EN: Ancient terraformer -->
   <FrozenTerraformerArrivedLetter>遠古地形塑造器</FrozenTerraformerArrivedLetter>
   <!-- EN: The malfunctioning terraformer has encased itself in solid ice. The gravcore energy signal is coming from somewhere within. Find and destroy the terraformer to obtain the gravcore. -->
-  <FrozenTerraformerArrivedLetterText>故障的地形塑造器被包裹在堅冰中。重力核心的能量信號來自其中某處。找到並摧毀地形塑造器以獲取重力核心。</FrozenTerraformerArrivedLetterText>
+  <FrozenTerraformerArrivedLetterText>故障的地形塑造器被包裹在堅冰中。重力核心的能量訊號來自其中某處。找到並摧毀地形塑造器以取得重力核心。</FrozenTerraformerArrivedLetterText>
 
   <!-- Ancient Stockpile -->
   <!-- EN: Ancient stockpile -->
   <AncientStockpileArrivedLetter>遠古儲藏庫</AncientStockpileArrivedLetter>
   <!-- EN: The gravcore energy signal is coming from one of the nearby underground stockpiles. Hack the entrances and search the stockpiles to find the gravcore.\n\nBe careful, some of the defense systems may still be active. -->
-  <AncientStockpileArrivedLetterText>重力核心的能量信號來自一個附近的地下儲藏庫。破解入口並搜索儲藏庫以找到重力核心。\n\n小心，部分防禦系統可能仍然活躍。</AncientStockpileArrivedLetterText>
+  <AncientStockpileArrivedLetterText>重力核心的能量訊號來自一個附近的地下儲藏庫。破解入口並搜索儲藏庫以找到重力核心。\n\n小心，部分防禦系統可能仍然活躍。</AncientStockpileArrivedLetterText>
 
   <!-- Orbital Mechanoid Platform -->
   <!-- EN: Mechanoid platform -->
   <OrbitalMechanoidPlatformLetterArrived>機械族平台</OrbitalMechanoidPlatformLetterArrived>
   <!-- EN: This orbital platform is built to service and deploy combat mechanoids, likely as part of some ancient planet-spanning war machine.\n\nThe gravcore signal is coming from somewhere within. -->
-  <OrbitalMechanoidPlatformLetterArrivedText>此軌道平台為維修和部署作戰機械族而建，可能是某種遠古的橫跨行星的戰爭機器的一部分。\n\n重力核心信號來自其中一個位置。</OrbitalMechanoidPlatformLetterArrivedText>
+  <OrbitalMechanoidPlatformLetterArrivedText>此軌道平台為維修和部署作戰機械族而建，可能是某種遠古的橫跨行星的戰爭機器的一部分。\n\n重力核心訊號來自其中一個位置。</OrbitalMechanoidPlatformLetterArrivedText>
 
   <!-- Orbital Ancient Platform -->
   <!-- EN: Ancient platform -->
   <OrbitalAncientPlatformLetterArrived>遠古平台</OrbitalAncientPlatformLetterArrived>
   <!-- EN: The people who once inhabited this orbital platform are long gone and its original purpose has long been forgotten.\n\nThe gravcore signal is coming from somewhere within. -->
-  <OrbitalAncientPlatformLetterArrivedText>曾經居住在此軌道平台上的人早已消失，它最初的用處也早已被遺忘。\n\n重力核心信號來自其中一個位置。</OrbitalAncientPlatformLetterArrivedText>
+  <OrbitalAncientPlatformLetterArrivedText>曾經居住在此軌道平台上的人早已消失，它最初的用處也早已被遺忘。\n\n重力核心訊號來自其中一個位置。</OrbitalAncientPlatformLetterArrivedText>
   
   <!-- Ancient Reactor -->
   <!-- EN: Crashed mechanoid platform -->
   <CrashedPlatformArrivedLetter>墜毀的機械族平台</CrashedPlatformArrivedLetter>
   <!-- EN: The remains of an orbital platform are strewn nearby. Be careful, the wreckage contains hostile mechanoids.\n\nThe gravcore signal is coming from somewhere within the crash site. -->
-  <CrashedPlatformArrivedLetterText>軌道平台的殘骸散落在附近。小心，殘骸中包含敵對的機械族。\n\n重力核心信號來自墜毀地點的一個位置。</CrashedPlatformArrivedLetterText>
+  <CrashedPlatformArrivedLetterText>軌道平台的殘骸散落在附近。小心，殘骸中包含敵對的機械族。\n\n重力核心訊號來自墜毀地點的一個位置。</CrashedPlatformArrivedLetterText>
 
   <!-- Lava Incidents-->
   <!-- EN: Lava emergence -->
@@ -95,14 +95,14 @@
 
   <!-- Mechhive -->
   <!-- EN: Mechhive signal -->
-  <LetterLabelMechhiveWarning>機械巢穴信號</LetterLabelMechhiveWarning>
+  <LetterLabelMechhiveWarning>機械巢穴訊號</LetterLabelMechhiveWarning>
   <!-- EN: You have detected a massive gravtech energy reading indicating that the mechhive is hidden somewhere in orbit. If you could find it, you could shut it down - or make use of its power.\n\nMechhives are production-and-control platforms that birth mechanoids and coordinate their actions around the planet. They're powered by a persona core.\n\nCollect more gravship technology to track down the mechhive's location. -->
-  <LetterTextMechhiveWarning>你已檢測到一個巨大的重力科技能量讀數，表明機械巢穴隱藏在軌道上的某處。如果你能找到它，你可以將其關閉——或利用其力量。\n\n機械巢穴是生產機械族並協調其在整個星球上的行動的平台。它們由人格核心提供能量。\n\n收集更多重力船科技以追蹤機械巢穴的位置。</LetterTextMechhiveWarning>
+  <LetterTextMechhiveWarning>你已偵測到一個巨大的重力科技能量讀數，表明機械巢穴隱藏在軌道上的某處。如果你能找到它，你可以將其關閉——或利用其力量。\n\n機械巢穴是生產機械族並協調其在整個星球上的行動的平台。它們由人格核心提供能量。\n\n收集更多重力船科技以追蹤機械巢穴的位置。</LetterTextMechhiveWarning>
 
   <!-- EN: Cerebrex core -->
   <OrbitalMechhiveLetterArrived>超智腦核心</OrbitalMechhiveLetterArrived>
   <!-- EN: At the center of the orbital platform sits a massive mechanoid structure made of hair-fine ultratech filaments supporting an AI persona core. This is the intelligence core of the mechhive that directs mechanoids all over the planet.\n\nThe structure is protected by nearby stabilizers, making it nearly invulnerable. Find and destroy the cerebrex stabilizers to lower the core's defenses. -->
-  <OrbitalMechhiveLetterArrivedText>在軌道平台的中心矗立著一個由細如髮絲的高科技纖維組成的巨大機械族結構，支撐著一個 AI 人格核心。這是機械巢穴的智能核心，指揮著整個星球上的機械族。\n\n結構受到附近穩定器的保護，幾乎無法被摧毀。找到並摧毀超智腦穩定器以減弱核心的防禦。</OrbitalMechhiveLetterArrivedText>
+  <OrbitalMechhiveLetterArrivedText>在軌道平台的中心矗立著一個由細如髮絲的高科技纖維組成的巨大機械族結構，支撐著一個 AI 人格核心。這是機械巢穴的智慧核心，指揮著整個星球上的機械族。\n\n結構受到附近穩定器的保護，幾乎無法被摧毀。找到並摧毀超智腦穩定器以減弱核心的防禦。</OrbitalMechhiveLetterArrivedText>
 
   <!-- EN: Mechanoid assault -->
   <MechhiveRaidLetterLabel>機械族襲擊</MechhiveRaidLetterLabel>
@@ -117,12 +117,12 @@
   <!-- EN: Cerebrex core -->
   <CerebrexCoreLoweredLetterLabel>超智腦核心</CerebrexCoreLoweredLetterLabel>
   <!-- EN: By destroying the stabilizers, you've lowered the cerebrex core's defenses. Send a colonist to inspect the core. -->
-  <CerebrexCoreLoweredLetterText>通過摧毀穩定器，你已減弱超智腦核心的防禦。派遣一位殖民者檢查核心。</CerebrexCoreLoweredLetterText>
+  <CerebrexCoreLoweredLetterText>透過摧毀穩定器，你已減弱超智腦核心的防禦。派遣一位殖民者檢查核心。</CerebrexCoreLoweredLetterText>
 
   <!-- EN: Mechanoids deactivated -->
   <CerebrexCoreDestroyedLetterLabel>機械族已被中止</CerebrexCoreDestroyedLetterLabel>
   <!-- EN: By destroying the cerebrex core, {PAWN_nameDef} has deactivated mechanoids across the planet.\n\nThe mechanoid threat is over. -->
-  <CerebrexCoreDestroyedLetterText>通過摧毀超智腦核心，{PAWN_nameDef}已中止了整個星球上的機械族。\n\n機械族威脅已被終結。</CerebrexCoreDestroyedLetterText>
+  <CerebrexCoreDestroyedLetterText>透過摧毀超智腦核心，{PAWN_nameDef}已中止了整個星球上的機械族。\n\n機械族威脅已被終結。</CerebrexCoreDestroyedLetterText>
 
   <!-- EN: Cerebrex node -->
   <CerebrexCoreScavengedLetterLabel>超智腦節點</CerebrexCoreScavengedLetterLabel>
@@ -152,6 +152,6 @@
   <!-- EN: {PAWN_nameDef} has arrived in the depths of a massive underground insect lair. The air is heavy with the stench of insect secretions. -->
   <EnteredMegahiveText>{PAWN_nameDef}已抵達一個巨大地下蟲族巢穴的深處。空氣中充滿了昆蟲分泌物的臭味。</EnteredMegahiveText>
   <!-- EN: The gravcore signal is coming from somewhere behind the burrow walls. Attack the burrow walls to explore further. -->
-  <EnteredMegahiveGravcoreExtra>重力核心信號來自洞穴牆壁後方的某個地方。攻擊洞穴牆壁以進一步探索。</EnteredMegahiveGravcoreExtra>
+  <EnteredMegahiveGravcoreExtra>重力核心訊號來自洞穴牆壁後方的某個地方。攻擊洞穴牆壁以進一步探索。</EnteredMegahiveGravcoreExtra>
 
 </LanguageData>

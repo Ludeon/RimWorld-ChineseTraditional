@@ -113,12 +113,12 @@
     <li>secretInfo->監獄營地</li>
     <li>secretInfo->[enemyFaction_leaderTitle]</li>
     <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_faction_name]的[asker_royalTitleInCurrentFaction][asker_nameFull]正在逃避令人不安的政治局勢，並想在[map_definite]躲藏[shuttleDelayTicks_duration]。[threatsInfo5][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
-    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[asker_nameDef]的敵人僱傭了[enemyFaction_name]來拘捕[asker_objective]。[enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[asker_nameDef]的敵人僱用了[enemyFaction_name]來拘捕[asker_objective]。[enemyGroupsParagraph]</li>
     <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[asker_nameDef]的敵人引來機械軍團獵殺[asker_objective]。[enemyGroupsParagraph]</li>
     <li>threatsInfo5(generateThreats==true,threatType==MechClusters)->\n\n[asker_nameDef]的敵人用某種未知的方式引來機械軍團獵殺[asker_objective]。[enemyGroupsParagraph]</li>
     <li>threatsInfo5(generateThreats==false)-></li>
     <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount>=2)->[asker_faction_name]的[asker_royalTitleInCurrentFaction][asker_nameFull]，想與[lodgersCountMinusOne]名[allyAllies]在[map_definite]停留[shuttleDelayTicks_duration]。[threatsInfo6][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
-    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->[asker_nameDef]和[asker_possessive][allyAllies]被列上了暗殺名單，他們需要一個安全的庇護所直到他們可以剷除異己。然而，[asker_nameDef]的敵人僱傭了[enemyFaction_name]來追捕[asker_objective]。\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->[asker_nameDef]和[asker_possessive][allyAllies]被列上了暗殺名單，他們需要一個安全的庇護所直到他們可以剷除異己。然而，[asker_nameDef]的敵人僱用了[enemyFaction_name]來追捕[asker_objective]。\n\n[enemyGroupsParagraph]</li>
     <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->[asker_nameDef]和[asker_possessive][allyAllies]被列上了暗殺名單，他們需要一個安全的庇護所直到他們可以剷除異己。然而，[asker_nameDef]的敵人引誘[enemyFaction_name]來獵殺[asker_objective]。\n\n[enemyGroupsParagraph]</li>
     <li>threatsInfo6(generateThreats==true,threatType==MechClusters)->[asker_nameDef]和[asker_possessive][allyAllies]被列上了暗殺名單，他們需要一個安全的庇護所直到他們可以剷除異己。然而，[asker_nameDef]的敵人以某種未知的方式引誘機械軍團來獵殺[asker_objective]。\n\n[enemyGroupsParagraph]</li>
     <li>threatsInfo6(generateThreats==false)-></li>

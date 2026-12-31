@@ -185,7 +185,7 @@
   <!-- EN: time passed -->
   <TimePassed>經過時間</TimePassed>
   <!-- EN: current radius -->
-  <CurrentRadius>當前半徑</CurrentRadius>
+  <CurrentRadius>目前半徑</CurrentRadius>
   <!-- EN: radius expands in -->
   <RadiusExpandsIn>擴展半徑</RadiusExpandsIn>
   <!-- EN: permanent -->
@@ -235,7 +235,7 @@
   <!-- EN: Using bedrolls due to illness -->
   <UsingBedrollsDueToIllness>因疾病而使用睡袋</UsingBedrollsDueToIllness>
   <!-- EN: Current tile movement time -->
-  <CurrentTileMovementTime>當前區域通行耗時</CurrentTileMovementTime>
+  <CurrentTileMovementTime>目前區域通行耗時</CurrentTileMovementTime>
   <!-- EN: Visibility -->
   <Visibility>可見性</Visibility>
   <!-- EN: Temperature -->
@@ -415,7 +415,7 @@
   <!-- EN: {0} wildness -->
   <CreatureWildness>{0}的野性</CreatureWildness>
   <!-- EN: {0} trainability -->
-  <CreatureTrainability>{0}的智能程度</CreatureTrainability>
+  <CreatureTrainability>{0}的智力程度</CreatureTrainability>
   <!-- EN: Follow master while drafted -->
   <CreatureFollowDrafted>徵召時跟隨主人</CreatureFollowDrafted>
   <!-- EN: Follow master while doing field work -->
@@ -433,9 +433,9 @@
   <!-- EN: lump of {0} -->
   <PreciousLumpLabel>一堆{0}</PreciousLumpLabel>
   <!-- EN: no active research project -->
-  <NoActiveResearchProjectToFinish>無研究項目</NoActiveResearchProjectToFinish>
+  <NoActiveResearchProjectToFinish>無研究計畫</NoActiveResearchProjectToFinish>
   <!-- EN: Current project -->
-  <CurrentProject>目前項目</CurrentProject>
+  <CurrentProject>目前研究</CurrentProject>
   <!-- EN: Research progress -->
   <ResearchProgress>研究進度</ResearchProgress>
   <!-- EN: already has {0} -->
@@ -537,7 +537,7 @@
   <!-- EN: Natural goodwill range -->
   <NaturalGoodwillRange>平常友好度範圍</NaturalGoodwillRange>
   <!-- EN: Natural goodwill is based on faction identities and beliefs. If current goodwill is far from natural goodwill, it will slowly shift towards natural goodwill over time.\n\nAll goodwill effects are multiplied by {0} when moving towards natural goodwill. -->
-  <NaturalGoodwillDescription>平常友好度基於派系的身份和信仰而得。如果當前友好度與平常友好度差距太大，就會隨著時間慢慢趨向平常友好度。所有趨向平常友好度的變化會乘以{0}。</NaturalGoodwillDescription>
+  <NaturalGoodwillDescription>平常友好度基於派系的身分和信仰而得。如果目前友好度與平常友好度差距太大，就會隨著時間慢慢趨向平常友好度。所有趨向平常友好度的變化會乘以{0}。</NaturalGoodwillDescription>
   <!-- EN: reducing resistance of {0_nameIndef} -->
   <JobReport_ReduceResistance>化解{0_nameIndef}的心防</JobReport_ReduceResistance>
   <!-- EN: Too large -->
@@ -670,7 +670,7 @@
   <!-- EN: Progress: {0} ({1} left) -->
   <FermentationProgress>釀造進度：{0}(預計將於{1}後釀造完成)。</FermentationProgress>
   <!-- EN: Non-ideal temperature. Fermentation speed: {0} -->
-  <FermentationBarrelOutOfIdealTemperature>不理想的釀造溫度，當前釀造速度為{0}倍</FermentationBarrelOutOfIdealTemperature>
+  <FermentationBarrelOutOfIdealTemperature>不理想的釀造溫度，目前釀造速度為{0}倍</FermentationBarrelOutOfIdealTemperature>
 
   <!-- TextMotes -->
   <!-- EN: Headshot -->
@@ -1029,7 +1029,7 @@
   <!-- EN: Faction -->
   <Faction>派系</Faction>
   <!-- EN: The faction {PAWN_labelShort} currently belongs to. -->
-  <FactionDesc>{PAWN_labelShort}當前所屬派系。</FactionDesc>
+  <FactionDesc>{PAWN_labelShort}目前所屬派系。</FactionDesc>
   <!-- EN: The faction {PAWN_labelShort} originally belongs to. -->
   <ExtraFactionDesc>{PAWN_labelShort}原屬派系。</ExtraFactionDesc>
   <!-- EN: Equipped -->
@@ -1047,7 +1047,7 @@
   <!-- EN: Incapacitated -->
   <Incapacitated>動彈不得</Incapacitated>
   <!-- EN: In restraints (slowed) -->
-  <InRestraints>被關押(行動減慢)</InRestraints>
+  <InRestraints>被拘束(行動減慢)</InRestraints>
   <!-- EN: Carrying -->
   <Carrying>攜帶</Carrying>
   <!-- EN: Affected by: -->
@@ -1065,7 +1065,7 @@
   <!-- EN: Select next thing in same square.\n\n(*SectionTitle)Shortcut key:(/SectionTitle) {0}\n\nYou can also do this by slowly clicking the same square again. -->
   <SelectNextInSquareTip>選擇同一方格的下一個物件。\n\n快捷鍵：{0}\n\n你也可以慢速再次點擊同一點來選擇。</SelectNextInSquareTip>
   <!-- EN: View information. -->
-  <DefInfoTip>查看關於這個物件的訊息。</DefInfoTip>
+  <DefInfoTip>查看關於這個物件的資訊。</DefInfoTip>
   <!-- EN: Select next thing in same square.\n\nYou can also do this by slowly clicking the same square again. -->
   <SelectNextInSquareTipController>選擇同一方格的下一個物件。\n\n你也可以慢速再次點擊同一點來選擇。</SelectNextInSquareTipController>
 
@@ -1119,7 +1119,7 @@
 
   <!-- Rotting -->
   <!-- EN: Fresh -->
-  <RotStateFresh>新鲜</RotStateFresh>
+  <RotStateFresh>新鮮</RotStateFresh>
   <!-- EN: Rotting -->
   <RotStateRotting>腐爛</RotStateRotting>
   <!-- EN: Dessicated -->
@@ -1269,7 +1269,7 @@
   <!-- EN: Toggle colonist bar.\n\nDisplays icons and basic status for all colonists along the top of the screen.\n\nYou can reorder the colonists in the colonist bar by pressing the left trigger button and dragging them. -->
   <ShowColonistBarToggleButtonController>顯示或隱藏殖民者快捷列。\n\n殖民者快捷列會將所有殖民者的圖像顯示在畫面頂部。\n\n你可以長按LT拖曳來排列殖民者們。</ShowColonistBarToggleButtonController>
   <!-- EN: Toggle automatically expanding the home area around new constructions. -->
-  <AutoHomeAreaToggleButton>自動於新建造的建築附近添加生活區。</AutoHomeAreaToggleButton>
+  <AutoHomeAreaToggleButton>自動於新建造的建築附近新增生活區。</AutoHomeAreaToggleButton>
   <!-- EN: Toggle automatic rebuild of destroyed structures in the home area. -->
   <AutoRebuildButton>切換是否自動重建被破壞的建築。</AutoRebuildButton>
   <!-- EN: Toggle categorized mode on the resource readout. -->
@@ -1309,7 +1309,7 @@
 
   <!-- Game conditions -->
   <!-- EN: Special conditions affecting the area right now. -->
-  <GameConditionsTip>正在影響區域的特殊情况。</GameConditionsTip>
+  <GameConditionsTip>正在影響區域的特殊情況。</GameConditionsTip>
   <!-- EN: time left -->
   <TimeLeft>剩餘時間</TimeLeft>
   <!-- EN: impact date -->
@@ -1383,15 +1383,15 @@
   <!-- EN: Ready for launch. -->
   <ShipReportCanLaunch>準備發射。</ShipReportCanLaunch>
   <!-- EN: Missing critical component -->
-  <ShipReportMissingPart>缺少關鍵性部件</ShipReportMissingPart>
+  <ShipReportMissingPart>缺少關鍵性零件</ShipReportMissingPart>
   <!-- EN: requires -->
   <ShipReportMissingPartRequires>需要</ShipReportMissingPartRequires>
   <!-- EN: No full cryptosleep caskets -->
   <ShipReportNoFullPods>沒有已載人的休眠艙</ShipReportNoFullPods>
   <!-- EN: Hibernating component -->
-  <ShipReportHibernating>待機中的部件</ShipReportHibernating>
+  <ShipReportHibernating>待機中的零件</ShipReportHibernating>
   <!-- EN: Component not yet ready -->
-  <ShipReportNotReady>部件尚未完成準備</ShipReportNotReady>
+  <ShipReportNotReady>零件尚未完成準備</ShipReportNotReady>
   <!-- EN: No settlement to return to. Form a settlement first. -->
   <ShipNoSettlementToReturnTo>沒有可返回的據點。請先建立一個據點。</ShipNoSettlementToReturnTo> 
   <!-- EN: (*Name)Charlon Whitestone(/Name) is ready to begin the reactor's hibernation recovery sequence.\n\nHe warns you that the process will take about 15 days, and the energy signature will be detectable from a long distance away.\n\nThis sort of energy signature indicates interstellar flight capability, and will attract gangs of desperate raiders and swarms of deadly mechanoids.\n\nYou will be assaulted with an intensity you've never seen. Make sure your defenses are prepared first. -->
@@ -1465,7 +1465,7 @@
   <!-- EN: Everyone is dead or gone. This story is over.\n\nPerhaps someone else will find a use for the ruins of this place. -->
   <GameOverEveryoneDead>所有人不是死了就是離開了。這個故事結束了。\n\n也許有一天會有人替這個遺跡找到新的用處。</GameOverEveryoneDead>
   <!-- EN: At near-lightspeed, the planetkiller weapon slammed into the ground with the force of a trillion hydrogen bombs. Like a water balloon shot with a rifle, this world liquified under the impact and sprayed its molten guts across the cosmos.\n\nPart of {0} is now a small asteroid belt. The rest is a molten, radioactive hellscape, constantly rippling with kilometers-high planetquakes.\n\nYou did not survive. -->
-  <GameOverPlanetkillerImpact>一顆行星殺手以接近光速的高速撞擊這顆星球，引發了威力相當於數萬億顆氫彈的毀滅性爆炸，整顆星球就像被子彈貫穿的水球，在衝擊下液化，其核心物質噴發至宇宙中。\n\n一部分的{0}形成一個小行星帶，剩下的星體則成為滿佈熔岩而且強震環伺的輻射地獄。\n\n你未能生還。</GameOverPlanetkillerImpact>
+  <GameOverPlanetkillerImpact>一顆行星殺手以接近光速的高速撞擊這顆星球，引發了威力相當於數兆顆氫彈的毀滅性爆炸，整顆星球就像被子彈貫穿的水球，在衝擊下液化，其核心物質噴發至宇宙中。\n\n一部分的{0}形成一個小行星帶，剩下的星體則成為滿佈熔岩而且強震環伺的輻射地獄。\n\n你未能生還。</GameOverPlanetkillerImpact>
   <!-- EN: You've launched the ship! -->
   <GameOverShipLaunchedIntro>你發射了逃生船！</GameOverShipLaunchedIntro>
   <!-- EN: Your machine persona will now try to guide the ship to a safe place. It might find a prosperous planet in this system. Or, it may undertake a centuries-long journey to another star. It might even decide to hide under ice on an asteroid for a few thousand years, waiting for someone to build a new glitterworld here.\n\nYou'll find out when you wake up. -->
@@ -1581,7 +1581,7 @@
   <!-- EN: Learning helper -->
   <LearningHelper>教學幫手</LearningHelper>
   <!-- EN: In-game tutor that aims to teach you information about topics relevant to your colony's current state -->
-  <LearningHelperTooltip>針對你的殖民地目前狀態而作出引導的內置指導</LearningHelperTooltip>
+  <LearningHelperTooltip>針對你的殖民地目前狀態而作出引導的內建指導</LearningHelperTooltip>
   <!-- EN: Mark as learned -->
   <MarkLearned>標記為已學習</MarkLearned>
   <!-- EN: Already learned -->
@@ -1733,7 +1733,7 @@
   <!-- EN: (existing bond) -->
   <BladelinkAlreadyBonded>(已綁定)</BladelinkAlreadyBonded>
   <!-- EN: A person can only bond with one persona weapon at a time.\n\nTo equip and bond with {WEAPON_labelShort}, {PAWN_nameDef}'s currently bonded weapon {BONDEDWEAPON_labelShort} must first be destroyed. -->
-  <BladelinkAlreadyBondedDialog>一個人只能在同一時間與一個羈絆武器進行綁定。\n\n若要裝備並綁定{WEAPON_labelShort}，必須先銷毀{PAWN_nameDef}當前綁定的武器{BONDEDWEAPON_labelShort}。</BladelinkAlreadyBondedDialog>
+  <BladelinkAlreadyBondedDialog>一個人只能在同一時間與一個羈絆武器進行綁定。\n\n若要裝備並綁定{WEAPON_labelShort}，必須先銷毀{PAWN_nameDef}目前綁定的武器{BONDEDWEAPON_labelShort}。</BladelinkAlreadyBondedDialog>
   <!-- EN: {PAWN_nameDef} is already bonded to {BONDEDWEAPON_labelShort} -->
   <BladelinkAlreadyBondedMessage>{PAWN_nameDef}已經與{BONDEDWEAPON_labelShort}綁定</BladelinkAlreadyBondedMessage>
 
@@ -2084,12 +2084,12 @@
   <MainScreen_AnomalyAvailableNow>全新的異邪擴充包上架了！</MainScreen_AnomalyAvailableNow>
 
   <!-- EN: Disabled by scenario -->
-  <DisabledByScenario>受腳本禁止</DisabledByScenario>
+  <DisabledByScenario>受劇本禁止</DisabledByScenario>
 
   <!-- EN: blocked by roof -->
   <BlockedByRoof>受到屋頂阻擋</BlockedByRoof>
   <!-- EN: Blocked by terrain (requires {0_label} terrain support) -->
-  <BlockedByTerrain>受到地形阻擋(需要{0_label}地形支持)</BlockedByTerrain>
+  <BlockedByTerrain>受到地形阻擋(需要{0_label}地形支撐)</BlockedByTerrain>
 
   <!-- Craters -->
   <!-- EN: Fill in -->

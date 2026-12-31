@@ -75,11 +75,11 @@
     <li>approachInfo(beggarCount>=2,childCount>=2,allChildren==false,priority=1)->一群帶著小孩的窮困的[groupLabelPlural]正在接近殖民地乞求援助</li>
     <li>requestInfo(beggarCount==1)->[beggars0_nameDef]想要[beggingForInfo]</li>
     <li>requestInfo(beggarCount>=2)->這群[groupLabelPlural]想要[beggingForInfo]</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)->[beggars0_nameDef]需要白銀去支付給海賊團伙的欠債，他們正在追捕[beggars0_objective]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)->[beggars0_nameDef]需要白銀去支付給海賊集團的欠債，他們正在追捕[beggars0_objective]</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==Silver,childCount==1,priority=1)->[beggars0_nameDef]需要白銀去贖回[beggars0_possessive]姊姊，她被海賊奴役了</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)->[beggars0_nameDef]需要藥品去治療附近一位受傷的流浪者</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal,childCount==1,priority=1)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]小弟弟，他在附近受傷了</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]愛寵，牠在路上受傷了</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)->[beggars0_nameDef]需要藥品去治療[beggars0_possessive]寵物，牠在路上受傷了</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)->[beggars0_nameDef]需要[requestedThing_label]，好為一位體弱的朋友接種，以抵抗致命疾病</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)->[beggars0_nameDef]想借酒澆愁，因為[beggars0_possessive]一名旅伴在可怕的意外中喪生</li>
     <li>claimInfo(beggarCount==1,requestedThingDefName==Beer,childCount==1,priority=1)->[beggars0_nameDef]需要[requestedThing_label]來舒緩重病叔叔的痛苦</li>

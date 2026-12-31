@@ -87,7 +87,7 @@
   <!-- EN: For prisoners -->
   <CommandBedSetForPrisonersLabel>設為俘虜專用</CommandBedSetForPrisonersLabel>
   <!-- EN: Whether beds in this room should be used by prisoners. -->
-  <CommandBedSetForPrisonersDesc>將這個房間内的床設為俘虜專用。</CommandBedSetForPrisonersDesc>
+  <CommandBedSetForPrisonersDesc>將這個房間內的床設為俘虜專用。</CommandBedSetForPrisonersDesc>
   <!-- EN: Only beds in enclosed spaces can be set for prisoners. -->
   <CommandBedSetForPrisonersFailOutdoors>無法將室外的床設為俘虜專用。</CommandBedSetForPrisonersFailOutdoors>
   <!-- EN: Medical -->
@@ -154,7 +154,7 @@
   <CommandCopyPlanSelectionPasteMouse>貼上已選取的範圍</CommandCopyPlanSelectionPasteMouse>
 
   <!-- EN: Delete -->
-  <CommandDeleteZoneLabel>删除</CommandDeleteZoneLabel>
+  <CommandDeleteZoneLabel>刪除</CommandDeleteZoneLabel>
   <!-- EN: Delete this zone. -->
   <CommandDeleteZoneDesc>刪除這個區域。</CommandDeleteZoneDesc>
 
@@ -171,7 +171,7 @@
   <!-- EN: Allow sowing -->
   <CommandAllowSow>允許播種</CommandAllowSow>
   <!-- EN: When disabled, colonists will never sow new plants in this zone. They will still harvest. -->
-  <CommandAllowSowDesc>禁止播種後，殖民者不會在此區域種植植物。但他們還是會收獲植物。</CommandAllowSowDesc>
+  <CommandAllowSowDesc>禁止播種後，殖民者不會在此區域種植植物。但他們還是會收穫植物。</CommandAllowSowDesc>
 
   <!-- EN: Allow cutting -->
   <CommandAllowCut>允許裁剪</CommandAllowCut>
@@ -197,7 +197,7 @@
   <!-- EN: Extract shell -->
   <CommandExtractShell>退出砲彈</CommandExtractShell>
   <!-- EN: Unloads the current shell so it can be replaced with different ammunition. -->
-  <CommandExtractShellDesc>退出當前裝填的砲彈，更換其他不同的彈種。</CommandExtractShellDesc>
+  <CommandExtractShellDesc>退出目前裝填的砲彈，更換其他不同的彈種。</CommandExtractShellDesc>
   <!-- EN: Target beyond maximum range. -->
   <MessageTargetBeyondMaximumRange>目標超出最大射程。</MessageTargetBeyondMaximumRange>
   <!-- EN: Target below minimum range. -->
@@ -217,7 +217,7 @@
   <!-- EN: Start ship -->
   <CommandShipStartup>啟動星艦</CommandShipStartup>
   <!-- EN: Wake up hibernating ship components. -->
-  <CommandShipStartupDesc>喚醒待機中的星艦部件。</CommandShipStartupDesc>
+  <CommandShipStartupDesc>喚醒待機中的星艦零件。</CommandShipStartupDesc>
 
   <!-- Pod -->
   <!-- EN: Eject sleeper -->
@@ -351,7 +351,7 @@
   <!-- EN: Reform caravan -->
   <CommandReformCaravan>重組旅隊</CommandReformCaravan>
   <!-- EN: Reform a group of colonists. The colonists will leave their current area and await further orders. -->
-  <CommandReformCaravanDesc>重新組織殖民者。殖民者會離開當前區域，等待下一步命令。</CommandReformCaravanDesc>
+  <CommandReformCaravanDesc>重新組織殖民者。殖民者會離開目前區域，等待下一步命令。</CommandReformCaravanDesc>
   <!-- EN: There are still some enemies in this area. -->
   <CommandReformCaravanFailHostilePawns>仍有敵人在此區域內。</CommandReformCaravanFailHostilePawns>
 
@@ -409,7 +409,7 @@
   <!-- EN: Abandon -->
   <CommandAbandonHome>遺棄</CommandAbandonHome>
   <!-- EN: Abandon this area. The area will become inaccessible and you will not be able to return here ever again. After abandoning your home, you will be able to order one of your caravans to settle in a new area. -->
-  <CommandAbandonHomeDesc>遺棄此區域。你將無法進入或訪問此區域。遺棄你的家園之後，你可以命令你的旅隊建立一個新據點。</CommandAbandonHomeDesc>
+  <CommandAbandonHomeDesc>遺棄此區域。你將無法進入或返回此區域。遺棄你的家園之後，你可以命令你的旅隊建立一個新據點。</CommandAbandonHomeDesc>
   <!-- EN: All of your colonists are there. -->
   <CommandAbandonHomeFailAllColonistsThere>你所有的殖民者都在區域內。</CommandAbandonHomeFailAllColonistsThere>
   
@@ -704,19 +704,19 @@
 
   <!-- Storage linking -->
   <!-- EN: Link settings -->
-  <LinkStorageSettings>連結存儲設定</LinkStorageSettings>
+  <LinkStorageSettings>連結儲存設定</LinkStorageSettings>
   <!-- EN: Link storage settings for multiple selected buildings so that they share storage settings.\n\nThe group will start with the settings of whatever you selected first. -->
-  <LinkStorageSettingsDesc>為多個選取的建築物連結存儲設定，從而讓他們擁有同一設定。\n\n整組設定會跟隨最先選中的那個。</LinkStorageSettingsDesc>
+  <LinkStorageSettingsDesc>為多個選取的建築物連結儲存設定，從而讓他們擁有同一設定。\n\n整組設定會跟隨最先選中的那個。</LinkStorageSettingsDesc>
   <!-- EN: You must select two or more buildings to link their storage settings. -->
-  <LinkStorageDisabledSelectTwo>你必須選取兩個或以上建築物才能連結存儲設定。</LinkStorageDisabledSelectTwo>
+  <LinkStorageDisabledSelectTwo>你必須選取兩個或以上建築物才能連結儲存設定。</LinkStorageDisabledSelectTwo>
   <!-- EN: Already linked. -->
   <AlreadyLinked>已被連結。</AlreadyLinked>
   <!-- EN: Unlink settings -->
   <UnlinkStorageSettings>解除連結</UnlinkStorageSettings>
   <!-- EN: Unlink this from other buildings' storage settings so its settings can be set independently. -->
-  <UnlinkStorageSettingsDesc>解除與其他建築物連結的存儲設定，使它能被單獨設定。</UnlinkStorageSettingsDesc>
+  <UnlinkStorageSettingsDesc>解除與其他建築物連結的儲存設定，使它能被單獨設定。</UnlinkStorageSettingsDesc>
   <!-- EN: Linked storage settings -->
-  <LinkedStorageSettings>連結存儲設定</LinkedStorageSettings>
+  <LinkedStorageSettings>連結儲存設定</LinkedStorageSettings>
   <!-- EN: 1 building -->
   <OneBuilding>1建築物</OneBuilding>
   <!-- EN: {0} buildings -->

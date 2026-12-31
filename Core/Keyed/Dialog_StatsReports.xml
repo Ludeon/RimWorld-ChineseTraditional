@@ -107,7 +107,7 @@
   <!-- EN: average of all attacks -->
   <AverageOfAllAttacks>全部攻擊平均值</AverageOfAllAttacks>
   <!-- EN: Scenario -->
-  <StatsReport_ScenarioFactor>腳本設定</StatsReport_ScenarioFactor>
+  <StatsReport_ScenarioFactor>劇本設定</StatsReport_ScenarioFactor>
   <!-- EN: Ingredients -->
   <StatsReport_IngredientsMass>材料</StatsReport_IngredientsMass>
   <!-- EN: Permanently disabled. -->
@@ -115,7 +115,7 @@
   <!-- EN: {0} -->
   <StatsReport_Inspiration>{0}</StatsReport_Inspiration>
   <!-- EN: Added body parts -->
-  <StatsReport_AddedBodyPartsMass>添加身體部件</StatsReport_AddedBodyPartsMass>
+  <StatsReport_AddedBodyPartsMass>新增身體部位</StatsReport_AddedBodyPartsMass>
   <!-- EN: Material effect multiplier -->
   <StatsReport_StuffEffectMultiplier>素材影響率</StatsReport_StuffEffectMultiplier>
   <!-- EN: Resting -->
@@ -239,7 +239,7 @@
   <!-- EN: The chance that this creature will attack when a tamer tries to tame it and fails. -->
   <Stat_Race_Animal_TameFailedRevengeChance_Desc>馴服失敗時，這種生物反擊的機率。</Stat_Race_Animal_TameFailedRevengeChance_Desc>
   <!-- EN: This creature's general mental aptitude for training. This is a combination of intelligence and attentiveness. It determines which kinds of tasks this creature can be trained to perform. -->
-  <Stat_Race_Trainability_Desc>這種生物訓練的智能程度。這是智力與專注力的組合。這決定訓練這種生物可以做哪些工作。</Stat_Race_Trainability_Desc>
+  <Stat_Race_Trainability_Desc>這種生物訓練的智力程度。這是智力與專注力的組合。這決定訓練這種生物可以做哪些工作。</Stat_Race_Trainability_Desc>
   <!-- EN: The average life expectancy of this creature. -->
   <Stat_Race_LifeExpectancy_Desc>這種生物的平均壽命。</Stat_Race_LifeExpectancy_Desc>
   <!-- EN: Whether this creature is blocked by fences and barricades. -->
@@ -247,7 +247,7 @@
   <!-- EN: How often a tame animal will attempt to roam away and exit the map.\n\nAnimals will only roam if they have a direct path to the map edge. You can use fences, barricades, walls, and doors to prevent this.\n\nAnimal handlers can rope roaming animals and bring them back to a pen. -->
   <Stat_Race_RoamInterval_Desc>一個被馴服的動物多久會嘗試流浪並離開地圖。動物只有在有一條直接通往地圖邊緣的路線時才會流浪。你可以使用柵欄、路障、牆壁和門來防止這種狀況。\n\n馴獸師可以用繩子拴住流浪的動物，並把牠們帶回圍欄裡。</Stat_Race_RoamInterval_Desc>
   <!-- EN: The recreational value of ingesting this. Higher numbers will fulfill the recreation need more. -->
-  <Stat_Thing_Ingestible_Joy_Desc>攝入此物品所獲得的娛樂值。更高的數值將滿足更多的娛樂需求。</Stat_Thing_Ingestible_Joy_Desc>
+  <Stat_Thing_Ingestible_Joy_Desc>攝取此物品所獲得的娛樂值。更高的數值將滿足更多的娛樂需求。</Stat_Thing_Ingestible_Joy_Desc>
   <!-- EN: The weight of this creature and their equipment. -->
   <Stat_Mass_Desc>此生物的重量及其裝備。</Stat_Mass_Desc>
   <!-- EN: Base mass -->
@@ -281,7 +281,7 @@
   <!-- EN: The chance that a shot will directly hit its target if not intercepted, dodged or stopped. -->
   <Stat_Thing_Weapon_DirectHitChance_Desc>如果沒有被阻擋，閃避或停止，射擊將直接命中目標的機率。</Stat_Thing_Weapon_DirectHitChance_Desc>
   <!-- EN: This body part's effect on the mood of the owner. -->
-  <Stat_Thing_MoodChange_Desc>此身體部件對擁有者的心情影響。</Stat_Thing_MoodChange_Desc>
+  <Stat_Thing_MoodChange_Desc>此身體部位對擁有者的心情影響。</Stat_Thing_MoodChange_Desc>
   <!-- EN: The main skill used while performing this recipe.\n\nIt determines the quality of the result, and is learned while performing this recipe. -->
   <Stat_Recipe_Skill_Desc>執行此清單時使用的主要技能。\n\n它決定了產品品質，並在進行製作時獲得相應的技能經驗。</Stat_Recipe_Skill_Desc>
   <!-- EN: The ingredients required to perform this recipe. -->
@@ -325,11 +325,11 @@
   <!-- EN: The mental abilities this affects. -->
   <Stat_Hediff_Affects_Desc>對精神方面的影響。※</Stat_Hediff_Affects_Desc>
   <!-- EN: Hunger rate offset -->
-  <Stat_Hediff_HungerRateOffset_Name>饑餓率</Stat_Hediff_HungerRateOffset_Name>
+  <Stat_Hediff_HungerRateOffset_Name>飢餓率</Stat_Hediff_HungerRateOffset_Name>
   <!-- EN: A multiplier on the rate at which the food need depletes. -->
-  <Stat_Hediff_HungerRateFactor_Desc>饑餓率。</Stat_Hediff_HungerRateFactor_Desc>
+  <Stat_Hediff_HungerRateFactor_Desc>飢餓率。</Stat_Hediff_HungerRateFactor_Desc>
   <!-- EN: An offset on the rate at which the food need depletes. -->
-  <Stat_Hediff_HungerRateOffset_Desc>饑餓率</Stat_Hediff_HungerRateOffset_Desc>
+  <Stat_Hediff_HungerRateOffset_Desc>飢餓率</Stat_Hediff_HungerRateOffset_Desc>
   <!-- EN: Sleep fall rate -->
   <Stat_Hediff_TirednessOffset_Name>疲憊率</Stat_Hediff_TirednessOffset_Name>
   <!-- EN: An offset applied to the rate at which the creature's sleep need falls. -->
@@ -349,7 +349,7 @@
   <!-- EN: This floor is considered fine and suitable for royalty. -->
   <Stat_Thing_Terrain_Fine_Desc>這地板稱得上是精美的，適合貴族使用。</Stat_Thing_Terrain_Fine_Desc>
   <!-- EN: The amount of power this building will draw from the power grid. -->
-  <Stat_Thing_PowerConsumption_Desc>此建築物將從電線中獲取的電量。</Stat_Thing_PowerConsumption_Desc>
+  <Stat_Thing_PowerConsumption_Desc>此建築物將從電線中取得的電量。</Stat_Thing_PowerConsumption_Desc>
   <!-- EN: {CHARGENOUN_plural} remaining -->
   <Stat_Thing_ReloadChargesRemaining_Name>{CHARGENOUN_plural}剩餘</Stat_Thing_ReloadChargesRemaining_Name>
   <!-- EN: The number of {CHARGENOUN_plural} remaining on this object. If these run out, the special ability can no longer be used. -->
@@ -456,7 +456,7 @@
   <!-- EN: Style -->
   <Stat_Thing_StyleLabel>風格</Stat_Thing_StyleLabel>
   <!-- EN: An object's style determines its appearance. This has no gameplay effect. Styles often form the differing methods of construction used by people of different beliefs and cultures. -->
-  <Stat_Thing_StyleDesc>一個物體的風格決定了它的外觀。這沒有游戲的效果。風格通常由不同信仰和文化的人透過使用不同的建築方法形成。</Stat_Thing_StyleDesc>
+  <Stat_Thing_StyleDesc>一個物體的風格決定了它的外觀。這沒有遊戲的效果。風格通常由不同信仰和文化的人透過使用不同的建築方法形成。</Stat_Thing_StyleDesc>
 
   <!-- EN: Gestation time -->
   <Stat_Animal_GestationTime>妊娠週期</Stat_Animal_GestationTime>
@@ -561,7 +561,7 @@
   <!-- EN: Source -->
   <Stat_Source_Label>來源</Stat_Source_Label>
   <!-- EN: This content came from the official expansion -->
-  <Stat_Source_OfficialExpansionReport>這個內容來自於官方擴展包</Stat_Source_OfficialExpansionReport>
+  <Stat_Source_OfficialExpansionReport>這個內容來自於官方擴充包</Stat_Source_OfficialExpansionReport>
   <!-- EN: This content came from the mod -->
   <Stat_Source_ModReport>這個內容來自於模組</Stat_Source_ModReport>
 
@@ -581,6 +581,6 @@
   <!-- EN: Available training -->
   <StatsReport_AvailableTraining>可用的訓練</StatsReport_AvailableTraining>
   <!-- EN: The tasks that this creature can be trained to perform. The available training is dependent on the creature's trainability, body size, and species. -->
-  <StatsReport_AvailableTraining_Desc>此生物可被訓練而進行的工作。可用的訓練視乎生物的智能程度、體型、和種族。</StatsReport_AvailableTraining_Desc>
+  <StatsReport_AvailableTraining_Desc>此生物可被訓練而進行的工作。可用的訓練視乎生物的智力程度、體型、和種族。</StatsReport_AvailableTraining_Desc>
   
 </LanguageData>

@@ -10,11 +10,11 @@
     <li>attackReason->claim that the surveying scanner is secretly a weapon and its activation has caused psychic disturbances</li>
   -->
   <SurveySite.questContentRules.rulesStrings>
-    <li>attackReason->聲稱勘測掃描器是用來刺探他們的秘密儀式</li>
+    <li>attackReason->聲稱勘測掃描器是用來刺探他們的祕密儀式</li>
     <li>attackReason->說勘測地點侵犯了他們的領土</li>
     <li>attackReason->說他們被派來摧毀掃描器以作為報復</li>
     <li>attackReason->聲稱勘測掃描器太靠近他們的一處隱藏儲藏點</li>
-    <li>attackReason->想要拆除勘測設備以獲取零件</li>
+    <li>attackReason->想要拆除勘測設備以取得零件</li>
     <li>attackReason->聲稱勘測掃描器其實是一種武器，其啟動時引起了心靈擾動</li>
   </SurveySite.questContentRules.rulesStrings>
   <!-- EN:
@@ -56,7 +56,7 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <SurveySite.LetterLabelQuestExpired.slateRef>任務失效：[resolvedQuestName]</SurveySite.LetterLabelQuestExpired.slateRef>
   <!-- EN: The scanner has gone offline. The quest [resolvedQuestName] has expired. -->
-  <SurveySite.LetterTextQuestExpired.slateRef>掃描器已下線。任務[resolvedQuestName]失效。</SurveySite.LetterTextQuestExpired.slateRef>
+  <SurveySite.LetterTextQuestExpired.slateRef>掃描器已離線。任務[resolvedQuestName]失效。</SurveySite.LetterTextQuestExpired.slateRef>
   <!-- EN: {BASETEXT}\n\nThe [enemyFaction_pawnsPlural] [attackReason]. -->
   <SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>{BASETEXT}\n\n[enemyFaction_pawnsPlural][attackReason]。</SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>
   <!-- EN: Quest completed -->

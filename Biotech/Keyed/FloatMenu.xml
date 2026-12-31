@@ -55,7 +55,7 @@
   <!-- EN: {PAWN_nameDef} is too old. -->
   <PawnIsTooOld>{PAWN_nameDef}太老了。</PawnIsTooOld>
   <!-- EN: {PAWN_nameDef} is suffering from biostarvation. -->
-  <PawnBiostarving>{PAWN_nameDef}正陷入生理饑餓。</PawnBiostarving>
+  <PawnBiostarving>{PAWN_nameDef}正陷入生理飢餓。</PawnBiostarving>
   <!-- EN: No available people -->
   <NoViablePawns>沒有適合的人</NoViablePawns>
   <!-- EN: No extractable people -->
@@ -83,7 +83,7 @@
   <TemporaryFactionMember>{PAWN_nameDef}是派系的臨時成員。</TemporaryFactionMember>
 
   <!-- EN: Scanner not initiated -->
-  <SubcoreScannerNotInit>掃描儀未啟動</SubcoreScannerNotInit>
+  <SubcoreScannerNotInit>掃描器未啟動</SubcoreScannerNotInit>
   <!-- EN: Waiting for ingredients -->
   <SubcoreScannerRequiresIngredients>等待材料</SubcoreScannerRequiresIngredients>
   <!-- EN: Occupied -->
@@ -92,11 +92,11 @@
   <EnterSubcoreScanner>進入{0}</EnterSubcoreScanner>
 
   <!-- EN: Breastfeed {BABY_labelShort} -->
-  <BabyCareBreastfeed>母乳喂哺{BABY_labelShort}</BabyCareBreastfeed>
+  <BabyCareBreastfeed>母乳餵哺{BABY_labelShort}</BabyCareBreastfeed>
   <!-- EN: Cannot breastfeed {BABY_labelShort} -->
-  <BabyCareBreastfeedUnable>無法喂哺{BABY_labelShort}</BabyCareBreastfeedUnable>
+  <BabyCareBreastfeedUnable>無法餵哺{BABY_labelShort}</BabyCareBreastfeedUnable>
   <!-- EN: Already breastfeeding {BABY_labelShort} -->
-  <AlreadyBreastfeeding>已在喂哺{BABY_labelShort}</AlreadyBreastfeeding>
+  <AlreadyBreastfeeding>已在餵哺{BABY_labelShort}</AlreadyBreastfeeding>
   <!-- EN: No baby-edible food -->
   <NoBabyFood>沒有嬰兒食品</NoBabyFood>
 
@@ -114,7 +114,7 @@
   <!-- EN: {MOM_labelShort} does not have enough milk -->
   <BreastfeedFailReason_MomNotEnoughMilk>{MOM_labelShort}母乳量不足</BreastfeedFailReason_MomNotEnoughMilk>
   <!-- EN: {MOM_labelShort} cannot breastfeed right now -->
-  <BreastfeedFailReason_MomInMentalState>{MOM_labelShort}目前無法喂哺</BreastfeedFailReason_MomInMentalState>
+  <BreastfeedFailReason_MomInMentalState>{MOM_labelShort}目前無法餵哺</BreastfeedFailReason_MomInMentalState>
   <!-- EN: {BABY_labelShort} is too full to suckle -->
   <BreastfeedFailReason_BabyTooFull>{BABY_labelShort}飽到喝不下了</BreastfeedFailReason_BabyTooFull>
   <!-- EN: {BABY_labelShort} is forbidden to {MOM_labelShort} -->
@@ -124,7 +124,7 @@
   <!-- EN: {MOM_labelShort} is forbidden to {HAULER_labelShort} -->
   <BreastfeedFailReason_MomForbiddenToHauler>{MOM_labelShort}被禁止與{HAULER_labelShort}接觸</BreastfeedFailReason_MomForbiddenToHauler>
   <!-- EN: {MOM_labelShort} can breastfeed {BABY_labelShort} without help -->
-  <BreastfeedFailReason_MomIsMobile>{MOM_labelShort}可以不靠協助自行喂哺{BABY_labelShort}</BreastfeedFailReason_MomIsMobile>
+  <BreastfeedFailReason_MomIsMobile>{MOM_labelShort}可以不靠協助自行餵哺{BABY_labelShort}</BreastfeedFailReason_MomIsMobile>
   <!-- EN: {HAULER_labelShort} cannot go from {BABY_labelShort} to {MOM_labelShort} -->
   <BreastfeedFailReason_HaulerCannotReachMom>{HAULER_labelShort}無法從{BABY_labelShort}走到{MOM_labelShort}</BreastfeedFailReason_HaulerCannotReachMom>
   <!-- EN: {HAULER_labelShort} cannot reach {BABY_labelShort} -->

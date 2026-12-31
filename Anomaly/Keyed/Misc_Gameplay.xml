@@ -7,7 +7,7 @@
   <!-- EN: Rising. -->
   <ShamblerRising>站起。</ShamblerRising>
   <!-- EN: Standing listlessly. -->
-  <ShamblerStanding>無力地站着。</ShamblerStanding>
+  <ShamblerStanding>無力地站著。</ShamblerStanding>
   <!-- EN: Shuffling listlessly. -->
   <ShamblerShuffling>無力地拖著腳步。</ShamblerShuffling>
   <!-- EN: Be careful, the group contains a shambler gorehulk. -->
@@ -289,7 +289,7 @@
   <!-- EN: ready to study -->
   <ReadyToStudy>可以被研究</ReadyToStudy>
   <!-- EN: No active anomaly research project selected for {0} knowledge category. -->
-  <NoActiveResearchProject>沒有為{0}知識類別所選的異邪研究項目。</NoActiveResearchProject>
+  <NoActiveResearchProject>沒有為{0}知識類別所選的異邪研究計畫。</NoActiveResearchProject>
   <!-- EN: Capturable -->
   <Capturable>可捕獲</Capturable>
   <!-- EN: Must be captured in a holding platform. -->
@@ -345,7 +345,7 @@
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because {INFECTED_nameDef} died. -->
   <MetalhorrorReasonHostDied>{INFECTED_nameDef}的懼金因為{INFECTED_nameDef}死亡而出現了。</MetalhorrorReasonHostDied>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was detected by {PAWN_nameDef} during a surgical inspection. -->
-  <MetalhorrorReasonSurgeryInspected>{INFECTED_nameDef}的懼金因為在手術檢查時被{PAWN_nameDef}檢測到而出現了。</MetalhorrorReasonSurgeryInspected>
+  <MetalhorrorReasonSurgeryInspected>{INFECTED_nameDef}的懼金因為在手術檢查時被{PAWN_nameDef}偵測到而出現了。</MetalhorrorReasonSurgeryInspected>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged for unknown reasons. -->
   <MetalhorrorReasonRandom>{INFECTED_nameDef}的懼金因為不明原因而出現了。</MetalhorrorReasonRandom>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged upon sensing it was being taken away from the colony. -->
@@ -364,13 +364,13 @@
   <!-- EN: Gray flesh -->
   <LetterGrayFleshDiscoveredLabel>灰肉</LetterGrayFleshDiscoveredLabel>
   <!-- EN: {PAWN_nameDef} has discovered a strip of fleshy tissue. It resembles human skin stained gray by tiny metallic particles. It must have sloughed off someone during flesh liquification.\n\nSomeone here may not be what they seem.\n\nThere are several ways to detect imposters:\n\n{METHODS}\n\nWarning: Some parasites can control the mind and even be transmitted to others. -->
-  <LetterGrayFleshDiscovered>{PAWN_nameDef}發現了一條肉質組織。它像是人類的皮膚被金屬微粒染成灰色。這一定是某人在肉體液化時脫落的。\n\n這裡有人可能並非外表呈現的樣子。\n\n有幾種方法可以檢測冒牌者：\n\n{METHODS}\n\n警告：有些寄生蟲可以控制心靈，甚至傳播給其他人。</LetterGrayFleshDiscovered>
+  <LetterGrayFleshDiscovered>{PAWN_nameDef}發現了一條肉質組織。它像是人類的皮膚被金屬微粒染成灰色。這一定是某人在肉體液化時脫落的。\n\n這裡有人可能並非外表呈現的樣子。\n\n有幾種方法可以檢驗冒牌者：\n\n{METHODS}\n\n警告：有些寄生蟲可以控制心靈，甚至傳播給其他人。</LetterGrayFleshDiscovered>
   
   <!-- EN: The “interrogate” prisoner interaction mode is now unlocked. -->
   <LetterInterrogationUnlocked>已解鎖「審問」俘虜互動模式。</LetterInterrogationUnlocked>
   
   <!-- EN: Imprison someone and send a warden to interrogate them about their true identity. This can take many days. -->
-  <LetterGrayFleshMethodOne>監禁俘虜並派出獄卒審問其真實身份。這可能需要數天的時間。</LetterGrayFleshMethodOne>
+  <LetterGrayFleshMethodOne>監禁俘虜並派出獄卒審問其真實身分。這可能需要數天的時間。</LetterGrayFleshMethodOne>
   <!-- EN: Collect more gray flesh and analyze it to determine the biosignature of the threat. Then, use the surgical inspection operation to search for that biosignature. It could take a long time to collect enough samples, and the surgery is invasive. -->
   <LetterGrayFleshMethodTwo>收集更多灰肉進行分析，以確定威脅的生物特徵。接著使用外科檢查手術尋找該生物特徵。收集足夠的樣本需要很長的時間，而且手術是侵入性的。</LetterGrayFleshMethodTwo>
   <!-- EN: Execute or banish whoever you suspect. -->
