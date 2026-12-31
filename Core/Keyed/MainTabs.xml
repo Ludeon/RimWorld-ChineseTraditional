@@ -35,7 +35,7 @@
   <!-- EN: Low priority -->
   <Priority4>低優先度</Priority4>
   <!-- EN: {0}\n\nThe faction {1_nameDef} currently belongs to.\n\nClick to view faction. -->
-  <PawnFactionInfo>{0}\n\n當前屬於{1_nameDef}。\n\n點擊以查看派系。</PawnFactionInfo>
+  <PawnFactionInfo>{0}\n\n目前屬於{1_nameDef}。\n\n點擊以查看派系。</PawnFactionInfo>
   <!-- EN: Disabled by {0} backstory -->
   <WorkDisabledByBackstory>{0}的背景故事禁用</WorkDisabledByBackstory>
   <!-- EN: Disabled by {0} trait -->
@@ -209,11 +209,11 @@
   <!-- EN: Prerequisite(s) not completed -->
   <PrerequisitesNotCompleted>前置條件未完成</PrerequisitesNotCompleted>
   <!-- EN: No project active. -->
-  <NoProjectSelected>沒有進行中的項目。</NoProjectSelected>
+  <NoProjectSelected>沒有進行中的研究。</NoProjectSelected>
   <!-- EN: Active projects -->
-  <ActiveProjectPlural>進行中的項目</ActiveProjectPlural>
+  <ActiveProjectPlural>進行中的研究</ActiveProjectPlural>
   <!-- EN: Active project -->
-  <ActiveProject>進行中的項目</ActiveProject>
+  <ActiveProject>進行中的研究</ActiveProject>
   <!-- EN: Stop research -->
   <StopResearch>停止研究</StopResearch>
   <!-- EN: Missing required research facilities -->
@@ -225,9 +225,9 @@
   <!-- EN: Project base cost {0} becomes {1} for you because of your tech level. -->
   <ResearchCostComparison>根據你的文明等級，基本研究消耗由{0}變為{1}。</ResearchCostComparison>
   <!-- EN: Techprints are available from these factions via trade and quests: -->
-  <ResearchTechprintsFromFactions>這些科技藍圖可以透過派系的交易、任務來獲取:</ResearchTechprintsFromFactions>
+  <ResearchTechprintsFromFactions>這些科技藍圖可以透過派系的交易、任務來取得:</ResearchTechprintsFromFactions>
   <!-- EN: Your faction tech level is {0}, but this project's tech level is {1}. Research speed will be multiplied by {2}. -->
-  <TechLevelTooLow>你的派系文明等級為{0}，但此項目的技術等級為{1}。研究速度將乘以{2}。</TechLevelTooLow>
+  <TechLevelTooLow>你的派系文明等級為{0}，但此研究的技術等級為{1}。研究速度將乘以{2}。</TechLevelTooLow>
   <!-- EN: Unlocked with -->
   <UnlockedWith>解鎖自</UnlockedWith>
   <!-- EN: Research one or more of this project's prerequisites to discover it. -->
@@ -305,7 +305,7 @@
   <!-- EN: Select hives -->
   <SelectHiveTargets>選擇蟲巢</SelectHiveTargets>
   <!-- EN: Challenge rating. This is a general rating for how difficult the quest will be relative to your current strength. More challenging quests give greater rewards.\n\n1: Normal\n2: Hard\n3: Extreme\n4: Ultimate -->
-  <QuestChallengeRatingTip>挑戰等級。這是一個綜合的難易度評級，顯示該任務相對於你當前的實力有多少差距。更具挑戰性的任務會帶來更大的獎勵。\n\n1: 普通\n2: 困難\n3: 極難\n4: 終極</QuestChallengeRatingTip>
+  <QuestChallengeRatingTip>挑戰等級。這是一個綜合的難易度評級，顯示該任務相對於你目前的實力有多少差距。更具挑戰性的任務會帶來更大的獎勵。\n\n1: 普通\n2: 困難\n3: 極難\n4: 終極</QuestChallengeRatingTip>
   <!-- EN: To accept this quest, you need -->
   <QuestAcceptanceRequirementsDescription>要接受此任務，你需要</QuestAcceptanceRequirementsDescription>
   <!-- EN: free bedrooms that satisfy the title requirements of -->
@@ -325,7 +325,7 @@
   <!-- EN: that {PROJECT_label} has been researched. -->
   <QuestRequiresResearch>{PROJECT_label}已被研究完成。</QuestRequiresResearch>
   <!-- EN: to finish the ongoing bestowing ceremony quest -->
-  <QuestCanNotStartUntilBestowingCeremonyFinished>完成正在進行的授勛儀式任務</QuestCanNotStartUntilBestowingCeremonyFinished>
+  <QuestCanNotStartUntilBestowingCeremonyFinished>完成正在進行的授勳儀式任務</QuestCanNotStartUntilBestowingCeremonyFinished>
   <!-- EN: Reward preferences -->
   <ChooseRewards>報酬偏好</ChooseRewards>
   <!-- EN: Tell other factions what kinds of rewards you want in future quests. This doesn't affect quests that were already offered. -->
@@ -339,9 +339,9 @@
   <!-- EN: Whether you wish to be rewarded via improved faction relations with {FACTION_name}.\n\nIf this is disabled, {FACTION_name} will offer other types of rewards instead.\n\nThis setting only affects newly-generated quests. -->
   <AcceptGoodwillDesc>是否希望獲得可以提昇與{FACTION_name}的關係的任務。\n\n如果禁用此功能，{FACTION_name}將提供其他類型的獎勵。\n\n此設定只會影響新接到的任務。</AcceptGoodwillDesc>
   <!-- EN: You are currently opting in to receive {FACTION_royalFavorLabel}. -->
-  <RoyalFavorOn>當前選擇接受{FACTION_royalFavorLabel}任務。</RoyalFavorOn>
+  <RoyalFavorOn>目前選擇接受{FACTION_royalFavorLabel}任務。</RoyalFavorOn>
   <!-- EN: You are currently opting out of receiving {FACTION_royalFavorLabel}. -->
-  <RoyalFavorOff>當前選擇不接受{FACTION_royalFavorLabel}任務。</RoyalFavorOff>
+  <RoyalFavorOff>目前選擇不接受{FACTION_royalFavorLabel}任務。</RoyalFavorOff>
   <!-- EN: Your goodwill with {0_name} will improve by {1}.\n\nCurrent goodwill: {4} ({5}).\n\nGoodwill measures the general relationship between factions. If it falls below {2}, the faction becomes hostile and will raid your settlements and caravans. If it rises above {3}, the faction will become your ally and send fighters to help you when they can. Otherwise, the faction remains neutral and will trade and talk with you freely. -->
   <GoodwillTip>你與{0_name}的友好度將提昇{1}。\n\n目前的友好度：{4}({5})。\n\n友好度是與各派系之間的關係。該派系保持中立，並會跟你交易和對話。如果低於{2}就會敵視你，並會襲擊你的據點和旅隊。如果高於{3}就會變成盟友，並盡可能的幫助你。</GoodwillTip>
   <!-- EN: {0_labelShort} joins -->

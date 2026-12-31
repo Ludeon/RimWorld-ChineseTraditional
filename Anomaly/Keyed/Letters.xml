@@ -188,9 +188,9 @@
   
   <!-- Distress signal -->
   <!-- EN: Distress signal -->
-  <DistressSignalLabel>求救信號</DistressSignalLabel>
+  <DistressSignalLabel>求救訊號</DistressSignalLabel>
   <!-- EN: You've intercepted a distress signal from a nearby camp of {FACTION_name}.\n\nThe frantic voice begs for immediate assistance defending against a threat. They offer everything at their camp in return for help, including shards of powerful archotechnology.\n\nAs the voice tries to explain the nature of the threat, the signal goes dead. -->
-  <DistressSignalText>你截獲了來自附近{FACTION_name}營地的求救信號。\n\n一個情緒失控的聲音乞求立即援助抵禦威脅。他們會提供營地內的一切作為回報，還包括強大的遠古科技碎片。\n\n當這股聲音試圖解釋此威脅的性質時，信號就斷訊了。</DistressSignalText>
+  <DistressSignalText>你截獲了來自附近{FACTION_name}營地的求救訊號。\n\n一個情緒失控的聲音乞求立即援助抵禦威脅。他們會提供營地內的一切作為回報，還包括強大的遠古科技碎片。\n\n當這股聲音試圖解釋此威脅的性質時，訊號就斷訊了。</DistressSignalText>
   <!-- EN: Ambush -->
   <DistressSignalAmbushLabel>埋伏</DistressSignalAmbushLabel>
   <!-- EN: Fleshbeasts are emerging from a nearby pit burrow! -->
@@ -262,7 +262,7 @@
   <!-- EN: The nociosphere's energy pattern has begun to shift and adapt. Within 10 days, it will no longer respond to suppression.\n\nThe nociosphere will activate if not suppressed. -->
   <NociosphereBecomingUnstableText>苦痛球體的能量模式已經開始轉變和適應。10天內，它將不再對抑制作出反應。\n\n如果沒有被抑制，苦痛球體會被啟動。</NociosphereBecomingUnstableText> 
   <!-- EN: Dispose of the nociosphere by sending it to attack a large hostile force. Once its onslaught is complete, it will permanently depart. -->
-  <NociosphereBecomingUnstableTextExtraSendable>通過派遣苦痛球體攻擊大型敵對勢力來處理它。一旦完成攻擊，它就會永久離開。</NociosphereBecomingUnstableTextExtraSendable>
+  <NociosphereBecomingUnstableTextExtraSendable>透過派遣苦痛球體攻擊大型敵對勢力來處理它。一旦完成攻擊，它就會永久離開。</NociosphereBecomingUnstableTextExtraSendable>
   <!-- EN: Study the nociosphere to find a way to dispose of it. -->
   <NociosphereBecomingUnstableTextExtraNotSendable>研究苦痛球體，找出處理它的方法。</NociosphereBecomingUnstableTextExtraNotSendable>
   <!-- EN: Nociosphere unstable -->
@@ -270,7 +270,7 @@
   <!-- EN: The nociosphere has become unstable and is no longer responding to suppression. When its activity reaches 100%, it will awaken. -->
   <NociosphereUnstableText>苦痛球體變得不穩定，不再對抑制做出反應。當活動達到100%時就會甦醒。</NociosphereUnstableText>
   <!-- EN: Dispose of the nociosphere by sending it to attack a large hostile force. Once its onslaught is complete, it will permanently depart. -->
-  <NociosphereUnstableTextExtraSendable>通過派遣苦痛球體攻擊大型敵對勢力來處理它。一旦完成攻擊，它就會永久離開。</NociosphereUnstableTextExtraSendable> 
+  <NociosphereUnstableTextExtraSendable>透過派遣苦痛球體攻擊大型敵對勢力來處理它。一旦完成攻擊，它就會永久離開。</NociosphereUnstableTextExtraSendable> 
   <!-- EN: Prepare for the nociosphere's onslaught. -->
   <NociosphereUnstableTextExtraNotSendable>為苦痛球體的猛攻做好準備。</NociosphereUnstableTextExtraNotSendable>
 
@@ -287,8 +287,8 @@
   <!-- EN: Void curiosity -->
   <VoidCuriosityLabel>虛空好奇心</VoidCuriosityLabel>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nPlace a psychic ritual spot to perform the void provocation ritual. -->
-  <VoidCuriosityText_Researched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究項目，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n放置一個心靈儀式地點來執行虛空挑釁儀式。</VoidCuriosityText_Researched>
+  <VoidCuriosityText_Researched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究計畫，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n放置一個心靈儀式地點來執行虛空挑釁儀式。</VoidCuriosityText_Researched>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nResearch void provocation, then place a psychic ritual spot to perform the ritual. -->
-  <VoidCuriosityText_NotResearched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究項目，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n研究虛空挑釁，接著放置一個心靈儀式地點來執行儀式。</VoidCuriosityText_NotResearched>
+  <VoidCuriosityText_NotResearched>{PAWN_nameDef}已經開始專注於虛空，並希望使用虛空挑釁儀式進行調查。\n\n使用虛空挑釁儀式來找到並捕獲實體。可以研究捕獲的實體以完成異邪研究計畫，或連接到生化鐵氧體收集器以生成生化鐵氧體。\n\n研究虛空挑釁，接著放置一個心靈儀式地點來執行儀式。</VoidCuriosityText_NotResearched>
 
 </LanguageData>

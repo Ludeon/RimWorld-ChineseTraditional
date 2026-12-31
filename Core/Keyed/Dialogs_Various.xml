@@ -26,7 +26,7 @@
   <!-- EN: Settle here anyway? -->
   <ConfirmSettle>無論如何都要在此設置據點?</ConfirmSettle>
   <!-- EN: add -->
-  <Add>添加</Add>
+  <Add>新增</Add>
   <!-- EN: Cannot shoot -->
   <CannotShoot>無法射擊</CannotShoot>
   
@@ -48,7 +48,7 @@
   <!-- EN: Recovered from incompatible or corrupted mods errors -->
   <RecoveredFromErrorsDialogTitle>從不相容或損壞的模組中復原</RecoveredFromErrorsDialogTitle>
   <!-- EN: It seems that some of the active mods were causing errors.\n\nThey were incompatible with each other, designed for a different version of RimWorld, or corrupted.\n\nAll mods have been disabled and can be activated again in the mods dialog. -->
-  <RecoveredFromErrorsText>有部分模組導致了嚴重的錯誤。\n\n原因可能是模組之間的衝突、與當前RimWorld遊戲版本不相容，或是模組已經損壞。\n\n目前所有模組已自動停用並可於模組列表再次啟用。</RecoveredFromErrorsText>
+  <RecoveredFromErrorsText>有部分模組導致了嚴重的錯誤。\n\n原因可能是模組之間的衝突、與目前RimWorld遊戲版本不相容，或是模組已經損壞。\n\n目前所有模組已自動停用並可於模組清單再次啟用。</RecoveredFromErrorsText>
   
   <!-- Errors during loading -->
   <!-- EN: Error while loading assets -->
@@ -76,7 +76,7 @@
   
   <!-- Missing Steam -->
   <!-- EN: Could not initialize Steam API. Possible causes:\n\n-Steam is not running.\n-Launched from outside Steam without steam_appid.txt in place.\n-Running with different privileges than Steam client (e.g. "as administrator").\n\nIn most cases, rebooting your computer will fix this problem.\n\nYou can play anyway, but no Steam stats will be recorded and Steam features won't be available. -->
-  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未運行。\n-外部Steam在沒有steam_appid.txt的狀態下運行。\n-以與Steam不同的權限運行(例如以系統管理員權限運行)。\n\n多數情況下，重新啟動電腦即可解決。\n\n你仍可繼續遊玩，但不會記錄Steam統計資料，也無法使用Steam功能。</SteamClientMissing>
+  <SteamClientMissing>Steam API初始化失敗。可能的緣故有：\n\n-Steam並未執行。\n-外部Steam在沒有steam_appid.txt的狀態下執行。\n-以與Steam不同的權限執行(例如以系統管理員權限執行)。\n\n多數情況下，重新啟動電腦即可解決。\n\n你仍可繼續遊玩，但不會記錄Steam統計資料，也無法使用Steam功能。</SteamClientMissing>
   
   <!-- Long events -->
   <!-- EN: Initializing interface -->
@@ -112,7 +112,7 @@
   <!-- EN: Really delete {0}? -->
   <ConfirmDelete>確定要刪除{0}嗎？</ConfirmDelete>
   <!-- EN: Delete this savegame. -->
-  <DeleteThisSavegame>删除這個存檔。</DeleteThisSavegame>
+  <DeleteThisSavegame>刪除這個存檔。</DeleteThisSavegame>
   <!-- EN: Saved as {0}. -->
   <SavedAs>已保存為{0}。</SavedAs>
   <!-- EN: Please enter a name. -->
@@ -124,11 +124,11 @@
   <!-- EN: (Permadeath) -->
   <PermadeathModeSaveSuffix>(無悔模式)</PermadeathModeSaveSuffix>
   <!-- EN: We are running version {0} but the save data is from {1}, which is a different version entirely.\n\nTrying to load this data will probably not work. -->
-  <SaveIsFromDifferentGameVersion>當前遊戲版本為{0}，但這個存檔版本為{1}，是屬於完全不同的遊戲版本。\n\n嘗試載入這個存檔很有可能會無法運作。</SaveIsFromDifferentGameVersion>
+  <SaveIsFromDifferentGameVersion>目前遊戲版本為{0}，但這個存檔版本為{1}，是屬於完全不同的遊戲版本。\n\n嘗試載入這個存檔很有可能會無法運作。</SaveIsFromDifferentGameVersion>
   <!-- EN: We are running version {0} but the save data is from {1}, which is a different build.\n\nTrying to load this data should still work. -->
-  <SaveIsFromDifferentGameBuild>當前遊戲版本為{0}，但這個存檔版本為{1}，是屬於不同的遊戲版本。\n\n嘗試載入這個存檔可能仍可以運作。</SaveIsFromDifferentGameBuild>
+  <SaveIsFromDifferentGameBuild>目前遊戲版本為{0}，但這個存檔版本為{1}，是屬於不同的遊戲版本。\n\n嘗試載入這個存檔可能仍可以運作。</SaveIsFromDifferentGameBuild>
   <!-- EN: Save data was saved with our game version and should work without issue. -->
-  <SaveIsFromThisGameBuild>這個存檔屬於當前遊戲版本，並且能夠被正常載入。</SaveIsFromThisGameBuild>
+  <SaveIsFromThisGameBuild>這個存檔屬於目前遊戲版本，並且能夠被正常載入。</SaveIsFromThisGameBuild>
   <!-- EN: Save data is in an unknown format and almost certainly will not load properly. -->
   <SaveIsUnknownFormat>這個存檔是未知的格式，幾乎可以肯定無法被正常載入。</SaveIsUnknownFormat>
   <!-- EN: There was a problem saving the file {0}:\n\n{1}\n\nSee error log for more information. -->
@@ -210,17 +210,17 @@
   <!-- EN: Version mismatch -->
   <VersionMismatch>版本不符</VersionMismatch>
   <!-- EN: This game was saved with game version {0}\nWe are running game version {1}\n\nLoading this save may cause bugs and crashes. -->
-  <SaveGameIncompatibleWarningText>版本不符: 存檔版本為{0}。\n當前運行遊戲版本為{1}。\n載入這個存檔很可能會導致遊戲崩潰或出現錯誤。</SaveGameIncompatibleWarningText>
+  <SaveGameIncompatibleWarningText>版本不符: 存檔版本為{0}。\n目前執行遊戲版本為{1}。\n載入這個存檔很可能會導致遊戲崩潰或出現錯誤。</SaveGameIncompatibleWarningText>
   <!-- EN: World file was generated with game version {0}\nWe are running game version {1}\n\nLoading this world may cause bugs and crashes. You should probably generate a new world from scratch. -->
-  <WorldFileVersionMismatch>此世界檔案創建版本為{0}版\n\n而當前遊戲版本為{1}版\n\n載入這個存檔很可能會導致遊戲崩潰或出現錯誤。我們建議你創建一個新的世界。</WorldFileVersionMismatch>
+  <WorldFileVersionMismatch>此世界檔案建立版本為{0}版\n\n而目前遊戲版本為{1}版\n\n載入這個存檔很可能會導致遊戲崩潰或出現錯誤。我們建議你建立一個新的世界。</WorldFileVersionMismatch>
   <!-- EN: This file was saved with game version {0}\nWe are running game version {1}\n\nLoading this file may cause bugs and crashes. -->
-  <FileIncompatibleWarning>此檔案版本為{0}，當前遊戲版本為{1}。\n\n 載入這個文件很可能會導致遊戲崩潰或出現錯誤。</FileIncompatibleWarning>
+  <FileIncompatibleWarning>此檔案版本為{0}，目前遊戲版本為{1}。\n\n 載入這個檔案很可能會導致遊戲崩潰或出現錯誤。</FileIncompatibleWarning>
   <!-- EN: Mods mismatch -->
   <ModsMismatchWarningTitle>模組版本不符</ModsMismatchWarningTitle>
   <!-- EN: This file was saved with a different set of mods active than those we are currently running. This may or may not cause problems, depending on exactly what these mods do. -->
-  <ModsMismatchWarningText>本地圖存檔包含了與當前不同的模組設定，視模組的功能與影響而定，這也許能正常運作，但也有可能會導致問題。</ModsMismatchWarningText>
+  <ModsMismatchWarningText>本地圖存檔包含了與目前不同的模組設定，視模組的功能與影響而定，這也許能正常運作，但也有可能會導致問題。</ModsMismatchWarningText>
   <!-- EN: No mods have been added or removed, but the order of your mod list has changed. -->
-  <ModsMismatchOrderChanged>沒有添加或移除模組，但是模組清單的順序有變動。</ModsMismatchOrderChanged>
+  <ModsMismatchOrderChanged>沒有新增或移除模組，但是模組清單的順序有變動。</ModsMismatchOrderChanged>
   <!-- EN: Are you sure you want to load the mod list from this save file? -->
   <ConfirmLoadSaveList>你希望讀取這個存檔中的模組清單嗎?</ConfirmLoadSaveList>
 
@@ -242,7 +242,7 @@
 
   <!-- Backstory translation restart dialog -->
   <!-- EN: Backstories are now implemented as a def and all legacy backstory translations have been imported into def translations. The file {0} has been imported and moved to {1}. It can now be deleted.\n\nRestart the game for changes to take effect. -->
-  <RestartAfterImportingLegacyBackstoryTanslations>背景故事現在已作為 def 導入，並且所有舊背景故事的翻譯都已導入到 def 翻譯中。 文件 {0} 已導入並移至 {1}。 現在可以將其刪除。\n\n重新啟動遊戲以使更改生效。</RestartAfterImportingLegacyBackstoryTanslations>
+  <RestartAfterImportingLegacyBackstoryTanslations>背景故事現在已作為 def 匯入，並且所有舊背景故事的翻譯都已匯入到 def 翻譯中。 檔案 {0} 已匯入並移至 {1}。 現在可以將其刪除。\n\n重新啟動遊戲以使更改生效。</RestartAfterImportingLegacyBackstoryTanslations>
 
   <!-- Game start -->
   <!-- EN: Must include exactly {SUMMARY} -->
@@ -290,7 +290,7 @@
   <!-- EN: Details -->
   <Details>細項</Details>
   <!-- EN: Ingredient radius -->
-  <IngredientSearchRadius>材料搜索半徑</IngredientSearchRadius>
+  <IngredientSearchRadius>材料搜尋半徑</IngredientSearchRadius>
   <!-- EN: Currently have -->
   <CurrentlyHave>目前擁有</CurrentlyHave>
   <!-- EN: Counting -->
@@ -599,9 +599,9 @@
   <!-- EN: Unlocks meditation focus types -->
   <MeditationFocusesUnlocked>解鎖冥想焦點類型</MeditationFocusesUnlocked>
   <!-- EN: The types of meditation focus this person can use. When meditating, a person can focus on an object to boost their psyfocus gain - but only if that object offers a focus type they can use. Each person's meditation types are determined by their background, traits, social position, and so on. -->
-  <MeditationFocusesPawnDesc>此人可以使用冥想焦點的類型。冥想的人可以聚焦在一個物件上，以加速獲取精神力，但前提是該物件是可用的焦點類型。每個人的冥想類型取決於他們的背景、特性、社會地位等。</MeditationFocusesPawnDesc>
+  <MeditationFocusesPawnDesc>此人可以使用冥想焦點的類型。冥想的人可以聚焦在一個物件上，以加速取得精神力，但前提是該物件是可用的焦點類型。每個人的冥想類型取決於他們的背景、特性、社會地位等。</MeditationFocusesPawnDesc>
   <!-- EN: The types of meditation focus this object offers. A meditating person can focus on this object to boost their psyfocus gain, but only if they are able to use one of its meditation types. Each person can use different meditation types depending on their background, traits, social position, and so on. -->
-  <MeditationFocusesDesc>此物件提供的冥想焦點類型。冥想的人可以聚焦在此物件上，以加速獲取精神力，但前提是他們可以使用它的焦點類型。 每個人可以使用的冥想類型取決於他們的背景，特性，社會地位等。</MeditationFocusesDesc>
+  <MeditationFocusesDesc>此物件提供的冥想焦點類型。冥想的人可以聚焦在此物件上，以加速取得精神力，但前提是他們可以使用它的焦點類型。 每個人可以使用的冥想類型取決於他們的背景，特性，社會地位等。</MeditationFocusesDesc>
   <!-- EN: Can use {0} focus type because -->
   <MeditationFocusCanUse>可以使用{0}的焦點類型，因為</MeditationFocusCanUse>
   <!-- EN: {0} focus objects -->
@@ -685,9 +685,9 @@
   <!-- EN: Trading with faction base bonus -->
   <TradeWithFactionBaseBonus>派系據點交易紅利</TradeWithFactionBaseBonus>
   <!-- EN: Joins as slave -->
-  <JoinsAsSlave>以奴隸身份加入</JoinsAsSlave>
+  <JoinsAsSlave>以奴隸身分加入</JoinsAsSlave>
   <!-- EN: Joins as colonist -->
-  <JoinsAsColonist>以殖民者身份加入</JoinsAsColonist>
+  <JoinsAsColonist>以殖民者身分加入</JoinsAsColonist>
   <!-- EN: If purchased, this person will join your colony as a slave. -->
   <JoinsAsSlaveDesc>如果購買他，此人將作為奴隸加入你的殖民地。</JoinsAsSlaveDesc> <!--  -->
   <!-- EN: If purchased, this person will join your colony as a colonist. -->
@@ -771,13 +771,13 @@
   <!-- EN: Unlimited -->
   <InfiniteDaysWorthOfFoodInfo>食物充足</InfiniteDaysWorthOfFoodInfo>
   <!-- EN: The approximate number of days before at least one person or animal will be out of food. Different species have different diets, so one may run out of food before others. This value is calculated more accurately after the route is chosen.\n\nAffected by:\n  - Current pawn inventory\n  - Carried food type and amount\n  - Caravan members and their diets\n  - Foraging rate\n  - Whether animals can graze\n  - Time until food rots\n  - Hot weather rots food faster -->
-  <DaysWorthOfFoodTooltip>至少有一個人或動物會斷糧的大約天數。不同的物種有不同的飲食，所以有些可能會先把食物消耗光。選定路線後，計算結果會更準確。\n\n影響因素：\n  - 當前的攜帶貨物\n  - 攜帶的食物種類、數量\n  - 旅隊人員和他們的飲食\n  - 覓食效率\n  - 動物是否可以放牧\n  - 食物腐爛的時間\n  - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
+  <DaysWorthOfFoodTooltip>至少有一個人或動物會斷糧的大約天數。不同的物種有不同的飲食，所以有些可能會先把食物消耗光。選定路線後，計算結果會更準確。\n\n影響因素：\n  - 目前的攜帶貨物\n  - 攜帶的食物種類、數量\n  - 旅隊人員和他們的飲食\n  - 覓食效率\n  - 動物是否可以放牧\n  - 食物腐爛的時間\n  - 炎熱的天氣加快腐爛速度</DaysWorthOfFoodTooltip>
   <!-- EN: (only the first waypoint is taken into account) -->
   <DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(只考慮第一個目的地)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
   <!-- EN: Your caravan only has {0} days worth of food and will become hungry quickly. -->
   <DaysWorthOfFoodWarningDialog>你的旅隊只有{0}天份食物，這將會陷入飢荒。</DaysWorthOfFoodWarningDialog>
   <!-- EN: Some peoples' diets don't allow most of the food in your caravan. If they're forced to eat it due to hunger, they will become unhappy. -->
-  <DaysWorthOfFoodDietWarningDialog>有些人的飲食習慣無法接受商隊大多會攜帶的食物。如果他們因為饑餓而被迫吃它，他們就會陷入抑鬱。</DaysWorthOfFoodDietWarningDialog>
+  <DaysWorthOfFoodDietWarningDialog>有些人的飲食習慣無法接受商隊大多會攜帶的食物。如果他們因為飢餓而被迫吃它，他們就會陷入抑鬱。</DaysWorthOfFoodDietWarningDialog>
   <!-- EN: Your caravan has no food and will become hungry very quickly. -->
   <DaysWorthOfFoodWarningDialog_NoFood>你的旅隊食物耗盡，將會很快陷入飢荒。</DaysWorthOfFoodWarningDialog_NoFood>
   <!-- EN: The average amount of food per day your people will forage. This value will change as you travel across biomes with different forage yield rates. -->
@@ -799,7 +799,7 @@
   <!-- EN: Market value -->
   <MarketValueTip>市場價格</MarketValueTip>
   <!-- EN: The number of days until this item starts to rot based on the average temperature in this area. -->
-  <DaysUntilRotTip>此物品腐爛敗的天數是根據當前區域的平均溫度來推算。</DaysUntilRotTip>
+  <DaysUntilRotTip>此物品腐爛敗的天數是根據目前區域的平均溫度來推算。</DaysUntilRotTip>
   <!-- EN: How much nutrition this food provides.\n\nFor reference: adult person needs {0} nutrition per day. -->
   <ItemNutritionTip>這個食物所能提供的營養值。\n\n參考：成年人類每日需要{0}營養值。</ItemNutritionTip>
   <!-- EN: This animal can graze food from the environment instead of eating carried food. Grazing is only possible in some biomes and temperature ranges. -->
@@ -925,9 +925,9 @@
   <!-- EN: Research finished: {0} -->
   <ResearchFinished>完成研究：{0}</ResearchFinished>
   <!-- EN: Research Screen -->
-  <ResearchScreen>研究項目</ResearchScreen>
+  <ResearchScreen>研究計畫</ResearchScreen>
   <!-- EN: By researching {0} you have discovered the {1} research project. -->
-  <ResearchUnknownProjectRevealed>研究{0}後，你發現了{1}研究項目。</ResearchUnknownProjectRevealed>
+  <ResearchUnknownProjectRevealed>研究{0}後，你發現了{1}研究計畫。</ResearchUnknownProjectRevealed>
   
   <!--HistoryUpload-->
   <!-- EN: Do you want to upload your gameplay data records to RimWorld server in order to help developers balance the game? If you agree, your data will be uploaded every {0} days (and in some other rare cases like the end of the game). Privacy preferences can be changed later in the options menu. -->
@@ -1068,7 +1068,7 @@
   <!-- EN: Textbooks -->
   <TextbookPolicy>課本</TextbookPolicy>
   <!-- EN: Schematics -->
-  <SchematicPolicy>圖紙</SchematicPolicy>
+  <SchematicPolicy>設計圖</SchematicPolicy>
   <!-- EN: Novels -->
   <NovelPolicy>小說</NovelPolicy>
   <!-- EN: Maps -->
@@ -1163,7 +1163,7 @@
   
   <!-- Cleanup translation files -->
   <!-- EN: Are you sure you want to cleanup all translation files for language {0}?\n\nThis will:\n  - Add placeholders for missing keyed translations, def-injected translations, and backstories\n  - Add or update comments containing the original, untranslated text\n  - Move all keyed and def-injected translations to the appropriate XML files\n  - Apply automatic formatting to all XML files\n  - Update back-compatible def names\n  - Remove all existing XML comments (except in full-list injections)\n\nNon-XML files will not be removed or modified.\n\nRemember to restart the game after modifying the language files before running this tool in order to reload all data.\n\nMake sure to back up all translation files before using this tool. -->
-  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯文件？\n\n這將會：\n  - 為keyed、def-injected和backstories添加佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯文件至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既有的XML註解(完整清單注入內的註解除外)\n\n非XML文件將不被移除或修改。\n\n修改語言文件後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對文件已經進行備份。</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles>你確定要整理{0}的所有翻譯檔案？\n\n這將會：\n  - 為keyed、def-injected和backstories新增佔位\n  - 加入或更新為原始、未經翻譯的文本\n  - 移動所有keyed與def-injected翻譯檔案至適當的XML檔\n  - 自動套用格式至所有XML檔\n  - 更新更動過的def名\n  - 移除所有既有的XML註解(完整清單注入內的註解除外)\n\n非XML檔案將不被移除或修改。\n\n修改語言檔案後記得在使用此工具前重啟遊戲以重新載入檔案。\n\n在使用此工具前確保已對檔案已經進行備份。</ConfirmCleanupTranslationFiles>
   <!-- EN: Yes, I have a backup -->
   <ConfirmCleanupTranslationFiles_Confirm>是，我已經備份</ConfirmCleanupTranslationFiles_Confirm>
 
@@ -1233,7 +1233,7 @@
   <!-- EN: {0_labelShort} is already inspired. -->
   <AbilityAlreadyInspired>{0_labelShort}已經處於激勵狀態。</AbilityAlreadyInspired>
   <!-- EN: {0_labelShort} can't get an inspiration right now. -->
-  <AbilityCantGetInspiredNow>{0_labelShort}當前無法獲取激勵。</AbilityCantGetInspiredNow>
+  <AbilityCantGetInspiredNow>{0_labelShort}目前無法取得激勵。</AbilityCantGetInspiredNow>
   <!-- EN: {0_labelShort} must be of a different ideoligion than {1_labelShort}. -->
   <AbilityMustBeNotSameIdeo>{0_labelShort}必須與{1_labelShort}的理念不同。</AbilityMustBeNotSameIdeo>
   <!-- EN: {0_labelShort} must be of same ideoligion as {1_labelShort}. -->
@@ -1394,13 +1394,13 @@
   <!-- EN: not darklight -->
   <NotDarklight>非暗光</NotDarklight>
   <!-- EN: current color -->
-  <CurrentColor>當前顏色</CurrentColor>
+  <CurrentColor>目前顏色</CurrentColor>
   <!-- EN: old color -->
   <OldColor>原本顏色</OldColor>
   <!-- EN: Copy color -->
   <CommandCopyColorLabel>複製顏色</CommandCopyColorLabel>
   <!-- EN: Copy the current color to the clipboard. -->
-  <CommandCopyColorDesc>複製當前顏色到剪貼簿</CommandCopyColorDesc>
+  <CommandCopyColorDesc>複製目前顏色到剪貼簿</CommandCopyColorDesc>
   <!-- EN: Paste color -->
   <CommandPasteColorLabel>貼上顏色</CommandPasteColorLabel>
   <!-- EN: Overwrite the color with the color in the clipboard. -->
@@ -1420,7 +1420,7 @@
   <!-- EN: Change the light color to darklight. -->
   <ToggleDarklightOnDesc>將光色切換成暗光</ToggleDarklightOnDesc>
   <!-- EN: Choose a color by setting the color temperature. Note: This only affects visual color, not heat output. -->
-  <ColorTemperatureTooltip>通過設定色溫來選擇顏色。注意：這只影響視覺顏色，不影響熱量輸出</ColorTemperatureTooltip>
+  <ColorTemperatureTooltip>透過設定色溫來選擇顏色。注意：這只影響視覺顏色，不影響熱量輸出</ColorTemperatureTooltip>
 
   <!-- EN: {0_labelShort} is psychically deaf. -->
   <CannotShootPawnIsPsychicallyDeaf>{0_labelShort}是心靈障壁者。</CannotShootPawnIsPsychicallyDeaf>

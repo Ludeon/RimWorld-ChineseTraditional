@@ -7,7 +7,7 @@
   -->
   <OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
     <li>questDescription(askerIsNull==true)->我們攔截到一些訊息，是關於價值[itemStashContentsValue]的珍貴收藏品，距離[map_definite]不遠。物資包含：\n\n[itemStashContents]\n\n看起來[allSitePartsDescriptionsExceptFirst]</li>
-    <li>questDescription(asker_factionLeader==True)->[asker_faction_name]的[asker_faction_leaderTitle]，[asker_nameDef]，通知我們去獲取價值[itemStashContentsValue]的貴重物品，離我們不遠。物品包含：\n\n[itemStashContents]\n\n[asker_label]說[allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_name]的[asker_faction_leaderTitle]，[asker_nameDef]，通知我們去取得價值[itemStashContentsValue]的貴重物品，離我們不遠。物品包含：\n\n[itemStashContents]\n\n[asker_label]說[allSitePartsDescriptionsExceptFirst]</li>
   </OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
@@ -25,7 +25,7 @@
   <OpportunitySite_ItemStash.questNameRules.rulesStrings>
     <li>questName(priority=1)->[asker_nameDef]的[stash][treasure]</li>
     <li>questName->[stash][treasure]</li>
-    <li>stash->秘藏</li>
+    <li>stash->祕藏</li>
     <li>stash->私藏</li>
     <li>stash->珍藏</li>
     <li>stash->庫藏</li>

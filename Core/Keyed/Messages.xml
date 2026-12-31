@@ -218,7 +218,7 @@
   <MessageAttackedByPredator>{PREY_labelShort}正被{PREDATOR}攻擊！</MessageAttackedByPredator>
 
   <!-- EN: {PAWN_labelShort} has started to roam away! {PAWN_pronoun} will leave the map unless an animal handler ropes {PAWN_objective} back to a pen. -->
-  <MessageRoamerLeaving>{PAWN_labelShort}正在游蕩離去！{PAWN_pronoun}將會離開地圖，除非有馴獸師將{PAWN_objective}領回飼養圈中。</MessageRoamerLeaving>
+  <MessageRoamerLeaving>{PAWN_labelShort}正在遊蕩離去！{PAWN_pronoun}將會離開地圖，除非有馴獸師將{PAWN_objective}領回飼養圈中。</MessageRoamerLeaving>
 
   <!-- EN: A bug hive has reproduced itself. -->
   <MessageHiveReproduced>一個蟲巢蔓延了。</MessageHiveReproduced>
@@ -263,7 +263,7 @@
   <MessageSuccessfullyRemovedHediff>{SURGEON_labelShort}成功移除了{PATIENT_labelShort}的{HEDIFF}。</MessageSuccessfullyRemovedHediff>
   
   <!-- EN: Chunks of a spacecraft have impacted nearby. You can deconstruct them to yield resources. -->
-  <MessageShipChunkDrop>有星艦的碎片墜落到了附近。你可以拆解它們來獲取資源。</MessageShipChunkDrop>
+  <MessageShipChunkDrop>有星艦的碎片墜落到了附近。你可以拆解它們來取得資源。</MessageShipChunkDrop>
 
   <!-- EN: Some items cannot be traded because of:  -->
   <MessageCannotSellItemsReason>有些商品無法交易。原因：</MessageCannotSellItemsReason>
@@ -686,7 +686,7 @@
   <MessageActivatorProximityTriggered>{0_indefinite}觸發了一個探測啟動器。</MessageActivatorProximityTriggered>
 
   <!-- EN: {0_label} is currently hidden. -->
-  <MessageCannotSelectInvisibleStat>{0_label}當前是隱藏的。</MessageCannotSelectInvisibleStat>
+  <MessageCannotSelectInvisibleStat>{0_label}目前是隱藏的。</MessageCannotSelectInvisibleStat>
 
   <!-- EN: {PAWN_nameDef} is a prisoner -->
   <MessagePrisonerCannotEquipWeapon>{PAWN_nameDef}是一名俘虜</MessagePrisonerCannotEquipWeapon>
@@ -853,9 +853,9 @@
   <MessageLodgersCantFarskip>無法折躍︰難民</MessageLodgersCantFarskip>
   
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out for {DURATION}. -->
-  <MessageHackerLockedOut>{HACKER_nameDef}的破解行動已被檢測到。{HACKER_pronoun}已被鎖定{DURATION}。</MessageHackerLockedOut>
+  <MessageHackerLockedOut>{HACKER_nameDef}的破解行動已被偵測到。{HACKER_pronoun}已被鎖定{DURATION}。</MessageHackerLockedOut>
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out permanently. -->
-  <MessageHackerLockedOutPermanently>{HACKER_nameDef}的破解行動已被檢測到。{HACKER_pronoun}已被永久鎖定。</MessageHackerLockedOutPermanently>
+  <MessageHackerLockedOutPermanently>{HACKER_nameDef}的破解行動已被偵測到。{HACKER_pronoun}已被永久鎖定。</MessageHackerLockedOutPermanently>
   <!-- EN: {0_labelShort} can be hacked again. -->
   <MessageHackableUnlocked>{0_labelShort}可以再次破解。</MessageHackableUnlocked>
 

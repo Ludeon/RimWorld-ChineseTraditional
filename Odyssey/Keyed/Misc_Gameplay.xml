@@ -49,7 +49,7 @@
   <!-- EN: {0} chemfuel per tile -->
   <FuelPerTile>每格{0}化合燃料</FuelPerTile>
   <!-- EN: Heavy weapons systems: Requires signal jammer to approach -->
-  <RequiresSignalJammer>重型武器系統：需要信號干擾器才能靠近</RequiresSignalJammer>
+  <RequiresSignalJammer>重型武器系統：需要訊號干擾器才能靠近</RequiresSignalJammer>
   <!-- EN: {0} landing site -->
   <GravshipLandingSite>{0}著陸地點</GravshipLandingSite>
   <!-- EN: Confirm landing area -->
@@ -135,7 +135,7 @@
   <!-- EN: Cave entrance -->
   <CaveEntranceLetter>洞穴入口</CaveEntranceLetter>
   <!-- EN: The gravcore energy signature is coming from a nearby cave network. The entrance is guarded by insect hives.\n\nExplore the cave network to find the gravcore. -->
-  <CaveEntranceLetterText>重力核心的能量信號來自附近的洞穴網絡。入口由蟲巢守著。\n\n探索洞穴網絡以找到重力核心。</CaveEntranceLetterText>
+  <CaveEntranceLetterText>重力核心的能量訊號來自附近的洞穴網路。入口由蟲巢守著。\n\n探索洞穴網路以找到重力核心。</CaveEntranceLetterText>
   <!-- EN: Insect ambush -->
   <InsectAmbushLetter>蟲族埋伏</InsectAmbushLetter>
   <!-- EN: Insects are tunneling up from underneath the ground. Be prepared! -->
@@ -159,9 +159,9 @@
   <!-- EN: Vacstone with traces of {RESOURCE_label} -->
   <TracesOfPreciousResource>有{RESOURCE_label}痕跡的真空岩</TracesOfPreciousResource>
   <!-- EN: Requires signal jammer -->
-  <TransportPodDestinationRequiresSignalJammer>需要信號干擾器</TransportPodDestinationRequiresSignalJammer>
+  <TransportPodDestinationRequiresSignalJammer>需要訊號干擾器</TransportPodDestinationRequiresSignalJammer>
   <!-- EN: cannot function in vacuum. -->
-  <CannotFunctionInVacuum>無法在真空中運行。</CannotFunctionInVacuum>
+  <CannotFunctionInVacuum>無法在真空中運作。</CannotFunctionInVacuum>
   <!-- EN: Gravship -->
   <GravshipOnTileInspectString>重力船</GravshipOnTileInspectString>
   
@@ -237,7 +237,7 @@
   <!-- EN: equip outfit... -->
   <SwapOutfitGizmo>穿上套裝</SwapOutfitGizmo>
   <!-- EN: Order a colonist to wear all apparel on the stand. The colonist will place any unequipped clothing back on the stand. -->
-  <SwapOutfitDesc>命令一名殖民者穿上站台上的所有衣物。殖民者會將所有脫下的衣物放回站台。</SwapOutfitDesc>
+  <SwapOutfitDesc>命令一名殖民者穿上服裝架上的所有衣物。殖民者會將所有脫下的衣物放回服裝架。</SwapOutfitDesc>
   <!-- EN: cannot equip outfit -->
   <CannotSwapOutfit>無法穿上套裝</CannotSwapOutfit>
   <!-- EN: outfit stand is empty -->
@@ -249,7 +249,7 @@
   <!-- EN: Ancient grav engine -->
   <LetterAncientGravEngineDiscoveredLabel>遠古重力引擎</LetterAncientGravEngineDiscoveredLabel>
   <!-- EN: You've discovered an ancient grav engine. Destroy it to obtain a gravcore. -->
-  <LetterAncientGravEngineDiscovered>你發現了一個遠古重力引擎。摧毀它以獲取重力核心。</LetterAncientGravEngineDiscovered>
+  <LetterAncientGravEngineDiscovered>你發現了一個遠古重力引擎。摧毀它以取得重力核心。</LetterAncientGravEngineDiscovered>
 
   <!-- EN: Gravship -->
   <PlayerPawnsArriveMethod_Gravship>重力船</PlayerPawnsArriveMethod_Gravship>
@@ -260,7 +260,7 @@
 
   <!-- Mechive -->
   <!-- EN: Before {PAWN_nameDef} stands the cerebrex core - a massive brain-like neural mesh that commands mechanoids across the planet.\n\nWith its stabilizers destroyed, {PAWN_nameDef} can now access it directly... but what should {PAWN_pronoun} do with that power? -->
-  <CerebrexCoreDialog>{PAWN_nameDef}眼前是超智腦核心——一個巨大且類似大腦的神經網絡，指揮著遍布星球的機械族。\n\n隨著其穩定器被摧毀，{PAWN_nameDef}現在可以直接接觸它……但是{PAWN_pronoun}應該如何使用這種力量？</CerebrexCoreDialog>
+  <CerebrexCoreDialog>{PAWN_nameDef}眼前是超智腦核心——一個巨大且類似大腦的神經網路，指揮著遍布星球的機械族。\n\n隨著其穩定器被摧毀，{PAWN_nameDef}現在可以直接接觸它……但是{PAWN_pronoun}應該如何使用這種力量？</CerebrexCoreDialog>
   <!-- EN: Destroy the core -->
   <CerebrexCoreOption_Destroy>摧毀核心</CerebrexCoreOption_Destroy>
   <!-- EN: Scavenge technology -->
@@ -286,9 +286,9 @@
   <CaravanShuttleFuel>太空梭燃料</CaravanShuttleFuel>
 
   <!-- EN: Passively scanning for orbital signals. -->
-  <OrbitalScannerScanning>被動掃描軌道信號。</OrbitalScannerScanning>
+  <OrbitalScannerScanning>被動掃描軌道訊號。</OrbitalScannerScanning>
   <!-- EN: Locating orbital signal -->
-  <OrbitalScannerLocating>定位軌道信號</OrbitalScannerLocating>
+  <OrbitalScannerLocating>定位軌道訊號</OrbitalScannerLocating>
 
   <!-- EN: Traits -->
   <WeaponTraits>特性</WeaponTraits>
@@ -322,7 +322,7 @@
   <!-- EN: Cancel attack -->
   <CancelAttack>取消攻擊</CancelAttack>
   <!-- EN: Clear this animal's current target. -->
-  <CancelAttackDesc>取消此動物當前的目標。</CancelAttackDesc>
+  <CancelAttackDesc>取消此動物目前的目標。</CancelAttackDesc>
   <!-- EN: This animal does not have a master -->
   <NoMaster>此動物沒有主人</NoMaster>
   <!-- EN: This animal's master is not on this map -->

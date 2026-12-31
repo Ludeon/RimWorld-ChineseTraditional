@@ -4,7 +4,7 @@
   <!-- EN: aim assistance -->
   <AimAssistance.label>輔助瞄準</AimAssistance.label>
   <!-- EN: This weapon contains a rudimentary aim assistant computer which helps track targets, increasing accuracy at all ranges. The device can account for environmental challenges, allowing the weapon to ignore the accuracy penalty from bad weather and smoke. -->
-  <AimAssistance.description>此武器內有一個基本的輔助瞄準電腦，有助於追踪目標，提高所有距離的準繩度。該裝置能夠應付環境挑戰，使武器忽略壞天氣和煙霧帶來的準度懲罰。</AimAssistance.description>
+  <AimAssistance.description>此武器內有一個基本的輔助瞄準電腦，有助於追蹤目標，提高所有距離的準確度。該裝置能夠應付環境挑戰，使武器忽略壞天氣和煙霧帶來的準度懲罰。</AimAssistance.description>
   <!-- EN: seeking -->
   <AimAssistance.traitAdjectives.0>尋找</AimAssistance.traitAdjectives.0>
   <!-- EN: accurate -->
@@ -19,7 +19,7 @@
   <!-- EN: bioferrite burner -->
   <BioferriteBurner.label>生化鐵氧體燃燒器</BioferriteBurner.label>
   <!-- EN: This weapon has a bioferrite-powered flamethrower unit. The burner generates a blast of flame from a pressurized bioferrite charge. Once used, it must be reloaded using bioferrite. -->
-  <BioferriteBurner.description>此武器具有一個由生化鐵氧體驅動的噴火器。燃燒器通過壓力生化鐵氧體充能產生火焰爆炸。使用後，必須使用生化鐵氧體重新加載。</BioferriteBurner.description>
+  <BioferriteBurner.description>此武器具有一個由生化鐵氧體驅動的噴火器。燃燒器透過壓力生化鐵氧體充能產生火焰爆炸。使用後，必須使用生化鐵氧體重新裝填。</BioferriteBurner.description>
   <!-- EN: burner charge -->
   <BioferriteBurner.abilityProps.chargeNoun>燃燒器充能</BioferriteBurner.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
@@ -70,11 +70,11 @@
   <Cumbersome.traitAdjectives.2>不便</Cumbersome.traitAdjectives.2>
   
   <!-- EN: custom grip -->
-  <CustomGrip.label>定制握把</CustomGrip.label>
+  <CustomGrip.label>訂製握把</CustomGrip.label>
   <!-- EN: This weapon contains a customized grip that handles recoil better, improving accuracy at short range. It looks cool too. -->
-  <CustomGrip.description>此武器配有定制的握把，更好地控制後座力，提高了近距離的準確性。外形也很酷。</CustomGrip.description>
+  <CustomGrip.description>此武器配有訂製的握把，更好地控制後座力，提高了近距離的準確性。外形也很酷。</CustomGrip.description>
   <!-- EN: custom -->
-  <CustomGrip.traitAdjectives.0>定制</CustomGrip.traitAdjectives.0>
+  <CustomGrip.traitAdjectives.0>訂製</CustomGrip.traitAdjectives.0>
   <!-- EN: customized -->
   <CustomGrip.traitAdjectives.1>客製化</CustomGrip.traitAdjectives.1>
   <!-- EN: gripped -->
@@ -146,7 +146,7 @@
   <!-- EN: frequency amplifier -->
   <FrequencyAmplifier.label>頻率放大器</FrequencyAmplifier.label>
   <!-- EN: This weapon passes the beam through a crystal amplifier, dramatically increasing the weapon's damage and range. The weapon needs to cool down between uses. -->
-  <FrequencyAmplifier.description>此武器通過水晶放大器傳遞光束，顯著地增加了武器的傷害和射程。武器需要冷卻才能再次發射。</FrequencyAmplifier.description>
+  <FrequencyAmplifier.description>此武器透過水晶放大器傳遞光束，顯著地增加了武器的傷害和射程。武器需要冷卻才能再次發射。</FrequencyAmplifier.description>
   <!-- EN: amplified -->
   <FrequencyAmplifier.traitAdjectives.0>放大</FrequencyAmplifier.traitAdjectives.0>
   
@@ -162,7 +162,7 @@
   <!-- EN: grenade launcher -->
   <GrenadeLauncher.label>手榴彈發射器</GrenadeLauncher.label>
   <!-- EN: This weapon has an attached frag grenade launcher. Once fired, it must be reloaded using steel. -->
-  <GrenadeLauncher.description>此武器配有手榴彈發射器。發射後，必須使用鋼鐵重新加載。</GrenadeLauncher.description>
+  <GrenadeLauncher.description>此武器配有手榴彈發射器。發射後，必須使用鋼鐵重新裝填。</GrenadeLauncher.description>
   <!-- EN: grenade -->
   <GrenadeLauncher.abilityProps.chargeNoun>手榴彈</GrenadeLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
@@ -183,7 +183,7 @@
   <!-- EN: hardpunch -->
   <HighPowerRounds.traitAdjectives.3>重擊</HighPowerRounds.traitAdjectives.3>
   <!-- EN: heavy-hit -->
-  <HighPowerRounds.traitAdjectives.4>暴擊</HighPowerRounds.traitAdjectives.4>
+  <HighPowerRounds.traitAdjectives.4>爆擊</HighPowerRounds.traitAdjectives.4>
   
   <!-- EN: hollow-point rounds -->
   <HollowPointRounds.label>中空彈尖彈</HollowPointRounds.label>
@@ -203,7 +203,7 @@
   <!-- EN: tactical sight -->
   <ImprovedSights.label>戰術瞄準鏡</ImprovedSights.label>
   <!-- EN: This weapon has a custom sight, increasing its accuracy at long range. -->
-  <ImprovedSights.description>這把武器配有定制瞄準鏡，增加了遠距離的準確性。</ImprovedSights.description>
+  <ImprovedSights.description>這把武器配有訂製瞄準鏡，增加了遠距離的準確性。</ImprovedSights.description>
   <!-- EN: accurate -->
   <ImprovedSights.traitAdjectives.0>精準</ImprovedSights.traitAdjectives.0>
   <!-- EN: precise -->
@@ -357,7 +357,7 @@
   <!-- EN: tracking scope -->
   <PrecisionScope.label>追蹤瞄鏡</PrecisionScope.label>
   <!-- EN: This weapon's scope uses target recognition software to automate target tracking, making it faster to fire. -->
-  <PrecisionScope.description>此武器的瞄準鏡使用目標識別軟件自動化跟踪，從而加快射擊速度。</PrecisionScope.description>
+  <PrecisionScope.description>此武器的瞄準鏡使用目標識別軟體自動化追蹤，從而加快射擊速度。</PrecisionScope.description>
   <!-- EN: trackscope -->
   <PrecisionScope.traitAdjectives.0>追蹤瞄鏡</PrecisionScope.traitAdjectives.0>
   <!-- EN: fastfire -->
@@ -437,7 +437,7 @@
   <!-- EN: smoke launcher -->
   <SmokeLauncher.label>煙霧發射器</SmokeLauncher.label>
   <!-- EN: This weapon has an attached smoke shell launcher. The shell releases smoke that obscures incoming shots and prevents turrets from locking on. Once fired, it must be reloaded using steel. -->
-  <SmokeLauncher.description>此武器裝有煙霧彈發射器。該彈發出煙霧遮擋接近的射擊，防止砲塔鎖定。發射後，必須使用鋼重新加載。</SmokeLauncher.description>
+  <SmokeLauncher.description>此武器裝有煙霧彈發射器。該彈發出煙霧遮擋接近的射擊，防止砲塔鎖定。發射後，必須使用鋼重新裝填。</SmokeLauncher.description>
   <!-- EN: shell -->
   <SmokeLauncher.abilityProps.chargeNoun>彈殼</SmokeLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->

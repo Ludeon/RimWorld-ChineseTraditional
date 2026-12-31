@@ -324,7 +324,7 @@
     <li>author(p=3)->[anAuthorDesc][PersonJob]</li>
     <li>author->[anAuthorDesc]研究員</li>
     <li>author->[anAuthorDesc]靈媒</li>
-    <li>author->[anAuthorDesc]神秘學者</li>
+    <li>author->[anAuthorDesc]神祕學者</li>
     <li>author->[anAuthorDesc]邪教徒</li>
     <li>author->[anAuthorDesc]邪教成員</li>
     <li>author->[anAuthorDesc]逃離邪教者</li>
@@ -382,8 +382,8 @@
     <li>tellsAStoryOf->描繪</li>
     <li>tellsAStoryOf->揭示</li>
     <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_pronoun]和[entities]的共同經歷</li>
-    <li>experiencesWithMonsters->[tellsAStoryOf]對某個秘密邪教的探查，其基地位於偏遠的[TerrainFeature]底下</li>
-    <li>experiencesWithMonsters->[tellsAStoryOf]追尋神秘黃金立方體的過程</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf]對某個祕密邪教的探查，其基地位於偏遠的[TerrainFeature]底下</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf]追尋神祕黃金立方體的過程</li>
     <li>experiencesWithMonsters->[tellsAStoryOf]由邪教的高等奴僕引導的深度冥想</li>
     <li>experiencesWithMonsters->[tellsAStoryOf][ANYPAWN_possessive]人生在霍拉克斯的心靈影響下崩潰的過程</li>
     <li>experiencesWithMonsters->[tellsAStoryOf]一場考古挖掘遠征中，研究員一個個陷入瘋狂的經過</li>
@@ -459,11 +459,11 @@
     <li>adjectiveEvil->幽靈</li>
     <li>adjectiveEvil->超凡</li>
     <li>adjectiveEvil->不祥</li>
-    <li>adjectiveEvil->奧秘</li>
+    <li>adjectiveEvil->奧祕</li>
     <li>adjectiveEvil->離奇</li>
     <li>adjectiveEvil->奇怪</li>
     <li>adjectiveEvil->鬼魅</li>
-    <li>adjectiveEvil->神秘</li>
+    <li>adjectiveEvil->神祕</li>
     <li>adjectiveEvil->煉獄</li>
     <li>adjectiveEvil->畸變</li>
     <li>writingQualityAdjective(quality==0)->雜亂無章</li>

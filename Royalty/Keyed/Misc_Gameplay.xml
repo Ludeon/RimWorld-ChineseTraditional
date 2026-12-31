@@ -48,7 +48,7 @@
   <!-- EN: Psyfocus -->
   <PsyfocusLabelGizmo>精神力</PsyfocusLabelGizmo>
   <!-- EN: Psyfocus is a special type of mental structuring which is necessary to use psychic powers. Psyfocus dissipates over time, and must be built by regular meditation. Losing all psyfocus makes someone unable to use psychic powers, but has no other consequences.\n\nHigher levels of psyfocus permit higher-level powers, but also increase the rate of psyfocus dissipation -->
-  <PsyfocusDesc>精神力是施放心靈能力所必需的一種特殊的心理結構。 精神力會隨著時間消散，並且必須通過冥想來建立。 失去所有精神力會無法執行心靈能力，但沒有其他後果。\n\n較高的精神力等級允許較高等級的心靈能力，但也會提高精神力消散速率</PsyfocusDesc>
+  <PsyfocusDesc>精神力是施放心靈能力所必需的一種特殊的心理結構。 精神力會隨著時間消散，並且必須透過冥想來建立。 失去所有精神力會無法執行心靈能力，但沒有其他後果。\n\n較高的精神力等級允許較高等級的心靈能力，但也會提高精神力消散速率</PsyfocusDesc>
   <!-- EN: {0}-{1}% -->
   <PsyfocusLevelInfoRange>{0}-{1}%</PsyfocusLevelInfoRange>
   <!-- EN: Up to level {0} powers. -->
@@ -89,7 +89,7 @@
   <!-- EN: no throne assigned. -->
   <AbilitySpeechDisabledNoThroneAssigned>未分配王座</AbilitySpeechDisabledNoThroneAssigned>
   <!-- EN: throne is not accessible. -->
-  <AbilitySpeechDisabledNoThroneIsNotAccessible>王座不可訪問</AbilitySpeechDisabledNoThroneIsNotAccessible>
+  <AbilitySpeechDisabledNoThroneIsNotAccessible>無法到達王座</AbilitySpeechDisabledNoThroneIsNotAccessible>
   <!-- EN: throne not usable because it is undignified. -->
   <AbilitySpeechDisabledNoThroneUndignified>王座不可使用，因為他不夠莊重。</AbilitySpeechDisabledNoThroneUndignified>
   <!-- EN: already giving a speech. -->
@@ -104,7 +104,7 @@
   <!-- EN: no accessible altar. -->
   <RitualDisabledNoAltar>沒有可進入的祭壇。</RitualDisabledNoAltar>
   <!-- EN: Bestowing Ceremony -->
-  <RitualBestowingCeremony>授勛儀式</RitualBestowingCeremony>
+  <RitualBestowingCeremony>授勳儀式</RitualBestowingCeremony>
   <!-- EN: No suitable location near bestower -->
   <BestowingSpotUnavailable>賜予者附近沒有合適的地點</BestowingSpotUnavailable>
 
@@ -135,15 +135,15 @@
   <MessageShuttleDestinationIsTooFar>目標超出範圍。</MessageShuttleDestinationIsTooFar>
 
   <!-- EN: Start bestowing ceremony for {0_labelShort} -->
-  <BeginCeremony>為{0_labelShort}執行授勛儀式</BeginCeremony>
+  <BeginCeremony>為{0_labelShort}執行授勳儀式</BeginCeremony>
   <!-- EN: {PAWN_definite}'s throneroom does not satisfy the requirements of the title of {TITLE}. -->
   <BestowingCeremonyThroneroomRequirementsNotSatisfiedShort>{PAWN_definite}的謁見廳不符合{TITLE}頭銜的要求。</BestowingCeremonyThroneroomRequirementsNotSatisfiedShort>
   <!-- EN: The bestower is offended that {PAWN_definite}'s throneroom does not satisfy the requirements of the title of {TITLE}. The bestowing ceremony has been cancelled. -->
-  <BestowingCeremonyThroneroomRequirementsNotSatisfied>賜予者因{PAWN_definite}的謁見廳不符合{TITLE}頭銜的要求而氣憤，授勛儀式被取消了。</BestowingCeremonyThroneroomRequirementsNotSatisfied>
+  <BestowingCeremonyThroneroomRequirementsNotSatisfied>賜予者因{PAWN_definite}的謁見廳不符合{TITLE}頭銜的要求而氣憤，授勳儀式被取消了。</BestowingCeremonyThroneroomRequirementsNotSatisfied>
   <!-- EN: bestowing ceremony -->
-  <BestowingCeremonyLabel>授勛儀式</BestowingCeremonyLabel>
+  <BestowingCeremonyLabel>授勳儀式</BestowingCeremonyLabel>
   <!-- EN: Bestowing ceremony total quality was {0}, determined by these factors -->
-  <BestowingOutcomeQualitySpecific>授勛儀式的總體品質為{0}，基於以下因素</BestowingOutcomeQualitySpecific>
+  <BestowingOutcomeQualitySpecific>授勳儀式的總體品質為{0}，基於以下因素</BestowingOutcomeQualitySpecific>
   
   <!-- EN: No colonists that can link with anima tree right now. -->
   <RitualTargetAnimaTreeNoPawnsToLink>目前沒有能與生命之樹連結的殖民者。</RitualTargetAnimaTreeNoPawnsToLink>

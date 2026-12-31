@@ -346,11 +346,11 @@
   <!-- EN: Allow this genepack to be loaded into this container. -->
   <AddToLoadingListDesc>容許此基因包裝載至此容器中。</AddToLoadingListDesc> 
   <!-- EN: Remove this genepack from the loading list. -->
-  <RemoveFromLoadingListDesc>從載貨列表中移除此基因包。</RemoveFromLoadingListDesc> 
+  <RemoveFromLoadingListDesc>從載貨清單中移除此基因包。</RemoveFromLoadingListDesc> 
   <!-- EN: Recombine -->
   <Recombine>重組</Recombine>
   <!-- EN: Create a new implantable xenogerm using data from genepacks in your gene library. -->
-  <RecombineDesc>用你的基因庫中的基因包數據來創造新的可移植異種細胞。</RecombineDesc>
+  <RecombineDesc>用你的基因庫中的基因包資料來創造新的可移植異種細胞。</RecombineDesc>
   <!-- EN: Genes -->
   <ContainedGenesDesc>基因</ContainedGenesDesc>
   <!-- EN: Order implantation -->
@@ -376,7 +376,7 @@
   <!-- EN: A unique human variant with a set of xenogenes that do not fall into any known xenotype. -->
   <UniqueXenotypeDesc>獨特的人類變種，其擁有的基因未能被分類至任何已知的異種人。</UniqueXenotypeDesc>
   <!-- EN: Factor for genetic metabolism -->
-  <FactorForMetabolism>基因代謝系數</FactorForMetabolism>
+  <FactorForMetabolism>基因代謝係數</FactorForMetabolism>
   <!-- EN: Progress -->
   <Progress>進度</Progress>
   <!-- EN: In sunlight -->
@@ -445,7 +445,7 @@
   <!-- EN: Children want to learn from different activities at different times. -->
   <LearningDesireTooltip>兒童在不同時候會想從不同的活動中學習。</LearningDesireTooltip>
   <!-- EN: Development health is the average of a child's learning need since their last birthday.\n\nChildren with higher development health will have more options during growth moments and will gain more passions for skills. -->
-  <DevelopmentHealthGizmoTooltip>發展狀況是從上次生日起計，兒童的平均學習需求滿足量。\n\n發展狀況更高的兒童在成長時刻中會有更多的選擇，並能獲取更多在技能熱情。</DevelopmentHealthGizmoTooltip>
+  <DevelopmentHealthGizmoTooltip>發展狀況是從上次生日起計，兒童的平均學習需求滿足量。\n\n發展狀況更高的兒童在成長時刻中會有更多的選擇，並能取得更多在技能熱情。</DevelopmentHealthGizmoTooltip>
 
   <!-- EN: Must not be placed close to another {0_label} -->
   <MustNotBePlacedCloseToAnother>不可放在其他{0_label}旁邊</MustNotBePlacedCloseToAnother>
@@ -546,9 +546,9 @@
 
   <!-- Growth vat -->
   <!-- EN: Biostarvation -->
-  <Biostarvation>生理饑餓</Biostarvation>
+  <Biostarvation>生理飢餓</Biostarvation>
   <!-- EN: One or more growth vats are experiencing biostarvation from lack of nutrition or power.\n\nIf biostarvation reaches 100%, the contained people will die. -->
-  <BiostarvationExplanation>一個或以上的發育艙正陷入生理饑餓，因為營養或電力不足。\n\n如果生理饑餓達到100%，艙內的人會死亡。</BiostarvationExplanation>
+  <BiostarvationExplanation>一個或以上的發育艙正陷入生理飢餓，因為營養或電力不足。\n\n如果生理飢餓達到100%，艙內的人會死亡。</BiostarvationExplanation>
   <!-- EN: Insert a person into the growth vat. They will age 20 times as fast as normal. -->
   <InsertPersonGrowthVatDesc>把一個人放進發育艙。他們會以20倍速度成長。</InsertPersonGrowthVatDesc>
   <!-- EN: Implant an embryo into the growth vat. After gestating for {0} a fully formed baby will be produced by the vat, hopefully in good health. -->
@@ -570,7 +570,7 @@
   <!-- EN: Person selected -->
   <PersonSelected>選取的人</PersonSelected>
   <!-- EN: No non-biostarving people of acceptable age. To enter the growth vat, the person must be below {0} years old and not currently biostarving. -->
-  <NoPawnsCanEnterGrowthVat>沒有非生理饑餓的適齡人員。要進入發育艙，此人必須少於{0}歲並且未陷入生理饑餓。</NoPawnsCanEnterGrowthVat>
+  <NoPawnsCanEnterGrowthVat>沒有非生理飢餓的適齡人員。要進入發育艙，此人必須少於{0}歲並且未陷入生理飢餓。</NoPawnsCanEnterGrowthVat>
   <!-- EN: Aging speed -->
   <AgingSpeed>成長速度</AgingSpeed>
 
@@ -596,11 +596,11 @@
 
   <!-- Subcore scanner -->
   <!-- EN: Start scanner -->
-  <SubcoreScannerStart>啟動掃描儀</SubcoreScannerStart>
+  <SubcoreScannerStart>啟動掃描器</SubcoreScannerStart>
   <!-- EN: Produces -->
   <SubcoreScannerProduces>生產</SubcoreScannerProduces>
   <!-- EN: Once the {0} is filled with the required ingredients, {1}, select a colonist and right-click on the {0} or on a downed person to start the scanner. -->
-  <SubcoreScannerStartDesc>一旦{0}被填進所需材料，\n{1}，\n就可以選取一名殖民者並右鍵點擊{0}或倒下的人來啟動掃描儀。</SubcoreScannerStartDesc>
+  <SubcoreScannerStartDesc>一旦{0}被填進所需材料，\n{1}，\n就可以選取一名殖民者並右鍵點擊{0}或倒下的人來啟動掃描器。</SubcoreScannerStartDesc>
   <!-- EN: Completes in -->
   <SubcoreScannerCompletesIn>完成於</SubcoreScannerCompletesIn>
   <!-- EN: Waiting for occupant -->
@@ -748,7 +748,7 @@
   <!-- EN: The {0} was ejected from a growth vat and destroyed. -->
   <EmbryoEjectedFromGrowthVat>{0}被退出發育艙並破壞了。</EmbryoEjectedFromGrowthVat>
   <!-- EN: The {0} was destroyed in a growth vat due to biostarvation. -->
-  <EmbryoEjectedFromGrowthVatBiostarvation>{0}在發育艙中因為生理饑餓而破壞了。</EmbryoEjectedFromGrowthVatBiostarvation>
+  <EmbryoEjectedFromGrowthVatBiostarvation>{0}在發育艙中因為生理飢餓而破壞了。</EmbryoEjectedFromGrowthVatBiostarvation>
 
   <!-- EN: {0} has successfully become pregnant from embryo implantation! -->
   <IvfPregnancyLetterText>{0}成功透過胚胎植入成為孕婦!</IvfPregnancyLetterText>

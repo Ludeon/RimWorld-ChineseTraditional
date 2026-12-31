@@ -40,7 +40,7 @@
   <!-- EN: Faction ideoligions -->
   <FactionIdeoligionSectionHeader>派系理念</FactionIdeoligionSectionHeader>
   <!-- EN: Load saved ideoligion -->
-  <LoadExistingIdeoligion>載入存儲理念</LoadExistingIdeoligion>
+  <LoadExistingIdeoligion>載入儲存理念</LoadExistingIdeoligion>
   <!-- EN: Select an ideoligion for your faction on the left, or -->
   <SelectAnIdeo>在左邊為你的派系選擇理念，或</SelectAnIdeo>
   <!-- EN: ideoligion -->
@@ -396,7 +396,7 @@
   <!-- EN: The slave will leave on foot and exit the map. -->
   <EmancipateNonCololonistWithoutFactionTooltip>奴隸將自由離開地圖。</EmancipateNonCololonistWithoutFactionTooltip>
   <!-- EN: The slave will return to being a colonist. -->
-  <EmancipateCololonistTooltip>奴隸將回復殖民者身份。</EmancipateCololonistTooltip>
+  <EmancipateCololonistTooltip>奴隸將回復殖民者身分。</EmancipateCololonistTooltip>
 
   <!-- EN: You've stayed in the village too long. The people of {FACTION_name} are attacking! -->
   <WorshippedTerminalFactionBecameHostileTimed>你在此部落逗留太久了。{FACTION_name}的人正向你攻擊!</WorshippedTerminalFactionBecameHostileTimed>
@@ -405,7 +405,7 @@
 
   <!-- Relic hunt -->
   <!-- EN: The relic is housed in an ancient structure protected by a multi-unit security system.\n\nYou can defeat the security forces one unit at a time, or grab the relic and try to flee before they get you. -->
-  <RelicHuntFoundRelicSite>聖物被保存於遠古遺跡，被具備多個獨立單位的保安系統保護著。\n\n你可以選擇打敗保安單位再取走聖物，或是試圖把聖物偷走並在他們傷害你之前閃人。</RelicHuntFoundRelicSite>
+  <RelicHuntFoundRelicSite>聖物被保存於遠古遺跡，被具備多個獨立單位的保全系統保護著。\n\n你可以選擇打敗保全單位再取走聖物，或是試圖把聖物偷走並在他們傷害你之前閃人。</RelicHuntFoundRelicSite>
   <!-- EN: The relic rests in an ancient structure nearby. -->
   <RelicHuntFoundRelicSitePeaceful>聖物存放在附近的遠古遺跡。</RelicHuntFoundRelicSitePeaceful>
 
@@ -476,7 +476,7 @@
   <!-- EN: Desired -->
   <DesiredConnectionStrength>目標</DesiredConnectionStrength>
   <!-- EN: {CONNECTEDPAWN_nameDef} will prune {TREE_definite} often enough to keep connection strength above this level.\n\nHigher connection strength allows supporting more dryads, but also falls faster and thus takes more frequent pruning to maintain.\n\nYou can click on the bar to adjust the desired target connection strength.\n\nConnection strength fall per day: {FALL}\n\nConnection strength is affected by nearby buildings. -->
-  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_nameDef}會經常修剪{TREE_definite}直至聯結力高於以上水準。\n\n更高的聯結力容許承載更多樹精，但也下降得更快，因此將需要花更多時間修剪才能維持。\n\n你可以點擊進度條去設定目標聯結力。\n\n每天聯結力下降︰{FALL}\n\n聯結力也受周邊建築物影響。</DesiredConnectionStrengthDesc>
+  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_nameDef}會經常修剪{TREE_definite}直至聯結力高於以上水準。\n\n更高的聯結力容許承載更多樹精，但也下降得更快，因此將需要花更多時間修剪才能維持。\n\n你可以點擊進度列去設定目標聯結力。\n\n每天聯結力下降︰{FALL}\n\n聯結力也受周邊建築物影響。</DesiredConnectionStrengthDesc>
   <!-- EN: Waiting for {CONNECTEDPAWN_nameDef} to change dryad caste. -->
   <WaitingForConnectorToChangeCaste>等待{CONNECTEDPAWN_nameDef}更改樹精種類。</WaitingForConnectorToChangeCaste>
   <!-- EN: Dryad caste -->
@@ -496,7 +496,7 @@
   <!-- EN: {DRYAD_labelPlural} produce {RESOURCES} every {DURATION}. -->
   <DryadProducesResourcesDesc>{DRYAD_labelPlural}每{DURATION}生產{RESOURCES}。</DryadProducesResourcesDesc>
   <!-- EN: {ANIMAL_nameDef} is connected to {MASTER_nameDef} through {ANIMAL_possessive} Gauranlen tree. {ANIMAL_possessive} master cannot be changed. -->
-  <DryadCannotChangeMaster>{ANIMAL_nameDef}通過{ANIMAL_possessive}高嵐樹與{MASTER_nameDef}聯結了。{ANIMAL_possessive}主人不能改變。</DryadCannotChangeMaster>
+  <DryadCannotChangeMaster>{ANIMAL_nameDef}透過{ANIMAL_possessive}高嵐樹與{MASTER_nameDef}聯結了。{ANIMAL_possessive}主人不能改變。</DryadCannotChangeMaster>
   <!-- EN: Connection strength too low to create Gauranlen pod. -->
   <ConnectionStrengthTooWeakForGaumakerPod>聯結力不足以生產高嵐樹莢果。</ConnectionStrengthTooWeakForGaumakerPod>
   <!-- EN: Unconnected -->
@@ -651,7 +651,7 @@
   <!-- EN: basic -->
   <Basic>基礎</Basic>
   <!-- EN: Change the style this will be built in. This is purely visual and has no gameplay impact. -->
-  <ChangeStyleDesc>改變它內置的風格。這純粹影響外觀，對遊戲沒有影響。</ChangeStyleDesc>
+  <ChangeStyleDesc>改變它內建的風格。這純粹影響外觀，對遊戲沒有影響。</ChangeStyleDesc>
   <!-- EN: No available styles. -->
   <ChangeStyleDisabledNoCategories>沒有可用的風格。</ChangeStyleDisabledNoCategories>
   <!-- EN: Spacedrone self-destructs in {0} -->

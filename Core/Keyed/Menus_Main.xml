@@ -9,7 +9,7 @@
   <!-- EN: Back to game -->
   <BackToGame>返回遊戲</BackToGame>
   <!-- EN: Review scenario -->
-  <ReviewScenario>瀏覽腳本</ReviewScenario>
+  <ReviewScenario>瀏覽劇本</ReviewScenario>
   <!-- EN: Save -->
   <Save>保存</Save>
   <!-- EN: Load game -->
@@ -25,11 +25,11 @@
   <!-- EN: Generating translation report -->
   <GeneratingTranslationReport>生成翻譯報告</GeneratingTranslationReport>
   <!-- EN: Cleanup translation files -->
-  <CleanupTranslationFiles>整理翻譯文件</CleanupTranslationFiles>
+  <CleanupTranslationFiles>整理翻譯檔案</CleanupTranslationFiles>
   <!-- EN: Update translations files (TKey's) -->
-  <TranslationFilesTKeyUpdate>更新翻譯文件(TKey's)</TranslationFilesTKeyUpdate>
+  <TranslationFilesTKeyUpdate>更新翻譯檔案(TKey's)</TranslationFilesTKeyUpdate>
   <!-- EN: Cleaning translation files -->
-  <CleaningTranslationFiles>整理翻譯文件</CleaningTranslationFiles>
+  <CleaningTranslationFiles>整理翻譯檔案</CleaningTranslationFiles>
   <!-- EN: Dev quicktest -->
   <DevQuickTest>開發者快速測試</DevQuickTest>
   <!-- EN: Credits -->
@@ -71,7 +71,7 @@
   
   <!-- Main menu translations info window -->
   <!-- EN: All translations of RimWorld are fan-made. This fan-made translation was created by the following excellent volunteers:\n\n{0} -->
-  <TranslationThanks>RimWorld各語言的翻譯都是由遊戲愛好者提供，這些粉絲出品的翻譯出自下列傑出的志願者們：\n\n{0}</TranslationThanks>
+  <TranslationThanks>RimWorld各語言的翻譯都是由遊戲愛好者提供，這些粉絲出品的翻譯出自下列傑出的志工們：\n\n{0}</TranslationThanks>
   <!-- EN: You can contribute too. Click below to learn more (opens web browser). -->
   <TranslationHowToContribute>你也可以做出貢獻，點擊下方了解更多(開啟瀏覽器)。</TranslationHowToContribute>
   <!-- EN: Learn more -->
@@ -79,7 +79,7 @@
 
   <!-- Main menu dev build -->
   <!-- EN: Warning: This is an unstable development build. This means we are running design experiments and doing technical development.\n\nSome things will be temporarily unbalanced on purpose. This is a classic game design method where we deliberately go too far with a balance change in order to better understand balance boundaries. We can then use that information to decide on the final balance points.\n\nThere will also be bugs, including game-breaking ones. Save compatibility may break any time.\n\nIf you're okay with all of this, thanks for testing! If you don't want to be subject to our experiments, please play the latest stable version. -->
-  <DevBuildWarning>警告：目前正運行開發中版本，這表示我們正進行設計實驗和技術開發。\n\n有時有些東西會暫時故意失去平衡性，這是一種經典的遊戲設計方法，為了掌握平衡性變化的影響，刻意的造就極端狀況。我們可以根據獲得的資料決定最終的平衡性設計。\n\n此外還有bug，包含那些會導致遊戲崩潰的，存檔兼容性隨時有可能崩潰。\n\n如果你可接受對上述情況，感謝你協助測試！如果你不想參與實驗，請遊玩最新的穩定版。</DevBuildWarning>
+  <DevBuildWarning>警告：目前正執行開發中版本，這表示我們正進行設計實驗和技術開發。\n\n有時有些東西會暫時故意失去平衡性，這是一種經典的遊戲設計方法，為了掌握平衡性變化的影響，刻意的造就極端狀況。我們可以根據獲得的資料決定最終的平衡性設計。\n\n此外還有bug，包含那些會導致遊戲崩潰的，存檔相容性隨時有可能崩潰。\n\n如果你可接受對上述情況，感謝你協助測試！如果你不想參與實驗，請遊玩最新的穩定版。</DevBuildWarning>
 
   <!-- Create/review world -->
   <!-- EN: Review world -->
@@ -133,7 +133,7 @@
   <!-- EN: Select -->
   <WorldChooseButton>選擇</WorldChooseButton>
   <!-- EN: No world files found. Create a world first. -->
-  <NoWorldsFilesFound>沒有發現世界文件。請先創造一個世界。</NoWorldsFilesFound>
+  <NoWorldsFilesFound>沒有發現世界檔案。請先創造一個世界。</NoWorldsFilesFound>
   
   <!-- Version info -->
   <!-- EN: Version {0} is now available. Check ludeon.com for more info. -->
@@ -141,9 +141,9 @@
   <!-- EN: This is the latest version. -->
   <BuildUpToDate>最新版本。</BuildUpToDate>
   <!-- EN: Error getting version info: {0} -->
-  <ErrorGettingVersionInfo>獲取版本訊息錯誤：{0}</ErrorGettingVersionInfo>
+  <ErrorGettingVersionInfo>取得版本資訊錯誤：{0}</ErrorGettingVersionInfo>
   <!-- EN: Loading version info... -->
-  <LoadingVersionInfo>正在載入版本訊息...</LoadingVersionInfo>
+  <LoadingVersionInfo>正在載入版本資訊...</LoadingVersionInfo>
 
   <!-- World generator -->
   <!-- EN: Generate world -->
@@ -157,9 +157,9 @@
   <!-- EN: Open mods data folder -->
   <OpenModsDataFolder>開啟模組資料夾</OpenModsDataFolder>
   <!-- EN: Show mods data location -->
-  <ShowModsDataLocation>顯示模組地址</ShowModsDataLocation>
+  <ShowModsDataLocation>顯示模組路徑</ShowModsDataLocation>
   <!-- EN: Are you sure you want to disable the core mod? The game won't work at all unless you have another mod that replaces all the core functionality.\n\nRemember, other mods can override defs in the core mod by using the same defName. -->
-  <ConfirmDisableCoreMod>你確定要關閉Core(核心)模組嗎？除非有完全替代遊戲核心所有功能的模組，否則遊戲將完全無法運行。\n\n記住，其它模組能透過使用同樣的defName來覆蓋遊戲內的設定。</ConfirmDisableCoreMod>
+  <ConfirmDisableCoreMod>你確定要關閉Core(核心)模組嗎？除非有完全替代遊戲核心所有功能的模組，否則遊戲將完全無法執行。\n\n記住，其它模組能透過使用同樣的defName來覆蓋遊戲內的設定。</ConfirmDisableCoreMod>
   <!-- EN: Are you sure you want to delete all the content for {0}? -->
   <ConfirmDeleteMod>你確定要完全刪除{0}？</ConfirmDeleteMod>
   <!-- EN: Auto-sort mods -->
@@ -191,17 +191,17 @@
   <!-- EN: Disable -->
   <Disable>停用</Disable>
   <!-- EN: Get mods from... -->
-  <GetMods>從...獲取模組</GetMods>
+  <GetMods>從...取得模組</GetMods>
   <!-- EN: Unsubscribe from... -->
   <UnsubscribeMultiple>取消訂閱...</UnsubscribeMultiple>
   <!-- EN: Save / load list... -->
-  <SaveLoadList>保存/讀取列表...</SaveLoadList>
+  <SaveLoadList>保存/讀取清單...</SaveLoadList>
   <!-- EN: Save mod list -->
   <SaveModList>保存模組清單</SaveModList>
   <!-- EN: Load mod list -->
   <LoadModList>讀取模組清單</LoadModList>
   <!-- EN: Added mods -->
-  <AddedModsList>添加模組</AddedModsList>
+  <AddedModsList>新增模組</AddedModsList>
   <!-- EN: Missing mods -->
   <MissingModsList>缺少模組</MissingModsList>
   <!-- EN: Shared mods -->
@@ -209,7 +209,7 @@
   <!-- EN: Website -->
   <ModWebsite>網站</ModWebsite>
   <!-- EN: Open folder -->
-  <ModFolder>打開文件夾</ModFolder>
+  <ModFolder>打開資料夾</ModFolder>
   <!-- EN: Mod options -->
   <ModOptions>模組選項</ModOptions>
   <!-- EN: Workshop -->
@@ -223,7 +223,7 @@
   <!-- EN: All disabled mods -->
   <AllDisabledMods>所有禁用的模組</AllDisabledMods>
   <!-- EN: All incompatible mods -->
-  <AllIncompatibleMods>所有不兼容的模組</AllIncompatibleMods>
+  <AllIncompatibleMods>所有不相容的模組</AllIncompatibleMods>
   <!-- EN: Workshop page -->
   <WorkshopPage>Workshop頁面</WorkshopPage>
   <!-- EN: Upload to Steam Workshop -->
@@ -261,9 +261,9 @@
   <!-- EN: Depends on: {0} -->
   <ModDependsOn>必要的:{0}</ModDependsOn>
   <!-- EN: Incompatible with: {0} -->
-  <ModIncompatibleWith>不兼容:{0}</ModIncompatibleWith>
+  <ModIncompatibleWith>不相容:{0}</ModIncompatibleWith>
   <!-- EN: This mod is incompatible with: {0}. -->
-  <ModIncompatibleWithTip>與這個模組不兼容的有:{0}。</ModIncompatibleWithTip>
+  <ModIncompatibleWithTip>與這個模組不相容的有:{0}。</ModIncompatibleWithTip>
   <!-- EN: This mod is loading in the wrong order relative to another mod. Use the 'auto-sort' button, or re-order the mods manually. -->
   <ModOrderingWarning>相對於另一個模組，此模組載入順序錯誤。使用「自動排序」按鈕，或手動重新排列模組。</ModOrderingWarning>
   <!-- EN: Another active mod uses the same ID: {0}. -->
@@ -271,9 +271,9 @@
   <!-- EN: There is a cyclic mod dependency starting with {0}. -->
   <ModCyclicDependency>與{0}產生了循環依賴。</ModCyclicDependency>
   <!-- EN: This requires the following mods to work: {0}. -->
-  <ModUnsatisfiedDependency>這需要以下模組才能運行:{0}。</ModUnsatisfiedDependency>
+  <ModUnsatisfiedDependency>這需要以下模組才能執行:{0}。</ModUnsatisfiedDependency>
   <!-- EN: This mod was not made for this version of RimWorld, and will probably not work correctly. -->
-  <ModNotMadeForThisVersion>此模組版本與當前RimWorld版本不符，可能無法正常運作。</ModNotMadeForThisVersion>
+  <ModNotMadeForThisVersion>此模組版本與目前RimWorld版本不符，可能無法正常運作。</ModNotMadeForThisVersion>
   <!-- EN: This mod is not made for this version of RimWorld. -->
   <ModNotMadeForThisVersionShort>此模組並不適用於此版本。</ModNotMadeForThisVersionShort>
   <!-- EN: This mod was made for a newer version of RimWorld than this, and will probably not work correctly. -->
@@ -289,7 +289,7 @@
   <!-- EN: Malformed version string '{0}'. Correct format is Major.Minor (e.g. 1.1) -->
   <ModLoadFolderMalformedVersion>版本字串'{0}'格式錯誤。 正確的格式為Major.Minor(e.g. 1.1)</ModLoadFolderMalformedVersion>
   <!-- EN: The list of load folders for version {0} is empty. -->
-  <ModLoadFolderListEmpty>版本{0}的載入資料夾列表為空。</ModLoadFolderListEmpty>
+  <ModLoadFolderListEmpty>版本{0}的載入資料夾清單為空。</ModLoadFolderListEmpty>
   <!-- EN: Version {0} lists the same folder more than once: {1}. -->
   <ModLoadFolderRepeatingFolder>版本{0}列出了重複的目錄:{1}。</ModLoadFolderRepeatingFolder>
   <!-- EN: Invalid version order: {0} should come before {1}. -->
@@ -305,13 +305,13 @@
 
   <!-- Select scenario -->
   <!-- EN: Choose scenario -->
-  <ChooseScenario>選擇腳本</ChooseScenario>
+  <ChooseScenario>選擇劇本</ChooseScenario>
   <!-- EN: Custom -->
-  <ScenariosCustom>自訂腳本</ScenariosCustom>
+  <ScenariosCustom>自訂劇本</ScenariosCustom>
   <!-- EN: Steam Workshop -->
   <ScenariosSteamWorkshop>Steam工作坊</ScenariosSteamWorkshop>
   <!-- EN: Scenario editor -->
-  <ScenarioEditor>腳本編輯器</ScenarioEditor>
+  <ScenarioEditor>劇本編輯器</ScenarioEditor>
   <!-- EN: Delete -->
   <Delete>刪除</Delete>
   
@@ -359,7 +359,7 @@
   <!-- EN: Can be updated on Workshop, since you are the author. -->
   <CanBeUpdatedOnWorkshop>因為你是作者，所以能夠更新工作坊。</CanBeUpdatedOnWorkshop>
   <!-- EN: This scenario has been edited.\n\nDo you want to save it before proceeding? -->
-  <ScenarioChangedSavePrompt>此腳本已編輯\n\n是否要在繼續之前保存它？</ScenarioChangedSavePrompt>
+  <ScenarioChangedSavePrompt>此劇本已編輯\n\n是否要在繼續之前保存它？</ScenarioChangedSavePrompt>
   
   <!-- Select storyteller -->
   <!-- EN: Choose AI Storyteller -->
@@ -385,7 +385,7 @@
 
   <!-- custom difficulty settings -->
   <!-- EN: Custom playstyle settings -->
-  <DifficultyCustomSectionLabel>自定義難度設定</DifficultyCustomSectionLabel>
+  <DifficultyCustomSectionLabel>自訂難度設定</DifficultyCustomSectionLabel>
   <!-- EN: Set to standard playstyle... -->
   <DifficultyReset>設定為預設難度...</DifficultyReset>
   
@@ -506,9 +506,9 @@
   <!-- EN: Dormant insect hives may spawn in natural caves.\n\nThis setting only applies to map generation and does not affect active insects that may tunnel in during play. -->
   <Difficulty_AllowCaveHives_Info>自然洞穴中可能會生成休眠的蟲巢。\n\n此選項只會影響地圖生成，而不會影響到中途穿地而出的活躍蟲群。</Difficulty_AllowCaveHives_Info>
   <!-- EN: Add unwavering prisoners -->
-  <Difficulty_UnwaveringPrisoners_Label>添加愚忠的俘虜</Difficulty_UnwaveringPrisoners_Label>
+  <Difficulty_UnwaveringPrisoners_Label>新增愚忠的俘虜</Difficulty_UnwaveringPrisoners_Label>
   <!-- EN: This option adds additional capturable prisoners to the game who cannot be recruited due to unwavering loyalty.\n\nUnwavering prisoners are added on top of normal prisoners, so turning this off won't give more recruitable prisoners - it simply removes the unwavering ones.\n\nUnwavering prisoners can still be released for diplomatic gains, sold, enslaved, harvested for organs, or otherwise made use of. In general, they offer more options and resources, and make the game a bit richer and easier. -->
-  <Difficulty_UnwaveringPrisoners_Info>此選項讓遊戲增加額外的可拘禁的俘虜，這些俘虜由於極度忠誠而無法被招募.\n\n這些愚忠的俘虜是在普通俘虜之上額外添加的，因此關閉此選項不會出現更多可招募的俘虜——它只是刪除了愚忠的俘虜。\n\n愚忠的俘虜仍然可以被釋放以換取外交獎勵、販賣、奴役、摘取器官，或其他用途。一般而言，他們提供了更多的選項和資源，並使遊戲更加豐富和容易。</Difficulty_UnwaveringPrisoners_Info>
+  <Difficulty_UnwaveringPrisoners_Info>此選項讓遊戲增加額外的可拘禁的俘虜，這些俘虜由於極度忠誠而無法被招募.\n\n這些愚忠的俘虜是在普通俘虜之上額外新增的，因此關閉此選項不會出現更多可招募的俘虜——它只是刪除了愚忠的俘虜。\n\n愚忠的俘虜仍然可以被釋放以換取外交獎勵、販賣、奴役、摘取器官，或其他用途。一般而言，他們提供了更多的選項和資源，並使遊戲更加豐富和容易。</Difficulty_UnwaveringPrisoners_Info>
   <!-- EN: Nomadic mineable resources -->
   <Difficulty_NomadicMineableResourcesFactor_Label>遊牧礦量</Difficulty_NomadicMineableResourcesFactor_Label>
   <!-- EN: Adjust how many mineable resources are generated on maps after your first.\n\nNote: Your first colony map will always generate with the standard amount of resources. -->
@@ -538,11 +538,11 @@
   <!-- EN: Adaptation growth rate -->
   <Difficulty_AdaptationGrowthRateFactorOverZero_Label>適應性增長</Difficulty_AdaptationGrowthRateFactorOverZero_Label>
   <!-- EN: Adaptation means the storyteller makes the game more challenging when you're doing well. An adaptation score grows over time, and is knocked down when you take damage.\n\nThis setting adjusts how fast the adaptation score grows over time. -->
-  <Difficulty_AdaptationGrowthRateFactorOverZero_Info>適應性表示玩家對當前遊戲的適應能力，故事敘述者會在你遊刃有餘的情況下使遊戲更富挑戰性。適應性會隨著時間的推移而增長，並在你受到傷害時降低。\n\n這個選項會調整適應性增長的速率。</Difficulty_AdaptationGrowthRateFactorOverZero_Info>
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Info>適應性表示玩家對目前遊戲的適應能力，故事敘述者會在你遊刃有餘的情況下使遊戲更富挑戰性。適應性會隨著時間的推移而增長，並在你受到傷害時降低。\n\n這個選項會調整適應性增長的速率。</Difficulty_AdaptationGrowthRateFactorOverZero_Info>
   <!-- EN: Adaptation impact -->
   <Difficulty_AdaptationEffectFactor_Label>適應性影響</Difficulty_AdaptationEffectFactor_Label>
   <!-- EN: Adaptation means the storyteller makes the game more challenging when you're doing well. An adaptation score grows over time, and is knocked down when you take damage.\n\nThis setting adjusts how much the adaptation score affects the difficulty. -->
-  <Difficulty_AdaptationEffectFactor_Info>適應性表示玩家對當前遊戲的適應能力，故事敘述者會在你遊刃有餘的情況下使遊戲更富挑戰性。適應性會隨著時間的推移而增長，並在你受到傷害時降低。\n\n這個選項會調整適應性對實際威脅的影響。</Difficulty_AdaptationEffectFactor_Info>
+  <Difficulty_AdaptationEffectFactor_Info>適應性表示玩家對目前遊戲的適應能力，故事敘述者會在你遊刃有餘的情況下使遊戲更富挑戰性。適應性會隨著時間的推移而增長，並在你受到傷害時降低。\n\n這個選項會調整適應性對實際威脅的影響。</Difficulty_AdaptationEffectFactor_Info>
   <!-- EN: Wealth-independent progress mode -->
   <Difficulty_FixedWealthMode_Label>固定財富模式</Difficulty_FixedWealthMode_Label>
   <!-- EN: Play in a wealth-independent progress mode.\n\nIn normal mode, the storyteller scales threats according to colonist count, player wealth, and a variety of other factors. Wealth-independent mode removes the wealth factor and replaces it with a fixed progress curve based on time. The time is counted from the founding of each colony.\n\nThis is only recommended for those looking for a strict skill challenge. In wealth-independent mode, it may be nearly impossible to recover from serious losses unless you found a new settlement. It's also possible to get too far ahead of the curve and find the game too easy. -->
@@ -643,7 +643,7 @@
   <!-- EN: The character's first name.\n\nThis is only displayed in certain menus. -->
   <FirstNameDesc>角色的名字。\n\n僅在部分清單中顯示。</FirstNameDesc>
   <!-- EN: The character's short identifier.\n\nThis is displayed at all times. It can be the first or last name, or a completely separate nickname. -->
-  <ShortIdentifierDesc>角色的簡稱。\n\n這會在所有情况下都顯示。可以和姓或名一樣，也可以是完全不一樣的綽號。</ShortIdentifierDesc>
+  <ShortIdentifierDesc>角色的簡稱。\n\n這會在所有情況下都顯示。可以和姓或名一樣，也可以是完全不一樣的綽號。</ShortIdentifierDesc>
   <!-- EN: The character's last name.\n\nThis is only displayed in certain menus. -->
   <LastNameDesc>角色的姓氏。\n\n僅在部分清單中。</LastNameDesc>
   <!-- EN: Randomize -->
@@ -780,6 +780,6 @@
   <!-- EN: Without other factions, raids, trading, and quests won't occur as normal. -->
   <FactionsDisabledWarning>沒有其他派系，襲擊、貿易和任務就不會正常發生。</FactionsDisabledWarning>
   <!-- EN: Cannot be removed for this scenario. -->
-  <FactionRemovalDisabled>無法從此腳本移除。</FactionRemovalDisabled>
+  <FactionRemovalDisabled>無法從此劇本移除。</FactionRemovalDisabled>
 
 </LanguageData>
